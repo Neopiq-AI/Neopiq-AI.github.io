@@ -31,7 +31,7 @@
       <ul class="nav-list">
         <li><a href="demo/">Demo</a></li>
         <li><a href="security.html">Security</a></li>
-        <li><a href="app.html">Sign in</a></li>
+        <li><a href="app.html?signin=1">Sign in</a></li>
       </ul>
       <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan">Get started</a>
     </nav>
@@ -56,9 +56,9 @@
 
   <section class="section">
     <div class="wrap narrow legal-text">
-<p>Last updated: 28 November 2026. All exports are UTF-8 JSON (RFC 8259) files, downloaded in ChatAdmin.</p>
+<p>Last updated: 29 November 2026. All exports are UTF-8 JSON (RFC 8259) or UTF-8 Markdown files, downloaded in ChatAdmin.</p>
 <ul>
-<li><strong>Conversation</strong> (<code>conversation-&lt;id&gt;.json</code>): an array of records <code>{ts, app, session_id, turn, event, data}</code>; the first record states that the content was generated with AI.</li>
+<li><strong>Conversation</strong> (<code>chatadmin-&lt;id&gt;-&lt;time&gt;.md</code>, Markdown): one conversation as shown on the page, from &ldquo;Download this conversation&rdquo;; its first line states that the content was generated with AI. Every conversation of the organisation is also in the organisation file, as records <code>{ts, app, session_id, turn, event, data}</code>.</li>
 <li><strong>Organisation</strong> (<code>organisation-&lt;tenant&gt;.json</code>): <code>{organisation, members[], activity[], plan, trial, subscription, connections[], msp_customers[], tenant_profile}</code>; each field is named in the file itself, and its section <code>not_included</code> says what is left out and why.</li>
 </ul>
 <p>In the organisation file, every card line of the activity log (<code>card_resolved</code>, <code>card_refused</code>) also names <code>action</code> (the operation, for example <code>disable_user</code>; for a plan the plan), <code>area</code> (the Microsoft area it touches, for example <code>users</code>, <code>intune</code>; empty when ChatAdmin refused before a card was shown) and <code>result</code>: <code>declined</code> (declined, or refused by ChatAdmin; <code>decision</code> says which), <code>expired</code> (timed out; never approved by software), <code>unknown</code> (approved - the outcome follows). The outcome of an approved card is its own line, <code>card_result</code> (<code>approval_id</code>, <code>action</code>, <code>area</code>, <code>result</code>: <code>verified</code> = ChatAdmin re-read the change and saw it in place, <code>failed</code>, or <code>unknown</code> = accepted but not re-read). These fields never carry the name or an id of the user, group, device or other object the change was about.</p>
@@ -104,7 +104,7 @@
           <li><a href="try.html#plans">Plans and prices</a></li>
           <li><a href="demo/">Demo</a></li>
           <li><a href="security.html">Security</a></li>
-          <li><a href="app.html">Sign in</a></li>
+          <li><a href="app.html?signin=1">Sign in</a></li>
         </ul>
       </div>
       <div class="site-footer__col">

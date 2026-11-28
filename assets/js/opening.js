@@ -10,8 +10,9 @@
  *     sign-in" (only once the hub has answered, or at the 45 s cap),
  *   - rotates three short facts (all three stay visible with reduced motion, and without JavaScript),
  *   - forwards with location.replace (so Back returns to the page before, never into a loop) to the visible link's
- *     address plus ?plan=msp|standard|essential, ?via=<channel> and ?ref=<invitation code> when the page was opened
- *     with them (each validated; nothing else is carried).
+ *     address plus ?plan=msp|standard|essential, ?via=<channel>, ?ref=<invitation code> and ?signin=1 (the site's
+ *     "Sign in" links: the hub then leads with Sign in) when the page was opened with them (each validated; nothing
+ *     else is carried).
  * The address comes from the page's own link (a[data-product]); this file writes no address. Nothing is stored.
  * check-site.py rule 9 lets this file (and wake.js) make requests, to the product address only.
  */
@@ -113,6 +114,9 @@
     if (v) keep.push('via=' + v[1]);
     var r = /[?&]ref=([A-Za-z0-9_-]{6,64})(?:&|$)/.exec(qs);
     if (r) keep.push('ref=' + r[1]);
+    // N15 (journey walk 2026-11-28): the site's "Sign in" links open app.html?signin=1; the hub's /start then shows
+    // Sign in as the primary button (someone who already uses ChatAdmin, not a new visitor choosing a plan)
+    if (/[?&]signin=1(?:&|$)/.test(qs)) keep.push('signin=1');
     target = base + (keep.length ? '?' + keep.join('&') : '');
     link.setAttribute('href', target);
     try { origin = new window.URL(base).origin; } catch (e) { origin = null; }
