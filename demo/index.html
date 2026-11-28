@@ -70,7 +70,7 @@
             <form class="demo-form" id="demo-form" autocomplete="off" hidden>
               <label for="demo-input">Or type a request</label>
               <div class="row">
-                <input type="text" id="demo-input" name="q" maxlength="200" placeholder="e.g. onboard a new colleague">
+                <input type="text" id="demo-input" name="q" maxlength="200" placeholder="e.g. a new hire">
                 <button type="submit" class="btn btn--ghost btn--small">Ask</button>
               </div>
               <p class="small muted" style="margin-top:.5rem">Type a request; the nearest of the eight plays.</p>
@@ -97,7 +97,7 @@
             <div class="convert" role="group" aria-label="Next step">
               <p class="convert__q">Want this on your own Microsoft environment?</p>
               <p class="convert__action"><a class="btn btn--primary" href="../try.html">Get started</a></p>
-              <p class="convert__note">Choose your plan, then sign in with your Microsoft work account; signing in reads and changes nothing in your tenant. In your own tenant ChatAdmin reads and explains, and makes changes like the ones played here only after you approve each card.</p>
+              <p class="convert__note">Choose your plan, then sign in with your Microsoft work account; signing in reads and changes nothing in your tenant. In your own tenant ChatAdmin reads and explains, and makes changes like the ones played here only after you approve each card; mailboxes, Microsoft Intune and Microsoft Defender stay read only.</p>
             </div>
           </template>
           <p class="demo-note">Agent names, API operations and identifiers live under &ldquo;Show technical details&rdquo; at the end of each request &mdash; closed by default, never needed to follow along.</p>
@@ -113,7 +113,7 @@
         <li>A real card is approved by a signed-in person and declines itself after 15 minutes of silence. Here it waits.</li>
         <li>Real execution reads every changed object back from Microsoft. Here the read-back is scripted.</li>
         <li>Real answers come from your environment and your own words. Here free text picks the nearest of eight scripted requests.</li>
-        <li>This demo plays in Neopiq&rsquo;s own environment. In your own tenant ChatAdmin makes changes like these only after you approve each card, within your own Microsoft rights.</li>
+        <li>This demo plays in Neopiq&rsquo;s own environment. In your own tenant ChatAdmin makes changes like these only after you approve each card, within your own Microsoft rights. Mailboxes, Microsoft Intune and Microsoft Defender stay read only: for the mailbox steps played here, ChatAdmin gives you the steps in the Microsoft admin center instead.</li>
       </ul>
       <div class="cta-row">
         <a class="btn btn--primary" href="../try.html">Get started</a>

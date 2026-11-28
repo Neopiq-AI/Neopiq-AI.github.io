@@ -895,3 +895,7 @@ button.btn { font: inherit; font-weight: 600; }
 .ready__facts li[hidden] { display: none; }
 .ready__facts .trial-line { margin: 0; font-size: inherit; }
 @media (prefers-reduced-motion: reduce) { .ready__fill { transition: none; } }
+
+/* ==== WEBFIX1 (2026-11-29): app.html, the "Taking longer than usual?" line keeps its place while hidden, so the
+   vertically centred page does not move when it appears at 35 s (journey walk 2026-11-28, N8). ==== */
+.ready__fallback[hidden] { display: block; visibility: hidden; }

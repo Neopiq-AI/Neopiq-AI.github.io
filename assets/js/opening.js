@@ -17,7 +17,7 @@
  */
 (function () {
   'use strict';
-  var EXPECT_S = 25, CAP_S = 45, PROBE_TIMEOUT_MS = 20000, RETRY_MS = 1500, FACT_MS = 6000, TICK_MS = 200;
+  var EXPECT_S = 25, CAP_S = 45, PROBE_TIMEOUT_MS = 40000, RETRY_MS = 1500, FACT_MS = 6000, TICK_MS = 200;
   var STAGES = ['Starting your ChatAdmin workspace in Switzerland', 'Almost ready', 'Opening sign-in'];
   var target = null, origin = null, t0 = 0, done = false, ticker = null, rotator = null;
 
@@ -97,7 +97,8 @@
     rotator = setInterval(function () { i = (i + 1) % facts.length; show(); }, FACT_MS);
   }
 
-  var FALLBACK_MS = 25000;
+  /* after the "usually ready in under 30 seconds" of app.html, not before it (journey walk 2026-11-28, N8) */
+  var FALLBACK_MS = 35000;
 
   function start() {
     var link = q('a[data-product]');
@@ -121,7 +122,8 @@
     t0 = Date.now();
     tick();
     ticker = setInterval(tick, TICK_MS);
-    // 2026-11-28 (owner): the page moves on by itself - the manual link appears only when it takes unusually long
+    // 2026-11-28 (owner): the page moves on by itself - the manual link appears only when it takes unusually long;
+    // its line keeps its place while hidden (site.css), so showing it moves nothing on the centred page
     setTimeout(function () { var f = q('[data-ready-fallback]'); if (f) { f.hidden = false; } }, FALLBACK_MS);
     rotateFacts();
     wakeProducts();
