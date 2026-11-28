@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Security — what ChatAdmin reads, what it never does, and who approves</title>
-<meta name="description" content="Signing in reads and changes nothing; ChatAdmin reads with your own Microsoft rights after an administrator consent and makes no changes in customers&rsquo; tenants; when changes open, a person approves each one on a card. What it never does, what is stored and for how long. Neopiq holds no security certification.">
+<title>Security — what ChatAdmin reads and changes, what it never does, and who approves</title>
+<meta name="description" content="Signing in reads and changes nothing; ChatAdmin reads with your own Microsoft rights after an administrator consent and makes a change only when a person approves its card, never with more rights than that person. What it changes per area, what it never does, what is stored and for how long. Neopiq holds no security certification.">
 <link rel="canonical" href="https://neopiq.ai/security.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Neopiq">
-<meta property="og:title" content="Security — what ChatAdmin reads, what it never does, and who approves">
-<meta property="og:description" content="Signing in reads and changes nothing; ChatAdmin reads with your own Microsoft rights after an administrator consent and makes no changes in customers&rsquo; tenants; when changes open, a person approves each one on a card. What it never does, what is stored and for how long. Neopiq holds no security certification.">
+<meta property="og:title" content="Security — what ChatAdmin reads and changes, what it never does, and who approves">
+<meta property="og:description" content="Signing in reads and changes nothing; ChatAdmin reads with your own Microsoft rights after an administrator consent and makes a change only when a person approves its card, never with more rights than that person. What it changes per area, what it never does, what is stored and for how long. Neopiq holds no security certification.">
 <meta property="og:url" content="https://neopiq.ai/security.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/site.css">
@@ -44,7 +44,7 @@
   <section class="hero">
     <div class="wrap">
       <h1>Security</h1>
-      <p class="lead">ChatAdmin reads your Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft Power Platform, Microsoft Intune and Microsoft Defender environment with your own Microsoft rights; in customers&rsquo; tenants it makes no changes. This is how it stays under your control.</p>
+      <p class="lead">ChatAdmin reads your Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft Power Platform, Microsoft Intune and Microsoft Defender environment with your own Microsoft rights, and makes a change only when a person approves it. This is how it stays under your control.</p>
     </div>
   </section>
 
@@ -55,8 +55,8 @@
         <li>You sign in with your Microsoft work account, identity scopes only. ChatAdmin learns your name, sign-in name and tenant id, and shows them on every card.</li>
         <li>Signing in asks for no administrative access; nothing in your tenant is read or changed. The sign-in token is verified once and discarded.</li>
         <li>An organisation with a ChatAdmin plan uses it in its own tenant; without a plan you see the plans.</li>
-        <li>To connect your organisation, a Global Administrator accepts Microsoft&rsquo;s consent for the permissions ChatAdmin uses to read; some areas ask for their own consent the first time you use them. Nothing is installed, and no Neopiq key or secret is kept in your tenant.</li>
-        <li>ChatAdmin then reads with your own Microsoft rights, never more. Changes are not open for customers yet; when they open, your own sign-in approves each one.</li>
+        <li>To connect your organisation, a Global Administrator accepts Microsoft&rsquo;s consent for the permissions ChatAdmin uses to read; some areas ask for their own consent the first time you use them. The permissions for changes are asked separately, per area, the first time a change is made there, and an administrator accepts them on Microsoft&rsquo;s consent page. Nothing is installed, and no Neopiq key or secret is kept in your tenant.</li>
+        <li>ChatAdmin then works with your own delegated Microsoft sign-in: it reads and changes only what you could read and change yourself in the Microsoft admin centers, never more.</li>
       </ul>
     </div>
   </section>
@@ -64,28 +64,40 @@
   <section class="section section--alt" id="approval">
     <div class="wrap narrow">
       <h2>A person approves every change</h2>
-      <p>In your tenant ChatAdmin reads and explains today. Changes are not open for customers yet: for a change, ChatAdmin gives you the steps in the Microsoft admin center. When changes open, each one follows the rules ChatAdmin already applies in Neopiq&rsquo;s own environment:</p>
+      <p>Reads run at once. Every change waits on an Approve / Reject card in ChatAdmin, and a signed-in person decides it:</p>
       <ul class="bullets">
-        <li>Reads run at once. Every change stops at an Approve / Reject card naming the area, the environment, every step and the checks it ran.</li>
+        <li>The card says what will change, where, and what it means. The steps, the checks ChatAdmin ran and the Microsoft rights the change needs are under Details.</li>
         <li>A person approves. Nothing is approved by software; an automated check may only reject.</li>
-        <li>Unanswered for five minutes, a card declines itself.</li>
-        <li>Each card is bound to its environment, which is read again at approval: if it changed, the approval is refused.</li>
-        <li>After each step the object is read back from Microsoft, and the result reports that state.</li>
+        <li>A routine change, or one that can be undone, takes one click. A change that cannot be undone asks you to type the name of its target first.</li>
+        <li>The highest-risk class of change is not available yet: tenant-wide or security-boundary settings, such as consent for an app on behalf of the whole tenant, privileged directory roles, tenant-wide data-loss-prevention policies or deleting an Azure resource group.</li>
+        <li>Unanswered for 15 minutes, a card declines itself: silence is never a yes.</li>
+        <li>Each card is bound to its tenant, the person approving, the operation, its target and its parameters, and they are checked again at approval: if anything changed, the approval is refused.</li>
+        <li>After each step the object is read back from Microsoft, and the result reports that state. Your organisation&rsquo;s activity log records who approved what, and when.</li>
+        <li>The free first look only reads; changes need a trial or a plan.</li>
       </ul>
     </div>
   </section>
 
   <section class="section" id="limits">
     <div class="wrap narrow">
-      <h2>What it reads, and what it never does</h2>
-      <p>It reads directory objects, licences, sign-in error codes, Conditional Access policies, mailbox sizes and permissions, Teams and SharePoint membership, usage reports, Azure resources and costs, Power Platform environments and Copilot Studio agents, Intune information and Microsoft Defender incidents and alerts, within the rights of the person who asks. In customers&rsquo; tenants it only reads. Some Microsoft permissions it asks for (Azure, Power Platform, Dataverse, and Files.Read.All and Sites.Read.All in Microsoft 365) are not limited to reading; ChatAdmin&rsquo;s code uses them only to read and never reads file content.</p>
+      <h2>What it reads, what it changes, and what it never does</h2>
+      <p>It reads directory objects, licences, sign-in error codes, Conditional Access policies, mailbox sizes and permissions, Teams and SharePoint membership, usage reports, Azure resources and costs, Power Platform environments and Copilot Studio agents, Intune information and Microsoft Defender incidents and alerts, within the rights of the person who asks.</p>
+      <p><strong>What it changes, per area</strong>, each change on a card a person approves:</p>
+      <ul class="bullets">
+        <li>Microsoft Entra: users (including signing a user out of all sessions), groups and their members, licences, guest invitations, app registrations and enterprise apps with their API permissions and certificates, and directory roles that are not privileged.</li>
+        <li>Microsoft 365: teams and their members, SharePoint folders and who can open them, handing a leaver&rsquo;s OneDrive to a colleague, and Teams apps. Mailboxes: read only.</li>
+        <li>Microsoft Azure: resource groups, resources, tags, template deployments and role assignments.</li>
+        <li>Microsoft Power Platform: environments, their settings and users, Dataverse, environment backups, data-loss-prevention policies for single environments, app owners, and switching flows on or off.</li>
+        <li>Microsoft Intune and Microsoft Defender: read only.</li>
+      </ul>
+      <p>Some Microsoft permissions ChatAdmin asks for are broader than these operations: Microsoft offers Azure, Power Platform and Dataverse only with permissions that allow any change within your own rights, and Files.Read.All and Sites.Read.All would allow reading file content. ChatAdmin&rsquo;s code uses them only for the reads and the approved changes listed here, and never reads file content. The full list is in the <a href="service.html">Service Description</a>.</p>
       <p><strong>It never:</strong></p>
       <ul class="bullets bullets--never">
         <li>Read the body of a message, a calendar entry, a chat or a file</li>
-        <li>Create a client secret or password, or read a secret out of a vault</li>
-        <li>Assign Global Administrator from chat, or grant Owner in Azure</li>
-        <li>Forward mail outside your organisation, or delete a mailbox, team, site or file</li>
-        <li>Change Conditional Access, authentication methods, domains or tenant settings</li>
+        <li>Create a client secret, show or keep a password, or read a secret out of a vault (a new user&rsquo;s first password is random, must be changed at the first sign-in, and is never shown or kept)</li>
+        <li>Assign Global Administrator or another privileged directory role, or grant Owner or another role that manages access in Azure</li>
+        <li>Forward mail outside your organisation, or delete a mailbox, team, site or file on its own (deleting a user, which takes the user&rsquo;s mailbox with it, can be undone for 30 days)</li>
+        <li>Change Conditional Access, authentication methods, domains or tenant-wide settings</li>
         <li>Act in your tenant between your turns: nothing reads or changes it on a schedule</li>
       </ul>
     </div>
@@ -96,11 +108,19 @@
       <h2>Data</h2>
       <ul class="bullets">
         <li>Conversations (requests, answers, cards, decisions) are kept as transcripts in Neopiq&rsquo;s own Microsoft Azure storage in Switzerland North, with secret-shaped values removed.</li>
-        <li>What ChatAdmin reads goes to the language model of Anthropic, which processes it in the United States; anything that looks like a key or password is blanked first.</li>
-        <li>A daily job deletes transcripts and event logs older than 90 days; everything of an organisation that leaves is deleted on request.</li>
+        <li>What ChatAdmin reads goes to the language model of Anthropic, which processes it in the United States; anything that looks like a key or password is blanked first. Our sub-processors: <a href="subprocessors.html">subprocessors.html</a>.</li>
+        <li>A daily job deletes conversations 90 days after the day of the conversation. When a contract or trial ends, the organisation can download its data for 30 days; then everything is deleted (<a href="terms.html#clause-17">Subscription Terms 17.3</a>), and deleted data leaves the recovery point after 14 days.</li>
         <li>This website sets no cookies and tracks nothing; pages with a sign-in action send one request without cookie or identifier to start ChatAdmin.</li>
       </ul>
       <p>Neopiq holds no security certification: no SOC&nbsp;2 report, no ISO&nbsp;27001. Report a vulnerability to <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> with a subject starting <span class="mono">SECURITY</span>.</p>
+    </div>
+  </section>
+
+  <section class="section" id="jurisdiction">
+    <div class="wrap narrow">
+      <h2>Where ChatAdmin runs</h2>
+      <p>ChatAdmin&rsquo;s infrastructure is in Microsoft Azure, region Switzerland North, operated by Neopiq GmbH, a Swiss company, and subject to Swiss law. The language model is provided by Anthropic and processes conversations in the United States (<a href="subprocessors.html">subprocessors.html</a>). Measures against governmental access to customer data: encryption at rest; no standing access by anyone at Neopiq; disclosure only against a legally binding order, limited to what it compels, with notice to the customer unless the order lawfully prevents it.</p>
+      <p>The contract documents: <a href="terms.html">Subscription Terms</a>, <a href="dpa.html">Data Processing Agreement</a>, <a href="service.html">Service Description</a>.</p>
       <div class="cta-row mt-4">
         <a class="btn btn--primary" href="try.html">Get started</a>
       </div>
@@ -143,7 +163,11 @@
         <ul>
           <li><a href="imprint.html">Imprint</a></li>
           <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="terms.html">Terms</a></li>
+          <li><a href="terms.html">Subscription Terms</a></li>
+          <li><a href="refund.html">Refund Policy</a></li>
+          <li><a href="dpa.html">DPA</a></li>
+          <li><a href="subprocessors.html">Sub-processors</a></li>
+          <li><a href="service.html">Service Description</a></li>
         </ul>
       </div>
     </div>

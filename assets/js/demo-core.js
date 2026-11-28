@@ -219,7 +219,7 @@
             ['revoke_user_sessions', 'Sign him out everywhere'],
             ['remove_license', 'Remove the Business Standard licence — the shared mailbox needs none']
           ],
-          preview: 'Checked before this card: the account is not an administrator and not the last of anything. In the real product this card declines itself after five minutes — you would ask again on his last day; here it waits.',
+          preview: 'Checked before this card: the account is not an administrator and not the last of anything. In the real product this card declines itself after 15 minutes — you would ask again on his last day; here it waits.',
           run: [
             ['update_user', 'Account — read back: disabled', 'PATCH /users/{id} accountEnabled false; re-read'],
             ['revoke_user_sessions', 'Sessions — read back: revoked', 'POST /users/{id}/revokeSignInSessions'],
@@ -724,7 +724,7 @@
       env.appendChild(document.createTextNode('Environment: '));
       env.appendChild(el('strong', null, card.env));
       c.appendChild(env);
-      var facts = el('p', 'card-approval__facts', 'Waiting for your approval · signed in as ' + USER + ' · declines after five minutes of silence · bound to ' + ENV);
+      var facts = el('p', 'card-approval__facts', 'Waiting for your approval · signed in as ' + USER + ' · declines after 15 minutes of silence · bound to ' + ENV);
       c.appendChild(facts);
       var ol = el('ol', 'plan');
       card.steps.forEach(function (s) { ol.appendChild(el('li', null, s[1])); });

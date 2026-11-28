@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatAdmin export formats &mdash; Neopiq</title>
+<meta name="description" content="The structures and formats of the data a ChatAdmin customer can export: conversation and organisation records as UTF-8 JSON files (EU Data Act art. 26(b)).">
+<link rel="canonical" href="https://neopiq.ai/data-formats.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neopiq">
+<meta property="og:title" content="ChatAdmin export formats &mdash; Neopiq">
+<meta property="og:description" content="The structures and formats of the data a ChatAdmin customer can export: conversation and organisation records as UTF-8 JSON files (EU Data Act art. 26(b)).">
+<meta property="og:url" content="https://neopiq.ai/data-formats.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- @include:header -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">N</span>
+      <span class="brand__text">Neopiq<span class="brand__sub">ChatAdmin &mdash; Microsoft administration by conversation</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle__box">
+      <label for="nav-toggle" class="nav-toggle"><span class="nav-toggle__icon" aria-hidden="true"></span><span class="nav-toggle__text">Menu</span></label>
+      <ul class="nav-list">
+        <li><a href="demo/">Demo</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="app.html">Sign in</a></li>
+      </ul>
+      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan">Get started</a>
+    </nav>
+  </div>
+  <script src="assets/js/wake.js" defer></script>
+</header>
+<!-- @end -->
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Export formats</li>
+        </ol>
+      </nav>
+      <h1>ChatAdmin export formats</h1>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow legal-text">
+<p>Last updated: 28 November 2026. All exports are UTF-8 JSON (RFC 8259) files, downloaded in ChatAdmin.</p>
+<ul>
+<li><strong>Conversation</strong> (<code>conversation-&lt;id&gt;.json</code>): an array of records <code>{ts, app, session_id, turn, event, data}</code>; the first record states that the content was generated with AI.</li>
+<li><strong>Organisation</strong> (<code>organisation-&lt;tenant&gt;.json</code>): <code>{organisation, members[], activity[], plan, trial, subscription, connections[], msp_customers[], tenant_profile}</code>; each field is named in the file itself, and its section <code>not_included</code> says what is left out and why.</li>
+</ul>
+<p>Timestamps are ISO 8601 in UTC. No proprietary format is used.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap narrow">
+      <h2>Related pages</h2>
+      <ul>
+        <li><a href="terms.html">Subscription Terms</a> &mdash; the ChatAdmin Subscription Terms and the terms of this website</li>
+        <li><a href="refund.html">Refund Policy</a> &mdash; refunds of online purchases through Paddle</li>
+        <li><a href="dpa.html">Data Processing Agreement</a> &mdash; how Neopiq processes personal data for ChatAdmin customers</li>
+        <li><a href="subprocessors.html">Sub-processors</a> &mdash; the companies that process personal data for ChatAdmin</li>
+        <li><a href="service.html">Service Description</a> &mdash; what ChatAdmin does and reads, and what it does not do</li>
+        <li><a href="regions.html">Where ChatAdmin is offered</a> &mdash; the countries ChatAdmin is offered in</li>
+        <li><a href="privacy.html">Privacy policy</a> &mdash; this website, correspondence and ChatAdmin</li>
+        <li><a href="imprint.html">Imprint</a> &mdash; who operates this site</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- @include:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <p class="site-footer__brand"><strong>Neopiq</strong> &mdash; ChatAdmin, Microsoft administration by conversation</p>
+        <p class="muted">Ask about your Microsoft tenants in plain language. ChatAdmin reads with your own Microsoft rights and explains what it finds. Nothing changes without a person saying yes.</p>
+        <p class="small">
+          Neopiq GmbH &middot; c/o Ludwig Limbeck AG, Sinserstrasse 67, 6330 Cham, Switzerland<br>
+          UID CHE-345.914.300 &middot; not registered for VAT<br>
+          <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> &middot;
+          <a href="tel:0041782236716">0041 78 223 6716</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h2>ChatAdmin</h2>
+        <ul>
+          <li><a href="try.html">Get started</a></li>
+          <li><a href="try.html#plans">Plans and prices</a></li>
+          <li><a href="demo/">Demo</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="app.html">Sign in</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="imprint.html">Imprint</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Subscription Terms</a></li>
+          <li><a href="refund.html">Refund Policy</a></li>
+          <li><a href="dpa.html">DPA</a></li>
+          <li><a href="subprocessors.html">Sub-processors</a></li>
+          <li><a href="service.html">Service Description</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <p class="small">
+        Microsoft, Microsoft Azure, Microsoft Entra, Microsoft 365, Microsoft Intune, Microsoft Defender,
+        Microsoft Copilot Studio and Microsoft Power Platform are trademarks of the Microsoft group of companies. Neopiq GmbH is
+        an independent software vendor and is not affiliated with, endorsed by, or sponsored by Microsoft.
+      </p>
+      <p class="small">&copy; 2026 Neopiq GmbH</p>
+    </div>
+  </div>
+</footer>
+<!-- @end -->
+
+</body>
+</html>
