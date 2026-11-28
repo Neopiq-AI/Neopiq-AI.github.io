@@ -14,7 +14,7 @@
  */
 (function () {
   'use strict';
-  var HUB = 'https://app-chatadmin-hub.nicefield-f64590ef.switzerlandnorth.azurecontainerapps.io';
+  var HUB = 'https://app.neopiq.ai';
   var KEY = 'chatadmin-wake';
   var EVERY_MS = 5 * 60 * 1000;
 
