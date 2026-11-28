@@ -97,6 +97,8 @@
     rotator = setInterval(function () { i = (i + 1) % facts.length; show(); }, FACT_MS);
   }
 
+  var FALLBACK_MS = 25000;
+
   function start() {
     var link = q('a[data-product]');
     if (!link) { return; }
@@ -119,6 +121,8 @@
     t0 = Date.now();
     tick();
     ticker = setInterval(tick, TICK_MS);
+    // 2026-11-28 (owner): the page moves on by itself - the manual link appears only when it takes unusually long
+    setTimeout(function () { var f = q('[data-ready-fallback]'); if (f) { f.hidden = false; } }, FALLBACK_MS);
     rotateFacts();
     wakeProducts();
     probe();
