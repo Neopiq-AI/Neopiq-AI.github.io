@@ -899,3 +899,7 @@ button.btn { font: inherit; font-weight: 600; }
 /* ==== WEBFIX1 (2026-11-29): app.html, the "Taking longer than usual?" line keeps its place while hidden, so the
    vertically centred page does not move when it appears at 35 s (journey walk 2026-11-28, N8). ==== */
 .ready__fallback[hidden] { display: block; visibility: hidden; }
+
+/* ==== AUP-CLARITY (2026-11-30): what ChatAdmin does not do - one calm paragraph under the product description
+   (home hero, demo intro). Existing tokens only; nothing above this block is edited. ==== */
+.hero__scope { color: var(--text-muted); font-size: var(--fs-sm); max-width: 40rem; margin-bottom: var(--s-4); }

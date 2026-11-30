@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChatAdmin demo — eight requests on a sample environment, no sign-in</title>
-<meta name="description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a joiner, administrator access, a shared mailbox, a leaver, a licence review, an Azure change investigation and a Power Platform environment. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
+<meta name="description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a new user account, administrator access, a shared mailbox, a departing user&rsquo;s access, a licence review, an Azure change investigation and a Power Platform environment. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
 <link rel="canonical" href="https://neopiq.ai/demo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Neopiq">
 <meta property="og:title" content="ChatAdmin demo — eight requests on a sample environment, no sign-in">
-<meta property="og:description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a joiner, administrator access, a shared mailbox, a leaver, a licence review, an Azure change investigation and a Power Platform environment. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
+<meta property="og:description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a new user account, administrator access, a shared mailbox, a departing user&rsquo;s access, a licence review, an Azure change investigation and a Power Platform environment. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
 <meta property="og:url" content="https://neopiq.ai/demo/">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/site.css">
@@ -52,17 +52,18 @@
     <div class="wrap">
       <h1>ChatAdmin demo</h1>
       <p class="lede">Eight requests across Microsoft Entra, Microsoft 365, Microsoft Azure and Microsoft Power Platform on the sample environment Contoso Example: no sign-in, nothing of yours touched, every result simulated. Pick one, or type your own.</p>
+      <p class="hero__scope" id="no-decisions-about-people">ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people &mdash; not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.</p>
 
       <div class="demo-layout">
         <aside class="demo-side">
           <div class="card">
             <h2 style="font-size:1.05rem">Pick a request</h2>
             <ul class="demo-scenarios">
-              <li><button type="button" id="copilot" data-scenario="copilot" aria-pressed="false">Our Microsoft Copilot Studio agent &ldquo;HR Helper&rdquo; won&rsquo;t publish to Microsoft Teams. Find out why.<small>A diagnosis across six areas &middot; 4 changes on 4 cards &middot; Microsoft Copilot Studio, Microsoft Teams</small></button></li>
-              <li><button type="button" id="joiner" data-scenario="joiner" aria-pressed="false">Sarah joins Finance on Monday. Prepare what she needs.<small>A joiner &middot; 6 changes on 2 cards &middot; Microsoft Entra, Microsoft 365</small></button></li>
+              <li><button type="button" id="copilot" data-scenario="copilot" aria-pressed="false">Our Microsoft Copilot Studio agent &ldquo;Helpdesk Helper&rdquo; won&rsquo;t publish to Microsoft Teams. Find out why.<small>A diagnosis across six areas &middot; 4 changes on 4 cards &middot; Microsoft Copilot Studio, Microsoft Teams</small></button></li>
+              <li><button type="button" id="joiner" data-scenario="joiner" aria-pressed="false">Set up the Microsoft account for Sarah, who starts in Finance on Monday.<small>New user account &middot; 6 changes on 2 cards &middot; Microsoft Entra, Microsoft 365</small></button></li>
               <li><button type="button" id="roles" data-scenario="roles" aria-pressed="false">Who has administrator access?<small>Reads only &middot; no card &middot; Microsoft Entra</small></button></li>
               <li><button type="button" id="mailbox" data-scenario="mailbox" aria-pressed="false">Create a shared mailbox for Finance.<small>1 change on 1 card &middot; Microsoft 365</small></button></li>
-              <li><button type="button" id="leaver" data-scenario="leaver" aria-pressed="false">Offboard Peter safely.<small>A leaver &middot; 8 changes on 2 cards &middot; Microsoft 365, Microsoft Entra</small></button></li>
+              <li><button type="button" id="leaver" data-scenario="leaver" aria-pressed="false">Remove Peter&rsquo;s access after his last day.<small>Departing user&rsquo;s access &middot; 8 changes on 2 cards &middot; Microsoft 365, Microsoft Entra</small></button></li>
               <li><button type="button" id="licences" data-scenario="licences" aria-pressed="false">Review our available Microsoft licences.<small>Reads only &middot; no card &middot; Microsoft Entra, Microsoft 365</small></button></li>
               <li><button type="button" id="azure" data-scenario="azure" aria-pressed="false">Why did our Azure resources change?<small>Reads only &middot; no card &middot; Microsoft Azure</small></button></li>
               <li><button type="button" id="powerplatform" data-scenario="powerplatform" aria-pressed="false">Create a sandbox environment for Finance.<small>1 change on 1 card &middot; Microsoft Power Platform</small></button></li>
@@ -70,7 +71,7 @@
             <form class="demo-form" id="demo-form" autocomplete="off" hidden>
               <label for="demo-input">Or type a request</label>
               <div class="row">
-                <input type="text" id="demo-input" name="q" maxlength="200" placeholder="e.g. a new hire">
+                <input type="text" id="demo-input" name="q" maxlength="200" placeholder="e.g. a new user account">
                 <button type="submit" class="btn btn--ghost btn--small">Ask</button>
               </div>
               <p class="small muted" style="margin-top:.5rem">Type a request; the nearest of the eight plays.</p>
@@ -87,7 +88,7 @@
             <noscript>
               <p class="demo-empty">
                 Playing a request needs JavaScript: this page loads two small scripts from this site and
-                nothing else, sends nothing anywhere and stores nothing. Without it, the joiner request is
+                nothing else, sends nothing anywhere and stores nothing. Without it, the new user account request is
                 written out as a static exchange on the <a href="../index.html#experience">home page</a>,
                 with the same inspection, card, verification and explanation.
               </p>
