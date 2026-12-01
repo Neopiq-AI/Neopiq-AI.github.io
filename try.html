@@ -67,7 +67,7 @@
       <h2><span class="step-num" aria-hidden="true">1</span> Choose the plan that fits</h2>
       <p class="muted">Start with the sentence that sounds like you.</p>
       <!-- @data:pricing-cards -->
-<div class="plan-cards plan-cards--3">
+<div class="plan-cards plan-cards--4">
   <article class="plan-card plan-card--msp" id="plan-msp">
     <p class="plan-card__statement">&ldquo;I manage Microsoft environments for customers.&rdquo;</p>
     <h3 class="plan-card__name">MSP</h3>
@@ -113,11 +113,34 @@
     <p class="plan-card__line">Start with a free first look: an administrator of your tenant starts it at once, with no form and no payment method - 15 questions today, 5 tomorrow and 3 the day after; ChatAdmin reads and checks, it changes nothing. Then buy the plan online, or we set it up with you directly.</p>
     <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=essential">Start your free first look</a></p>
   </article>
+  <article class="plan-card plan-card--enterprise" id="plan-enterprise">
+    <p class="plan-card__statement">&ldquo;We need governance, management reports and our other systems connected.&rdquo;</p>
+    <h3 class="plan-card__name">Enterprise</h3>
+    <p class="plan-card__scope">Standard + governance + reports + enterprise integrations</p>
+    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 990 <small>/ month</small></span> <small>incl. VAT</small></p>
+    <p class="plan-card__price">Microsoft Marketplace: <span class="plan-card__amount">CHF 900 <small>/ month</small></span> <small>plus applicable taxes</small> <span class="status status--planned">coming soon</span></p>
+    <p class="plan-card__users">5 ChatAdmin operators included; each additional operator CHF 88 / month incl. VAT (Direct) or CHF 80 / month plus applicable taxes (Microsoft Marketplace, coming soon).</p>
+    <p class="plan-card__users">Introductory price for the first 10 Enterprise organisations, locked for 12 months: CHF 649 / month incl. VAT (Direct) or CHF 590 / month plus applicable taxes (Microsoft Marketplace, coming soon); each additional operator CHF 50 / month incl. VAT (Direct) or CHF 45 / month plus applicable taxes (Microsoft Marketplace, coming soon).</p>
+    <p class="plan-card__line">Everything in Standard, including Microsoft Intune and Microsoft Defender read only, for organisations that need governance, management reports and their other systems connected.</p>
+    <p class="plan-card__line">Set up with you by contract: write to us and we agree the plan, the operators and the start date.</p>
+    <ul class="plan-card__org">
+      <li>CIO panel: findings, verified savings and the work done, for administrators and Observe members</li>
+      <li>Monthly management report (PDF)</li>
+      <li>ISO 27001 access-control evidence report</li>
+      <li>ServiceNow and Okta connectors <span class="status status--planned">coming soon</span></li>
+      <li>HR joiner / mover / leaver webhook: signed work items from your HR system, each change on an approval card <span class="status status--planned">coming soon</span></li>
+      <li>Approval outside the conversation: a pending change waits for an administrator and is decided later</li>
+      <li>Execution guarantee: every change read back from Microsoft, as in every plan</li>
+      <li>Approval in Microsoft Teams <span class="status status--planned">coming soon</span></li>
+      <li>Jira connector <span class="status status--planned">coming soon</span></li>
+      <li>Organisations with a paid Standard plan can try Enterprise free for 30 days, once, started from ChatAdmin's plans page: nothing is charged; afterwards the organisation is back on Standard and what only Enterprise uses is kept inactive until you order Enterprise <span class="status status--planned">coming soon</span></li>
+    </ul>
+    <p class="plan-card__action"><a class="btn btn--primary btn--small" href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Enterprise%20plan">Contact us</a></p>
+  </article>
 </div>
-<p class="plan-cards__note plan-cards__line" id="plan-enterprise">Larger organisations and teams of three or more administrators: the Enterprise plan is not open yet. Start with Standard and write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Enterprise%20plan">contact@neopiq.ai</a>.</p>
-<p class="plan-cards__note">Buy Essential, Standard or MSP online, directly from us: each card's buy now link opens ChatAdmin's start page and its checkout. A single organisation can begin with a free first look and an IT service provider with its free trial; we also set up your plan with you when you write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20plan">contact@neopiq.ai</a>.</p>
+<p class="plan-cards__note">Buy Essential, Standard or MSP online, directly from us: each card's buy now link opens ChatAdmin's start page and its checkout. Enterprise is set up with you by contract: its Contact us button writes to us. A single organisation can begin with a free first look and an IT service provider with its free trial; we also set up your plan with you when you write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20plan">contact@neopiq.ai</a>.</p>
 <p class="plan-cards__note"><a href="https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin" rel="noopener">Find ChatAdmin on Microsoft Marketplace &rarr;</a></p>
-<p class="plan-cards__note">Prices in Swiss francs per month: Essential and Standard per organisation, for one Microsoft tenant; MSP per service provider, with the managed customers above. No per-employee licensing, no execution credits. Two prices for the same plan: directly from us the price including VAT, billed by Paddle, our reseller and Merchant of Record - you can buy this way now; on Microsoft Marketplace the list price plus applicable taxes, billed by Microsoft - coming soon, ChatAdmin cannot be bought there yet. Neopiq GmbH is not registered for VAT. What a plan includes does not depend on where you buy it.</p>
+<p class="plan-cards__note">Prices in Swiss francs per month: Essential, Standard and Enterprise per organisation, for one Microsoft tenant, with the ChatAdmin operators each card names; MSP per service provider, with the managed customers above. No per-employee licensing, no execution credits. Two prices for the same plan: directly from us the price including VAT, billed by Paddle, our reseller and Merchant of Record - you can buy this way now; on Microsoft Marketplace the list price plus applicable taxes, billed by Microsoft - coming soon, ChatAdmin cannot be bought there yet. Neopiq GmbH is not registered for VAT. What a plan includes does not depend on where you buy it.</p>
 <p class="plan-cards__note"><strong>A plan is not Microsoft authority: it decides what ChatAdmin can do for your organisation and never adds Microsoft rights to anyone.</strong></p>
 <!-- @end -->
       <details class="faq__item mt-4">
@@ -220,7 +243,7 @@
         </details>
         <details class="faq__item">
           <summary>We are a larger organisation.</summary>
-          <p>Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Enterprise%20plan">contact@neopiq.ai</a> and we agree the scope with you.</p>
+          <p>Look at the <a href="#plan-enterprise">Enterprise plan</a>: it is set up with you by contract. Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Enterprise%20plan">contact@neopiq.ai</a> and we agree the plan, the operators and the start date with you.</p>
         </details>
       </div>
       <p class="small muted mt-4">Not ready to sign in? <a href="demo/">Try the demo</a>: eight requests on a sample environment, no sign-in.</p>
