@@ -29,6 +29,11 @@
   ChatAdmin. All three survive only as noindex <meta refresh> stubs that forward
   the old URLs; check-site.py fails the build if any is added here.
 
+  The German pages (WEB-DE, 2026-11-29) follow the English journey pages, in
+  the same order; their redirect stubs and de/404.html are absent for the same
+  reasons as the English ones. Each page names its other language with
+  hreflang alternates in its own <head> (check-site.py rule 15).
+
   /tools/level0/ is mounted at build time by build-site.py from the separate
   level0-web project; it is not a file in this source tree.
 -->
@@ -39,6 +44,11 @@
   <url><loc>https://neopiq.ai/security.html</loc></url>
   <url><loc>https://neopiq.ai/try.html</loc></url>
   <url><loc>https://neopiq.ai/contact.html</loc></url>
+
+  <url><loc>https://neopiq.ai/de/</loc></url>
+  <url><loc>https://neopiq.ai/de/security.html</loc></url>
+  <url><loc>https://neopiq.ai/de/try.html</loc></url>
+  <url><loc>https://neopiq.ai/de/contact.html</loc></url>
 
   <url><loc>https://neopiq.ai/imprint.html</loc></url>
   <url><loc>https://neopiq.ai/privacy.html</loc></url>
