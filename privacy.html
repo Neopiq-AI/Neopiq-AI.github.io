@@ -95,7 +95,9 @@
         </li>
         <li>
           If you write to <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> or telephone us,
-          we process what you send in order to answer you.
+          we process what you send in order to answer you; a mail assistant sorts messages to contact@,
+          and one it cannot sort by simple rules goes to Anthropic&rsquo;s Claude model (see
+          <a href="#writing-to-us">if you write to us</a>).
         </li>
         <li>
           ChatAdmin is a separate service from this website. If you sign in to it, it processes your
@@ -334,7 +336,9 @@
         conversation turn for the language model and processes it in the United States; the safeguard
         is the EU standard contractual clauses (Commission Implementing Decision (EU) 2021/914) with the
         Swiss addendum recognised by the FDPIC and, for UK data, the UK Addendum, all part of
-        Anthropic&rsquo;s data processing addendum. <strong>Paddle</strong> (United Kingdom) receives
+        Anthropic&rsquo;s data processing addendum. The same applies to a message to
+        <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> that Neopiq&rsquo;s mail assistant sends to
+        Anthropic (see <a href="#writing-to-us">if you write to us</a>). <strong>Paddle</strong> (United Kingdom) receives
         what is listed under <a href="#chatadmin-payment">Payments</a>; Switzerland recognises the
         United Kingdom as providing adequate protection. A copy of these safeguards can be requested at
         <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a>.
@@ -366,7 +370,24 @@
         <li>
           <strong>What is not done with it:</strong> it is not used for marketing and not added to any
           mailing list, and it is passed to nobody outside the company except the e-mail provider named
-          below.
+          below and, for a message to contact@neopiq.ai that simple rules cannot sort, Anthropic (next
+          point).
+        </li>
+        <li id="mail-assistant">
+          <strong>Automatic sorting and replies:</strong> messages to
+          <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> are read by Neopiq&rsquo;s mail assistant,
+          which sorts each message and passes it to the right person at Neopiq or to an internal system. A
+          message that simple rules cannot sort is sent, without its attachments (only their file names), to
+          Anthropic&rsquo;s Claude model in the United States, under the safeguards described under
+          <a href="#transfers">transfers outside your country</a>, to sort it. Anthropic may not train models
+          on it. A few kinds of message may receive an automatic reply: an acknowledgement of receipt, a
+          confirmation of receipt, or an acknowledgement of a request about your personal data. Each such
+          reply says it is automatic and contains no answer written by AI. You can always reach a person by
+          replying with the word PERSON. Nothing about you is decided automatically: legal matters,
+          complaints, contracts and anything about money are always handled by a person. A short AI summary
+          of your message and any reply drafted for our staff are deleted within <strong>48 hours</strong>. The
+          record of how a message was routed keeps only its date, the sender&rsquo;s domain, its category and
+          any deadline, for <strong>24 months</strong>.
         </li>
       </ul>
       <h3>Who carries it</h3>
@@ -378,7 +399,9 @@
         (Exchange Online, part of Neopiq&rsquo;s Microsoft 365) in Switzerland; Microsoft&rsquo;s mail
         filtering (Exchange Online Protection) may process it in the European Union / EFTA, which
         Switzerland recognises as providing adequate protection, under Microsoft&rsquo;s data protection
-        addendum. The published telephone number is a Swiss
+        addendum. A message to contact@neopiq.ai that the mail assistant cannot sort by simple rules is
+        also sent to Anthropic (see <a href="#mail-assistant">automatic sorting and replies</a>). The
+        published telephone number is a Swiss
         mobile number carried on a Swiss mobile network, and calls are not recorded.
       </p>
       <h3>How long it is kept</h3>
@@ -597,16 +620,27 @@
         <li>
           <strong>Activity log.</strong> Every change of access, every approval and every consent step
           is one line: who, what, before and after, when. Where the organisation&rsquo;s plan includes the
-          CIO panel, or during the Enterprise preview of a change trial, the log also records each change of a finding&rsquo;s state, each saving a later Microsoft read
+          CIO panel, or during an Enterprise trial or the Enterprise preview of a change trial, the log also records each change of a finding&rsquo;s state, each saving a later Microsoft read
           verified (the product code, the seats and, at the organisation&rsquo;s own price, the value), each change of
           the price list (the number of products, never a price) and each report built (which month or quarter, which
           sections had data and by whom; for the ISO 27001 evidence report only counts, no person) &mdash; never a
-          report&rsquo;s content. The organisation&rsquo;s ChatAdmin administrators see it under Activity.
+          report&rsquo;s content. Where the organisation uses the Enterprise plan&rsquo;s connectors, the log also records
+          each connection check (who ran it and which steps passed or failed), each switch of a connection between
+          shadow mode and execution, and the connectors&rsquo; own lines (for example a task taken or its result written
+          back). The organisation&rsquo;s ChatAdmin administrators see it under Activity.
         </li>
         <li>
           <strong>Plan and billing state.</strong> The customer record (tenant, the sign-in name of the
-          person who started, its progress), the plan, the trial, the subscription&rsquo;s status and
-          what the plan allows; for a managed service provider&rsquo;s trial request, also the company
+          person who started, its progress), the plan, the trial (including an Enterprise trial: who started it,
+          when, and when it ends), the subscription&rsquo;s status, the number of Operators and what the plan allows;
+          for the Enterprise introductory offer, a record that a Paddle subscription used one of its places
+          (Paddle&rsquo;s reference numbers and the dates, no name and no amount); and, once a connection check of the
+          organisation has passed every step on an instance its administrator marked as a test instance, the date of
+          the first such pass (per connector), which shows that the connection works; for a managed service
+          provider, from the day the price list first publishes a second
+          size band (Subscription Terms 9.4a), for each customer it manages the size band, the licensed-user count it
+          rests on with its date and the band notices; the fair-use notices of Subscription Terms 7.3, if any, with the
+          measure and its date; for a managed service provider&rsquo;s trial request, also the company
           name, the requesting person&rsquo;s sign-in name as the contact and the number of customers
           it manages.
         </li>
@@ -629,7 +663,7 @@
           administrator of its Microsoft tenant) answers a short form. ChatAdmin keeps the
           answers: a contact e-mail address (it may differ from the sign-in name), the type of company (an IT service
           provider or not), its size band, the Microsoft platforms in use, the role (with an optional text of up to 60
-          characters), whether Neopiq may send product news and, for an organisation with 250 or more employees whose ChatAdmin administrator asks for an Enterprise pilot, the time of that request and its optional message (up to 500 characters), which are e-mailed once to Neopiq staff through Neopiq&rsquo;s Microsoft 365; with them the signed-in person&rsquo;s sign-in name,
+          characters), whether Neopiq may send product news (requests for an Enterprise pilot made on an earlier version of the form &mdash; the time of the request and an optional message of up to 500 characters &mdash; are kept like the other answers); with them the signed-in person&rsquo;s sign-in name,
           the tenant id, the times of the answers and of the terms acceptance, the trial&rsquo;s state with its start
           and end, and whether the e-mail to Neopiq was sent. The answers are e-mailed to Neopiq staff through
           Neopiq&rsquo;s Microsoft 365 when the form is first sent and when the trial&rsquo;s state changes (for
@@ -687,6 +721,13 @@
           legitimate interest in that purpose, GDPR art. 6(1)(b) and (f); FADP art. 31 para. 1 and para. 2 lit.
           a).
         </li>
+        <li id="model-cost">
+          <strong>Internal model-cost records.</strong> For each paid and trial organisation, one line per AI
+          model call with the tenant ID, the time, the cost in US dollars, the source and the model &mdash;
+          never the question. Used to manage costs and fair use (Subscription Terms 7.3), never shown to
+          customers, kept for <strong>13 months</strong>, and removed with the organisation&rsquo;s data on
+          deletion.
+        </li>
         <li>
           <strong>How long.</strong> These records are kept while the organisation has a contract or
           trial. Two exceptions: the daily log of plan and billing events is deleted after
@@ -694,7 +735,7 @@
           <strong>90 days</strong> after it was last changed. When a contract or trial ends, the
           organisation can download its data for <strong>30 days</strong>; then everything ChatAdmin
           holds about that organisation is deleted (transcripts, organisation, member and activity
-          records, tenant profile, plan, connection and MSP records), except accounting records, which Swiss law requires
+          records, tenant profile, plan, connection and MSP records, and the Enterprise records described below), except accounting records, which Swiss law requires
           us to keep for ten years (art. 958f of the Code of Obligations), and records needed for a
           pending dispute or an authority&rsquo;s request, which we keep only as long as that need lasts.
           Nothing in the organisation&rsquo;s Microsoft tenant is deleted.
@@ -708,12 +749,19 @@
       <h3 id="chatadmin-payment">Payments</h3>
       <ul>
         <li>
-          Online payment in ChatAdmin is being prepared and is not open yet. When it is, payment is
-          handled by Paddle.com, which conducts the order process as reseller and merchant of record.
-          Card and payment details are entered on Paddle&rsquo;s checkout and never reach Neopiq.
+          Online payment in ChatAdmin is handled by Paddle.com, which conducts the order process as
+          reseller and merchant of record. Card and payment details are entered on Paddle&rsquo;s checkout
+          and never reach Neopiq.
         </li>
         <li>
-          ChatAdmin sends Paddle only its own reference numbers, the Microsoft tenant id and the plan,
+          For a plan agreed by contract (a Manual Order, Subscription Terms 3.4), Neopiq invoices the
+          organisation itself: it keeps the contract, the billing contact, the invoice address, the invoices
+          and their payment status, prepares the invoices in its accounting software bexio (bexio AG,
+          Switzerland) and keeps them for ten years, as Swiss accounting law requires (art. 958f of the Code
+          of Obligations).
+        </li>
+        <li>
+          ChatAdmin sends Paddle only its own reference numbers, the Microsoft tenant id, the plan and its quantities and, to fill in the checkout, the signed-in person&rsquo;s work e-mail address, which the person can change there,
           and keeps only Paddle&rsquo;s reference numbers and the subscription&rsquo;s state. What you
           enter at the checkout is collected by Paddle under its own terms; Paddle&rsquo;s checkout
           states that it shares the buyer&rsquo;s data with Neopiq GmbH for product fulfilment.
@@ -741,7 +789,9 @@
           reference, the tenant id and name, the state of the connection and of the consent (which
           permissions, when, by whom, with which roles), the Microsoft services detected, the
           connection&rsquo;s health and last error, the technicians (sign-in names, first and last
-          use) and the MSP&rsquo;s safety settings for that customer. When the MSP disconnects a
+          use), the MSP&rsquo;s safety settings for that customer, the MSP&rsquo;s Enterprise seats (how many it pays
+          for, which customer holds one, since when and who assigned it), and whether a customer with its own Enterprise
+          plan lets its MSP see its Enterprise reports (on or off, when, who decided). When the MSP disconnects a
           customer, that customer&rsquo;s tenant profile is deleted at once and its connection records
           30 days later; only the fact that the connection existed, its dates and the MSP&rsquo;s own
           reference stay with the MSP&rsquo;s organisation as its billing record. A connected customer
@@ -793,10 +843,15 @@
           never based on it: every change reads the tenant again.
         </li>
         <li>
-          <strong>What it is used for.</strong> Only to serve that customer: better answers, its
+          <strong>What it is used for.</strong> To serve that customer: better answers, its
           MSP&rsquo;s view of it (for an MSP, also totals across that MSP&rsquo;s own customers &mdash;
           counts only, shown only to the MSP&rsquo;s own members, a number from one or two customers shown
-          as &ldquo;fewer than 3&rdquo;), and recommendations about the tenant&rsquo;s own state.
+          as &ldquo;fewer than 3&rdquo;), and recommendations about the tenant&rsquo;s own state. From the day the
+          price list first publishes a second size band for managed customers (Subscription Terms 9.4a), the profile of
+          a customer managed by an MSP will also hold its licensed user count (the number of users with at least one
+          Microsoft licence, a count only), and that number has a second use: it sets the customer&rsquo;s size band,
+          and so the MSP&rsquo;s price for it. Until then the profile holds no such count and every managed customer
+          is in the first band.
           Operational recommendations, for example unassigned licences, are shown until the
           organisation&rsquo;s ChatAdmin administrator switches them off. A recommendation to buy or
           upgrade a Microsoft product is shown only after the ChatAdmin administrator of the organisation
@@ -823,7 +878,8 @@
       <h3 id="cio-panel">The CIO panel&rsquo;s findings record</h3>
       <p>
         Where an organisation&rsquo;s plan includes the CIO panel (the Enterprise plan; for an MSP&rsquo;s customer,
-        through the MSP&rsquo;s plan), or during the Enterprise preview of a change trial (Subscription Terms 5.1c),
+        through the MSP&rsquo;s plan), during an Enterprise trial (Subscription Terms 5.1d), or during the Enterprise
+        preview of a change trial (Subscription Terms 5.1c),
         ChatAdmin keeps a findings record for the tenant next to its tenant profile. It
         is kept only for a tenant whose organisation has seen the tenant-profile notice, keeps operational
         recommendations switched on and is not a very small tenant (see above).
@@ -857,7 +913,8 @@
         </li>
         <li>
           <strong>Who sees it.</strong> The organisation&rsquo;s ChatAdmin administrators and Observe members; for an
-          MSP&rsquo;s customer, the active members of that MSP. Administrators can download the findings and the
+          MSP&rsquo;s customer that holds Enterprise (Subscription Terms 6.1a), the active members of that MSP, who see
+          money only at the MSP&rsquo;s own prices. Administrators can download the findings and the
           prices in the organisation export. The findings record is never used for Neopiq&rsquo;s marketing and never
           shown to other customers.
         </li>
@@ -868,6 +925,83 @@
           organisation&rsquo;s other records at the end of the contract. A
           closed or dismissed finding is dropped <strong>13 months</strong> after it closed. The activity-log lines
           about findings, verified savings and reports stay with the activity log.
+        </li>
+      </ul>
+
+      <h3 id="enterprise">Enterprise: connected systems, inbound events and approvals outside the conversation</h3>
+      <p>
+        Where an organisation has the Enterprise plan or its 30-day trial (Subscription Terms 5.1d) and Neopiq has
+        switched the component on for it, ChatAdmin processes the following on the organisation&rsquo;s behalf, as
+        its processor under the Data Processing Agreement.
+      </p>
+      <ul>
+        <li>
+          <strong>ServiceNow.</strong> ChatAdmin keeps the address of the organisation&rsquo;s ServiceNow instance and
+          the Entra scope it configured. For each task the organisation marked ready for ChatAdmin it keeps a task
+          record: the task number, the action and its parameters (for example the sign-in name of the user concerned),
+          the status, and the approver&rsquo;s sign-in name. The action and its parameters &mdash; never the
+          ticket&rsquo;s text &mdash; reach the language model (see <a href="#chatadmin-model">the language model</a>)
+          as one fixed request. ChatAdmin writes your sign-in name into the outcome of a task you approve. A task
+          record is kept for 90 days after the task reached its final state and deleted after that, at the latest
+          with the organisation&rsquo;s other records.
+        </li>
+        <li>
+          <strong>Okta.</strong> ChatAdmin keeps the address of the organisation&rsquo;s Okta org and the client ID of
+          its Okta app. What it reads about an Okta user for a page or a connection check (status, groups, MFA factor
+          types, assigned apps) is not stored and is not sent to the language model, except that in shadow mode a
+          proposal keeps the target user&rsquo;s Okta ID, login and status (below). The approved change, its
+          read-back and evidence &mdash; including your ChatAdmin sign-in name and Okta user ID &mdash; are recorded
+          in the conversation&rsquo;s transcript and the activity log.
+        </li>
+        <li>
+          <strong>Shadow mode and the connection check.</strong> A new connection starts in shadow mode: ChatAdmin
+          reads and records, for each task or change, what it would do with a short explanation (a proposal), and
+          executes and writes back nothing until an administrator switches execution on. A ServiceNow proposal names
+          the task, the action and its parameters; an Okta proposal names the target user&rsquo;s Okta ID, login and
+          status, the group where the change names one, and the action. ChatAdmin keeps the newest 200 proposals per
+          organisation, each for at most 90 days, with an administrator&rsquo;s mark (right or wrong), that
+          person&rsquo;s sign-in name and the time; they are in the organisation export. Proposals are made by
+          ChatAdmin&rsquo;s own rules, not by the language model. A connection check only reads, except that on a
+          ServiceNow instance the administrator marked as a test instance it creates one labelled draft test task and
+          deletes it within the same run; each check is a line in the activity log (who ran it and which steps passed
+          or failed).
+        </li>
+        <li>
+          <strong>Inbound HR events.</strong> The organisation&rsquo;s HR system can send ChatAdmin signed joiner,
+          mover and leaver events. An event carries only the fields listed in the Data Processing Agreement
+          (Annex 1 (q)): names, sign-in name, dates, department, job title, usage location, the manager&rsquo;s or
+          handover person&rsquo;s sign-in name, and licence and group names &mdash; never salary, contract type,
+          reason for leaving, date of birth, private contact details, nationality or health data. ChatAdmin keeps the
+          event&rsquo;s fields until an administrator prepares or dismisses the work item, and at the latest 30 days
+          after receipt; then only a status line without personal data, for 90 days. A prepared request reaches the
+          language model like a typed request. ChatAdmin makes no decision about the people named: the organisation
+          has already taken the decision, and ChatAdmin prepares the IT access changes for an administrator&rsquo;s
+          approval. The organisation&rsquo;s records hold the endpoint&rsquo;s ID and when its signing secret was
+          created or rotated, and by whom; the secret itself is kept only in Neopiq&rsquo;s key vault in Switzerland.
+        </li>
+        <li>
+          <strong>Approvals outside the conversation.</strong> So that the person who raised a card can answer it from
+          elsewhere within its 15 minutes, ChatAdmin keeps a record of the card (the change it describes, its target,
+          the sign-in names of the person who raised it and of the person who decided it, and the outcome); it is kept
+          for 90 days after the card was decided or expired and deleted after that, at the latest with the
+          organisation&rsquo;s other records.
+        </li>
+        <li>
+          <strong>After an Enterprise trial, or a move to another plan.</strong> These records are kept inactive for
+          30 days, so that an Enterprise plan bought or ordered in that period continues with them, and deleted after
+          that, at the latest with the organisation&rsquo;s other records. At the end of a contract they are deleted
+          with the organisation&rsquo;s other records. The CIO panel&rsquo;s findings record follows its own rule
+          (above).
+        </li>
+        <li id="connector-diagnostics">
+          <strong>Diagnostics for Neopiq.</strong> When a step of a connection check fails, ChatAdmin writes one line
+          to Neopiq&rsquo;s own operational records with exactly these fields: the line&rsquo;s format version, the
+          time, the connector, the step, the error class, the error code, the HTTP status the other system answered,
+          ChatAdmin&rsquo;s version and a SHA-256 hash of the tenant id &mdash; never an instance or org address, a
+          name, a sign-in name, the content of a ticket or a user record, a token or the tenant id itself. Neopiq is the
+          controller of these lines and uses them only to make the connectors work, by finding and fixing why
+          connections fail (legal basis: our legitimate interest in a working, secure service, GDPR art. 6(1)(f); FADP
+          art. 31 para. 1). The lines are deleted 90 days after they were written.
         </li>
       </ul>
 
@@ -903,10 +1037,11 @@
         <table>
           <thead><tr><th scope="col">Purpose</th><th scope="col">Data used</th><th scope="col">Never used</th><th scope="col">Legal basis</th></tr></thead>
           <tbody>
-            <tr><td>Operating the service: sign-in, sessions, keeping the service available, answering a support request you send</td><td>sign-in identity, session records, organisation and member records, operations logs; for a support request, the conversations that request concerns</td><td>anything else of your tenant</td><td>performance of the contract with your organisation and our legitimate interest in a working, secure service (GDPR art. 6(1)(b) and (f); FADP art. 31 para. 1 and para. 2 lit. a). For the content of your conversations we act on your organisation&rsquo;s instructions as its processor.</td></tr>
+            <tr><td>Operating the service: sign-in, sessions, keeping the service available, answering a support request you send</td><td>sign-in identity, session records, organisation and member records, operations logs; for a support request, the conversations that request concerns; where Neopiq measures use to keep it fair (Subscription Terms 7.3), how much each organisation and each managed tenant asks ChatAdmin to do &mdash; never what it asks</td><td>anything else of your tenant</td><td>performance of the contract with your organisation and our legitimate interest in a working, secure service (GDPR art. 6(1)(b) and (f); FADP art. 31 para. 1 and para. 2 lit. a). For the content of your conversations we act on your organisation&rsquo;s instructions as its processor.</td></tr>
             <tr><td>Security: detecting and investigating abuse, attacks and malfunctions</td><td>operations and storage access logs, the activity log; conversation content only as far as an incident requires</td><td>-</td><td>legitimate interest in security (GDPR art. 6(1)(f); FADP art. 31 para. 1)</td></tr>
-            <tr><td>Billing and contract administration</td><td>plan, trial, subscription and payment-status records, Paddle&rsquo;s reference numbers, the contact named in a trial request, MSP connection records; accounting records</td><td>conversation content, tenant data</td><td>performance of the contract (GDPR art. 6(1)(b)); our legal duty to keep accounting records for ten years (GDPR art. 6(1)(c); Code of Obligations art. 958f)</td></tr>
+            <tr><td>Billing and contract administration</td><td>plan, trial, subscription and payment-status records, Paddle&rsquo;s reference numbers, the contact named in a trial request, MSP connection records and Enterprise seats; once size bands apply (Subscription Terms 9.4a), a managed customer&rsquo;s size band and the licensed user count it rests on; where Neopiq measures use, the measures per organisation and per managed tenant (counts and Neopiq&rsquo;s own cost, never content); accounting records</td><td>conversation content; tenant data other than, once size bands apply, the licensed user count of a managed customer</td><td>performance of the contract (GDPR art. 6(1)(b)); our legal duty to keep accounting records for ten years (GDPR art. 6(1)(c); Code of Obligations art. 958f)</td></tr>
             <tr><td>Trials: running the change trial and its waiting list, writing to the contact about the trial, and checking that an organisation that asks for the MSP trial is an IT service provider</td><td>the answers of the change trial form; the MSP verification record and its evidence; plan and trial records</td><td>conversation content; tenant data other than the verification reads described above</td><td>performance of the trial contract and steps before a contract (GDPR art. 6(1)(b); FADP art. 31 para. 2 lit. a); after the trial, our legitimate interest in following up a business contact who asked for a trial, with a right to object to follow-up e-mails at any time (GDPR art. 6(1)(f) and art. 21; FADP art. 31 para. 1 and art. 30 para. 2 lit. b); our legitimate interest in keeping the MSP trial for IT service providers (GDPR art. 6(1)(f); FADP art. 31 para. 1)</td></tr>
+            <tr><td>Connector diagnostics: making the connectors to ServiceNow and Okta work, by finding and fixing why connections fail</td><td>for each failed step of a connection check, one line with its format version, the time, the connector, the step, the error class and code, the HTTP status, ChatAdmin&rsquo;s version and a SHA-256 hash of the tenant id (kept 90 days); the date on which an organisation&rsquo;s check first passed every step on a test instance</td><td>names, sign-in names, instance or org addresses, ticket or user content, tokens, tenant ids</td><td>our legitimate interest in a working, secure service (GDPR art. 6(1)(f); FADP art. 31 para. 1)</td></tr>
             <tr><td>Product news by e-mail</td><td>the contact e-mail address of the change trial form, only where its product-news box was ticked and that address is the sign-in name of the person who ticked it</td><td>everything else</td><td>consent (GDPR art. 6(1)(a); FADP art. 31 para. 1), which can be withdrawn at any time through the unsubscribe link in every product-news e-mail, in ChatAdmin or at contact@neopiq.ai</td></tr>
             <tr><td>Business metrics: how many organisations sign in, choose a plan, connect, get a first answer and stay active, and how long these steps take</td><td>Neopiq&rsquo;s commercial and organisation records - including MSP connection records and organisations&rsquo; activity logs - read by a scheduled job with a read-only identity that uses only states, dates and counts and writes only totals and durations</td><td><strong>conversation transcripts and tenant profiles are never read</strong>; from the activity log only the kind and time of each line are used, never a finding, a product, a value or a price; the results contain no names, sign-in names, e-mail addresses or tenant ids, and no figure based on fewer than three organisations</td><td>our legitimate interest in understanding and improving our product (GDPR art. 6(1)(f)); under Swiss law, processing for purposes not related to persons, with results that identify no one (FADP art. 31 para. 2 lit. e)</td></tr>
           </tbody>
@@ -938,8 +1073,9 @@
         recipient; see <a href="#feedback-form">the feedback form</a>.
       </p>
       <p>
-        For correspondence: the mail and telephony providers that carry it, and nobody else &mdash;
-        see <a href="#writing-to-us">writing to us</a>.
+        For correspondence: the mail and telephony providers that carry it and, for a message to
+        contact@neopiq.ai that the mail assistant cannot sort by simple rules, Anthropic (the Claude
+        model, United States), and nobody else &mdash; see <a href="#writing-to-us">writing to us</a>.
       </p>
       <p>
         For ChatAdmin, as described under <a href="#admin-agent">ChatAdmin</a>. The full list of our
@@ -959,8 +1095,20 @@
           including what the reads of your tenant return, and processes it in the United States.
         </li>
         <li>
-          <strong>Paddle</strong> &mdash; payments, once online payment opens; it receives Neopiq&rsquo;s
-          reference numbers, your tenant id and the plan, and what you enter at its checkout.
+          <strong>Paddle</strong> &mdash; online payments; it receives Neopiq&rsquo;s own reference numbers, the
+          Microsoft tenant id, the plan and its quantities and, to fill in the checkout, the signed-in person&rsquo;s
+          work e-mail address, which the person can change there, and what you enter at its checkout.
+        </li>
+        <li>
+          <strong>bexio</strong> &mdash; Neopiq&rsquo;s accounting software (bexio AG, Switzerland), for the invoices
+          of plans agreed by contract: the contract, the billing contact, the invoice address and the invoices (see
+          <a href="#chatadmin-payment">payments</a>).
+        </li>
+        <li>
+          <strong>Your organisation&rsquo;s connected systems</strong>, if it has the Enterprise plan and connects
+          them: ChatAdmin sends your ServiceNow instance the outcome of a task with the approver&rsquo;s sign-in name
+          and the evidence, and sends your Okta org the change an administrator approved. These systems are your
+          organisation&rsquo;s own; ChatAdmin sends nothing to them that your organisation did not set up.
         </li>
         <li>
           <strong>Your managed service provider</strong>, if your organisation has connected one: its
@@ -997,7 +1145,9 @@
           <strong>Correspondence</strong> &mdash; deleted no later than 24 months after the last
           message in an exchange, except where it becomes part of a contract or matters for the
           books, in which case Swiss accounting law (OR Art. 958f) sets ten years. See
-          <a href="#writing-to-us">if you write to us</a>.
+          <a href="#writing-to-us">if you write to us</a>. The mail assistant&rsquo;s routing record
+          (date, sender&rsquo;s domain, category, any deadline) &mdash; 24 months; its short AI summary of a
+          message and any reply drafted for our staff &mdash; deleted within 48 hours.
         </li>
         <li>
           <strong>Messages sent with the feedback form</strong> &mdash; 24 months after they arrived (earlier on
@@ -1032,6 +1182,25 @@
         <li>
           <strong>CIO panel findings record</strong> &mdash; deleted with the tenant profile; a closed or dismissed
           finding 13 months after it closed.
+        </li>
+        <li>
+          <strong>Enterprise records</strong> &mdash; ServiceNow task records and parked cards kept for 90 days after
+          their final state, then deleted, at the latest with the organisation&rsquo;s other records; inbound event
+          data when its work item is resolved, at the latest 30 days after receipt, and its status line (no personal
+          data) 90 days after that; shadow-mode proposals: the newest 200 per organisation, each for at most 90 days;
+          Okta data read for a page not stored, except what a shadow-mode proposal keeps. After an Enterprise trial, or a move to another plan: kept inactive for 30 days, then deleted, at
+          the latest with the organisation&rsquo;s other records.
+        </li>
+        <li>
+          <strong>Internal model-cost records</strong> &mdash; 13 months; removed with the
+          organisation&rsquo;s data on deletion.
+        </li>
+        <li>
+          <strong>Connector diagnostics</strong> &mdash; 90 days after the line was written (Neopiq&rsquo;s own
+          operational record, codes only; see <a href="#connector-diagnostics">diagnostics for Neopiq</a>).
+        </li>
+        <li>
+          <strong>Contract invoices</strong> &mdash; ten years (art. 958f of the Code of Obligations).
         </li>
         <li>
           <strong>Change trial form</strong> &mdash; deleted at once when the organisation leaves the waiting
@@ -1115,15 +1284,15 @@
         collects data is added: another form, an account, a newsletter, a payment step, an embedded
         video, or the cloud reporting step described on the <a href="pricing.html">pricing page</a>
         as not yet open. For ChatAdmin, the section on <a href="#admin-agent">ChatAdmin</a> is updated
-        when what ChatAdmin keeps, or for how long, changes &mdash; for example when online payment
-        opens. We announce material changes to the ChatAdmin part of this notice to customers&rsquo;
+        when what ChatAdmin keeps, or for how long, changes &mdash; for example when a new Enterprise
+        component is switched on. We announce material changes to the ChatAdmin part of this notice to customers&rsquo;
         ChatAdmin administrators in ChatAdmin or by e-mail before they take effect.
       </p>
       <p>
         The current version is always the one published on this page.
       </p>
       <p class="small muted">
-        This version is effective from 29 November 2026.
+        This version is effective from 3 December 2026.
       </p>
 
     </div>
