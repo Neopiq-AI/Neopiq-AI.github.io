@@ -10,7 +10,7 @@
  *     sign-in" (only once the hub has answered, or at the 45 s cap),
  *   - rotates three short facts (all three stay visible with reduced motion, and without JavaScript),
  *   - forwards with location.replace (so Back returns to the page before, never into a loop) to the visible link's
- *     address plus ?plan=msp|standard|essential, ?via=<channel>, ?ref=<invitation code> and ?signin=1 (the site's
+ *     address plus ?plan=msp|standard|essential|enterprise, ?via=<channel>, ?ref=<invitation code> and ?signin=1 (the site's
  *     "Sign in" links: the hub then leads with Sign in) when the page was opened with them (each validated; nothing
  *     else is carried).
  * The address comes from the page's own link (a[data-product]); this file writes no address. Nothing is stored.
@@ -105,10 +105,10 @@
     var link = q('a[data-product]');
     if (!link) { return; }
     var base = link.getAttribute('href');
-    // carried on to /start: the plan (msp|standard|essential), the entry channel (via=marketplace|linkedin|...)
+    // carried on to /start: the plan (msp|standard|essential|enterprise; ENTONLINE 2026-12-02), the entry channel (via=marketplace|linkedin|...)
     // and an invitation code (ref=...); each validated so nothing else from the address reaches the hub
     var qs = window.location.search || '', keep = [];
-    var m = /[?&]plan=(msp|standard|essential)(?:&|$)/.exec(qs);
+    var m = /[?&]plan=(msp|standard|essential|enterprise)(?:&|$)/.exec(qs);
     if (m) keep.push('plan=' + m[1]);
     var v = /[?&]via=([a-z][a-z0-9-]{1,23})(?:&|$)/.exec(qs);
     if (v) keep.push('via=' + v[1]);
