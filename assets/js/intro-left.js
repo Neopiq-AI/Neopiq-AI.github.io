@@ -16,10 +16,18 @@
   'use strict';
   var HUB = 'https://app.neopiq.ai';
 
+  /* The words per page language (render.py LANGUAGES; WEBFR 2026-12-03: French); English for any other language. */
+  var WORDS = {
+    en: { none: ' (all places taken)', left: ' ({n} left)' },
+    de: { none: ' (alle Plätze vergeben)', left: ' (noch {n} frei)' },
+    fr: { none: ' (toutes les places sont prises)', left: ' (plus que {n})' }
+  };
+
   function words(left, offered) {
-    var de = (document.documentElement.getAttribute('lang') || '').indexOf('de') === 0;
-    if (!offered || left < 1) { return de ? ' (alle Plätze vergeben)' : ' (all places taken)'; }
-    return de ? ' (noch ' + left + ' frei)' : ' (' + left + ' left)';
+    var lang = (document.documentElement.getAttribute('lang') || '').slice(0, 2);
+    var w = WORDS.hasOwnProperty(lang) ? WORDS[lang] : WORDS.en;
+    if (!offered || left < 1) { return w.none; }
+    return w.left.replace('{n}', String(left));
   }
 
   function fill() {

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sécurité – ce que ChatAdmin lit et modifie, ce qu’il ne fait jamais, et qui approuve</title>
+<meta name="description" content="Comment ChatAdmin protège votre tenant Microsoft&nbsp;: vos propres droits Microsoft, jamais plus&#8239;; chaque modification approuvée par une personne et relue depuis Microsoft&#8239;; ce qu’il modifie par domaine et ce qu’il ne fait jamais&#8239;; transcriptions stockées dans Microsoft Azure, Switzerland North.">
+<link rel="canonical" href="https://neopiq.ai/fr/security.html">
+<!-- @include:alternates -->
+<link rel="alternate" hreflang="en" href="https://neopiq.ai/security.html">
+<link rel="alternate" hreflang="de" href="https://neopiq.ai/de/security.html">
+<link rel="alternate" hreflang="fr" href="https://neopiq.ai/fr/security.html">
+<link rel="alternate" hreflang="x-default" href="https://neopiq.ai/security.html">
+<!-- @end -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neopiq">
+<meta property="og:title" content="Sécurité – ce que ChatAdmin lit et modifie, ce qu’il ne fait jamais, et qui approuve">
+<meta property="og:description" content="Comment ChatAdmin protège votre tenant Microsoft&nbsp;: vos propres droits Microsoft, jamais plus&#8239;; chaque modification approuvée par une personne et relue depuis Microsoft&#8239;; ce qu’il modifie par domaine et ce qu’il ne fait jamais&#8239;; transcriptions stockées dans Microsoft Azure, Switzerland North.">
+<meta property="og:url" content="https://neopiq.ai/fr/security.html">
+<meta property="og:locale" content="fr_CH">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- @include:header -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../fr/index.html">
+      <span class="brand__mark" aria-hidden="true">N</span>
+      <span class="brand__text">Neopiq<span class="brand__sub">ChatAdmin &ndash; l&rsquo;administration Microsoft par la conversation</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle__box">
+      <label for="nav-toggle" class="nav-toggle"><span class="nav-toggle__icon" aria-hidden="true"></span><span class="nav-toggle__text">Menu</span></label>
+      <ul class="nav-list">
+        <li><a href="../demo/" hreflang="en">Démo</a></li>
+        <li><a href="../fr/security.html" aria-current="page">Sécurité</a></li>
+        <li><a href="../fr/try.html#plans">Tarifs</a></li>
+        <li><a href="../app.html?signin=1" hreflang="en">Se connecter</a></li>
+      </ul>
+      <a class="btn btn--primary btn--small site-nav__open" href="../fr/try.html" title="Choisissez votre formule et démarrez gratuitement">Démarrer gratuitement</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Langue"><a href="../security.html" hreflang="en" lang="en" aria-label="English">EN</a><span aria-hidden="true">|</span><a href="../de/security.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><a href="../fr/security.html" hreflang="fr" lang="fr" aria-label="Français" aria-current="true">FR</a></nav>
+  </div>
+  <script src="../assets/js/wake.js" defer></script>
+</header>
+<!-- @end -->
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Sécurité</h1>
+      <p class="lead">ChatAdmin lit votre environnement Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft Power Platform, Microsoft Intune et Microsoft Defender avec vos propres droits Microsoft, et n’effectue une modification que lorsqu’une personne l’approuve. Voici comment il reste sous votre contrôle.</p>
+      <ul class="bullets bullets--large" aria-label="En bref">
+        <li><strong>Vos droits, jamais plus</strong> &ndash; connexion déléguée, aucune clé ni aucun secret Neopiq dans votre tenant.</li>
+        <li><strong>Une personne approuve chaque modification</strong> &ndash; un logiciel ne peut que refuser.</li>
+        <li><strong>Relu depuis Microsoft</strong> après chaque étape.</li>
+        <li><strong>Rien ne s’exécute entre vos échanges</strong> &ndash; aucune tâche planifiée.</li>
+        <li><strong>Transcriptions dans la région Switzerland North</strong>, supprimées après 90 jours.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="signin">
+    <div class="wrap narrow">
+      <h2>Connexion et raccordement</h2>
+      <ul class="bullets">
+        <li>Vous vous connectez avec votre compte professionnel Microsoft, avec des étendues d’identité uniquement. ChatAdmin apprend votre nom, votre nom de connexion et l’identifiant de votre tenant, et les affiche sur chaque carte.</li>
+        <li>La connexion ne demande aucun accès administratif&#8239;; rien n’est lu ni modifié dans votre tenant. Le jeton de connexion est vérifié une fois, puis supprimé.</li>
+        <li>Une organisation qui dispose d’une formule ChatAdmin l’utilise dans son propre tenant. Sans formule, un administrateur démarre le premier aperçu gratuit ou choisit une formule.</li>
+        <li>Pour connecter votre organisation, un Administrateur général accepte le consentement Microsoft pour les autorisations que ChatAdmin utilise pour lire&#8239;; certains domaines demandent leur propre consentement lors de leur première utilisation. Les autorisations pour les modifications sont demandées séparément, par domaine, la première fois qu’une modification y est effectuée, et un administrateur les accepte sur la page de consentement de Microsoft. Rien n’est installé, et aucune clé ni aucun secret Neopiq n’est conservé dans votre tenant.</li>
+        <li>ChatAdmin travaille ensuite avec votre propre connexion Microsoft déléguée&nbsp;: il ne lit et ne modifie que ce que vous pourriez lire et modifier vous-même dans les centres d’administration Microsoft, jamais plus.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="approval">
+    <div class="wrap narrow">
+      <h2>Une personne approuve chaque modification</h2>
+      <p>Les lectures s’exécutent immédiatement. Chaque modification attend dans ChatAdmin une carte d’approbation (dans l’application «&nbsp;Approve&nbsp;» / «&nbsp;Reject&nbsp;»), et une personne connectée décide&nbsp;:</p>
+      <ul class="bullets">
+        <li>La carte indique ce qui va changer, où, et ce que cela signifie. Les étapes, les vérifications effectuées par ChatAdmin et les droits Microsoft dont la modification a besoin figurent sous «&nbsp;Details&nbsp;».</li>
+        <li>Une personne approuve. Rien n’est approuvé par un logiciel&#8239;; une vérification automatique peut seulement refuser.</li>
+        <li>Une modification courante, ou réversible, demande un clic. Une modification irréversible vous demande d’abord de saisir le nom de sa cible.</li>
+        <li>La catégorie de modifications au risque le plus élevé n’est pas encore disponible&nbsp;: les paramètres à l’échelle du tenant ou touchant une frontière de sécurité, comme le consentement pour une application au nom de tout le tenant, les rôles d’annuaire privilégiés, les stratégies de protection contre la perte de données à l’échelle du tenant ou la suppression d’un groupe de ressources Azure.</li>
+        <li>Restée sans réponse pendant 15 minutes, une carte est automatiquement refusée&nbsp;: le silence ne vaut jamais un oui.</li>
+        <li>Chaque carte est liée à son tenant, à la personne qui approuve, à l’opération, à sa cible et à ses paramètres, et ceux-ci sont revérifiés au moment de l’approbation&nbsp;: si quelque chose a changé, l’approbation est refusée.</li>
+        <li>Après chaque étape, l’objet est relu depuis Microsoft, et le résultat rend compte de cet état. Le journal d’activité de votre organisation enregistre qui a approuvé quoi, et quand.</li>
+        <li>Le premier aperçu gratuit ne fait que lire&#8239;; les modifications nécessitent un essai ou une formule.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="limits">
+    <div class="wrap narrow">
+      <h2>Ce qu’il lit, ce qu’il modifie et ce qu’il ne fait jamais</h2>
+      <p>Il lit les objets d’annuaire, les licences, les codes d’erreur de connexion, les stratégies d’accès conditionnel, la taille et les autorisations des boîtes aux lettres, l’appartenance à Teams et à SharePoint, les rapports d’utilisation, les ressources et les coûts Azure, les environnements Power Platform et les agents Copilot Studio, les informations Intune ainsi que les incidents et les alertes Microsoft Defender, dans les limites des droits de la personne qui pose la question.</p>
+      <p><strong>Ce qu’il modifie, par domaine</strong>, chaque modification sur une carte qu’une personne approuve&nbsp;:</p>
+      <ul class="bullets">
+        <li>Microsoft Entra&nbsp;: utilisateurs (y compris la déconnexion d’un utilisateur de toutes ses sessions), groupes et leurs membres, licences, invitations d’invités, inscriptions d’applications et applications d’entreprise avec leurs autorisations d’API et leurs certificats, et rôles d’annuaire non privilégiés.</li>
+        <li>Microsoft 365&nbsp;: équipes et leurs membres, dossiers SharePoint et qui peut les ouvrir, transfert du OneDrive d’un utilisateur qui part à un collègue, et applications Teams. Boîtes aux lettres&nbsp;: lecture seule.</li>
+        <li>Microsoft Azure&nbsp;: groupes de ressources, ressources, balises, déploiements de modèles et attributions de rôles.</li>
+        <li>Microsoft Power Platform&nbsp;: environnements, leurs paramètres et utilisateurs, Dataverse, sauvegardes d’environnements, stratégies de protection contre la perte de données pour des environnements individuels, propriétaires d’applications, et activation ou désactivation de flux.</li>
+        <li>Microsoft Intune et Microsoft Defender&nbsp;: lecture seule.</li>
+      </ul>
+      <h3>Pourquoi l’écran de consentement de Microsoft affiche des autorisations plus larges</h3>
+      <p>Certaines autorisations Microsoft demandées par ChatAdmin sont plus larges que ces opérations&nbsp;: Microsoft ne propose Azure, Power Platform et Dataverse qu’avec des autorisations qui permettent n’importe quelle modification dans les limites de vos propres droits, et Files.Read.All et Sites.Read.All permettraient de lire le contenu des fichiers. Le code de ChatAdmin ne les utilise que pour les lectures et les modifications approuvées énumérées ici, et ne lit jamais le contenu des fichiers. La liste complète figure dans la <a href="../service.html" hreflang="en">description du service (Service Description, en anglais)</a>.</p>
+      <p><strong>Il ne fait jamais ceci&nbsp;:</strong></p>
+      <ul class="bullets bullets--never">
+        <li>Lire le contenu d’un message, d’un rendez-vous de calendrier, d’un chat ou d’un fichier</li>
+        <li>Créer un secret client, afficher ou conserver un mot de passe, ou lire un secret dans un coffre (le premier mot de passe d’un nouvel utilisateur est aléatoire, doit être changé à la première connexion, et n’est jamais affiché ni conservé)</li>
+        <li>Attribuer le rôle Administrateur général ou un autre rôle d’annuaire privilégié, ou accorder le rôle Propriétaire (Owner) ou un autre rôle qui gère les accès dans Azure</li>
+        <li>Modifier une boîte aux lettres &ndash; les boîtes aux lettres sont en lecture seule&nbsp;: pas de transfert, pas d’autorisations, pas de suppression (la suppression d’un utilisateur, qui entraîne celle de sa boîte aux lettres, peut être annulée pendant 30 jours)</li>
+        <li>Supprimer de lui-même une équipe, un site ou un fichier</li>
+        <li>Modifier l’accès conditionnel, les méthodes d’authentification, les domaines ou les paramètres à l’échelle du tenant</li>
+        <li>Agir dans votre tenant entre vos échanges&nbsp;: rien ne le lit ni ne le modifie selon une planification</li>
+      </ul>
+      <p class="small muted" id="no-decisions-about-people">Aucune décision concernant des personnes. ChatAdmin administre des comptes et des paramètres informatiques Microsoft. Il ne prend aucune décision concernant des personnes &ndash; ni sur une embauche, ni sur la fin d’un contrat de travail, la performance, la rémunération, la solvabilité ou tout autre aspect concernant un individu. Lorsque votre organisation a déjà décidé qu’une personne arrive ou part, ChatAdmin prépare les modifications des comptes, et votre administrateur approuve chacune d’elles.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="data">
+    <div class="wrap narrow">
+      <h2>Données</h2>
+      <ul class="bullets">
+        <li>Les conversations (demandes, réponses, cartes, décisions) sont conservées sous forme de transcriptions dans le stockage Microsoft Azure propre à Neopiq, dans la région Switzerland North, après suppression des valeurs qui ressemblent à des secrets.</li>
+        <li>Ce que ChatAdmin lit est transmis au modèle de langage d’Anthropic, qui le traite aux États-Unis&#8239;; tout ce qui ressemble à une clé ou à un mot de passe est masqué au préalable. Nos sous-traitants ultérieurs&nbsp;: <a href="../subprocessors.html" hreflang="en">subprocessors.html</a>.</li>
+        <li>Nos représentants au sens de l’article 27 du RGPD et du RGPD britannique (UK GDPR), avec leurs adresses postales et e-mail&nbsp;: <a href="../subprocessors.html#representatives" hreflang="en">nos représentants au Royaume-Uni et dans l’UE</a>.</li>
+        <li>Une tâche quotidienne supprime les conversations 90 jours après le jour de la conversation. À la fin d’un contrat ou d’un essai, l’organisation peut télécharger ses données pendant 30 jours&#8239;; ensuite, tout ce que ChatAdmin détient sur l’organisation est supprimé, mais rien dans votre tenant Microsoft (<a href="../terms.html#clause-17" hreflang="en">Subscription Terms 17.3</a>), et les données supprimées quittent le point de restauration après 14 jours.</li>
+        <li>Ce site web ne dépose aucun cookie et ne pratique aucun suivi&#8239;; les pages comportant une action de connexion envoient une seule requête, sans cookie ni identifiant, pour démarrer ChatAdmin.</li>
+      </ul>
+      <p>Signalez une vulnérabilité à <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> avec un objet commençant par <span class="mono">SECURITY</span>.</p>
+      <h3>Certifications</h3>
+      <p>Neopiq ne détient ni rapport SOC&nbsp;2 ni certificat ISO&nbsp;27001. Ce qui protège votre tenant, c’est la conception décrite sur cette page&nbsp;: vos propres droits, l’approbation d’une personne, une relecture depuis Microsoft, rien qui s’exécute entre vos échanges.</p>
+    </div>
+  </section>
+
+  <section class="section" id="jurisdiction">
+    <div class="wrap narrow">
+      <h2>Où ChatAdmin fonctionne</h2>
+      <p>L’infrastructure de ChatAdmin se trouve dans Microsoft Azure, région Switzerland North&#8239;; elle est exploitée par Neopiq GmbH, une société suisse, et soumise au droit suisse. Le modèle de langage est fourni par Anthropic et traite les conversations aux États-Unis (<a href="../subprocessors.html" hreflang="en">subprocessors.html</a>). Mesures contre l’accès des autorités aux données des clients&nbsp;: chiffrement des données au repos&#8239;; aucun accès permanent de quiconque chez Neopiq&#8239;; divulgation uniquement sur décision juridiquement contraignante, limitée à ce qu’elle impose, avec notification au client, sauf si la décision l’interdit légalement.</p>
+      <p>Les documents contractuels&nbsp;: <a href="../terms.html" hreflang="en">Subscription Terms</a> (conditions d’abonnement), <a href="../dpa.html" hreflang="en">Data Processing Agreement</a> (accord de traitement des données), <a href="../service.html" hreflang="en">Service Description</a> (description du service). La version anglaise fait foi.</p>
+      <div class="cta-row mt-4">
+        <a class="btn btn--primary" href="try.html">Démarrer gratuitement</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- @include:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <p class="site-footer__brand"><strong>Neopiq</strong> &ndash; ChatAdmin, l&rsquo;administration Microsoft par la conversation</p>
+        <p class="muted">G&eacute;rez votre informatique Microsoft par la conversation. ChatAdmin travaille avec vos propres droits Microsoft, pr&eacute;pare chaque modification et ne l&rsquo;effectue qu&rsquo;apr&egrave;s l&rsquo;approbation d&rsquo;une personne.</p>
+        <p class="small">
+          Neopiq GmbH &middot; c/o Ludwig Limbeck AG, Sinserstrasse 67, 6330 Cham, Suisse<br>
+          IDE CHE-345.914.300 &middot; non immatricul&eacute;e &agrave; la TVA<br>
+          <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> &middot;
+          <a href="tel:0041782236716">0041 78 223 6716</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h2>ChatAdmin</h2>
+        <ul>
+          <li><a href="../fr/try.html">Commencer</a></li>
+          <li><a href="../fr/try.html#plans">Formules et tarifs</a></li>
+          <li><a href="../demo/" hreflang="en">Démo</a></li>
+          <li><a href="../fr/security.html">Sécurité</a></li>
+          <li><a href="../app.html?signin=1" hreflang="en">Se connecter</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Entreprise</h2>
+        <ul>
+          <li><a href="../fr/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Juridique</h2>
+        <ul>
+          <li><a href="../imprint.html" hreflang="en">Mentions légales</a></li>
+          <li><a href="../privacy.html" hreflang="en">Protection des données</a></li>
+          <li><a href="../terms.html" hreflang="en">Conditions d’abonnement</a></li>
+          <li><a href="../refund.html" hreflang="en">Remboursement</a></li>
+          <li><a href="../dpa.html" hreflang="en">Accord de traitement des données (DPA)</a></li>
+          <li><a href="../subprocessors.html" hreflang="en">Sous-traitants ultérieurs</a></li>
+          <li><a href="../service.html" hreflang="en">Description du service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <p class="small">
+        Les textes juridiques sont disponibles en anglais. La version anglaise fait foi.
+      </p>
+      <p class="small">
+        Microsoft, Microsoft Azure, Microsoft Entra, Microsoft 365, Microsoft Intune, Microsoft Defender,
+        Microsoft Copilot Studio et Microsoft Power Platform sont des marques du groupe Microsoft. La société Neopiq GmbH est
+        un éditeur de logiciels indépendant. Elle n’est ni affiliée à Microsoft, ni approuvée, ni sponsorisée par Microsoft.
+      </p>
+      <p class="small">&copy; 2026 Neopiq GmbH</p>
+    </div>
+  </div>
+</footer>
+<!-- @end -->
+
+</body>
+</html>
