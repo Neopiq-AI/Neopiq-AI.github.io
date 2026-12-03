@@ -68,23 +68,16 @@
       <p class="muted">Start with the sentence that sounds like you.</p>
       <!-- @data:pricing-cards -->
 <div class="plan-cards plan-cards--4">
-  <article class="plan-card plan-card--msp" id="plan-msp">
-    <p class="plan-card__statement">&ldquo;I manage Microsoft environments for customers.&rdquo;</p>
-    <h3 class="plan-card__name">MSP</h3>
-    <p class="plan-card__scope">Multi-tenant administration for service providers</p>
-    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 329 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=msp">buy now</a></p>
-    <p class="plan-card__users">Includes 5 managed customers; each additional managed customer CHF 32 / month incl. VAT (Direct).</p>
-    <p class="plan-card__users">Example: 20 customers = CHF 329 + 15 × CHF 32 = CHF 809 / month incl. VAT (Direct).</p>
-    <p class="plan-card__line">One workspace across your customers' Microsoft tenants: each customer kept separate, your technicians signed in with their own Microsoft accounts, one overview across every connected customer.</p>
-    <p class="plan-card__line">Each managed customer gets Standard. Microsoft Intune and Microsoft Defender included, read only: devices, compliance, apps; security incidents, alerts and Secure Score, where the customer's tenant has them.</p>
-    <p class="plan-card__line">In your customers' tenants ChatAdmin reads and checks, and makes the changes a technician approves on a card - within that technician's own Microsoft rights there.</p>
-    <p class="plan-card__line">Free for 14 days with up to three managed customers, each with Standard; no payment method. The trial starts at once when ChatAdmin confirms that your organisation is an IT service provider: ChatAdmin checks your Microsoft partner relationships or your company website's verified domain. If it cannot confirm, write to contact@neopiq.ai. After it, buy the MSP plan online or set it up directly with Neopiq.</p>
-    <p class="plan-card__line">We open a limited number of free trials each week; when this week's places are taken, join the waiting list and we write to you when a place opens.</p>
-    <ul class="plan-card__org">
-      <li>Customer directory, connection links, the active customer on every screen</li>
-      <li>Cross-tenant discovery: reads across connected tenants, never a write</li>
-    </ul>
-    <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=msp">Start a 14-day free trial</a></p>
+  <article class="plan-card plan-card--essential" id="plan-essential">
+    <p class="plan-card__statement">&ldquo;I manage Microsoft 365 and Microsoft Entra.&rdquo;</p>
+    <h3 class="plan-card__name">Essential</h3>
+    <p class="plan-card__scope">Microsoft 365 + Microsoft Entra</p>
+    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 55 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=essential">buy now</a></p>
+    <p class="plan-card__users">1 ChatAdmin operator</p>
+    <p class="plan-card__line">One organisation, one Microsoft tenant. Exchange Online, Teams, SharePoint, OneDrive, users, groups and licences.</p>
+    <p class="plan-card__line">The same ChatAdmin as every plan: the boundary is scope, not quality.</p>
+    <p class="plan-card__line">Start with a free first look: an administrator of your tenant starts it at once, with no form and no payment method - 15 questions today, 5 tomorrow and 3 the day after; ChatAdmin reads and checks, it changes nothing. Then buy the plan online, or we set it up with you directly.</p>
+    <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=essential">Start your free first look</a></p>
   </article>
   <article class="plan-card plan-card--standard plan-card--recommended" id="plan-standard">
     <p class="plan-card__badge">Recommended</p>
@@ -98,17 +91,6 @@
     <p class="plan-card__line">Microsoft Intune and Microsoft Defender included, read only: devices, compliance, apps; security incidents, alerts and Secure Score, where your tenant has them.</p>
     <p class="plan-card__line">Start with a free first look: an administrator of your tenant starts it at once, with no form and no payment method - 15 questions today, 5 tomorrow and 3 the day after; ChatAdmin reads and checks, it changes nothing. Then buy the plan online, or we set it up with you directly.</p>
     <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=standard">Start your free first look</a></p>
-  </article>
-  <article class="plan-card plan-card--essential" id="plan-essential">
-    <p class="plan-card__statement">&ldquo;I manage Microsoft 365 and Microsoft Entra.&rdquo;</p>
-    <h3 class="plan-card__name">Essential</h3>
-    <p class="plan-card__scope">Microsoft 365 + Microsoft Entra</p>
-    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 55 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=essential">buy now</a></p>
-    <p class="plan-card__users">1 ChatAdmin operator</p>
-    <p class="plan-card__line">One organisation, one Microsoft tenant. Exchange Online, Teams, SharePoint, OneDrive, users, groups and licences.</p>
-    <p class="plan-card__line">The same ChatAdmin as every plan: the boundary is scope, not quality.</p>
-    <p class="plan-card__line">Start with a free first look: an administrator of your tenant starts it at once, with no form and no payment method - 15 questions today, 5 tomorrow and 3 the day after; ChatAdmin reads and checks, it changes nothing. Then buy the plan online, or we set it up with you directly.</p>
-    <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=essential">Start your free first look</a></p>
   </article>
   <article class="plan-card plan-card--enterprise" id="plan-enterprise">
     <p class="plan-card__statement">&ldquo;We need governance, management reports and our other systems connected.&rdquo;</p>
@@ -133,6 +115,24 @@
       <li>Organisations with a paid Standard plan can try Enterprise free for 30 days, once, started from ChatAdmin's plans page: nothing is charged; afterwards the organisation is back on Standard and what only Enterprise uses is kept inactive until you order Enterprise <span class="status status--planned">coming soon</span></li>
     </ul>
     <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=enterprise">Get started with Enterprise</a></p>
+  </article>
+  <article class="plan-card plan-card--msp" id="plan-msp">
+    <p class="plan-card__statement">&ldquo;I manage Microsoft environments for customers.&rdquo;</p>
+    <h3 class="plan-card__name">MSP</h3>
+    <p class="plan-card__scope">Multi-tenant administration for service providers</p>
+    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 329 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=msp">buy now</a></p>
+    <p class="plan-card__users">Includes 5 managed customers; each additional managed customer CHF 32 / month incl. VAT (Direct).</p>
+    <p class="plan-card__users">Example: 20 customers = CHF 329 + 15 × CHF 32 = CHF 809 / month incl. VAT (Direct).</p>
+    <p class="plan-card__line">One workspace across your customers' Microsoft tenants: each customer kept separate, your technicians signed in with their own Microsoft accounts, one overview across every connected customer.</p>
+    <p class="plan-card__line">Each managed customer gets Standard. Microsoft Intune and Microsoft Defender included, read only: devices, compliance, apps; security incidents, alerts and Secure Score, where the customer's tenant has them.</p>
+    <p class="plan-card__line">In your customers' tenants ChatAdmin reads and checks, and makes the changes a technician approves on a card - within that technician's own Microsoft rights there.</p>
+    <p class="plan-card__line">Free for 14 days with up to three managed customers, each with Standard; no payment method. The trial starts at once when ChatAdmin confirms that your organisation is an IT service provider: ChatAdmin checks your Microsoft partner relationships or your company website's verified domain. If it cannot confirm, write to contact@neopiq.ai. After it, buy the MSP plan online or set it up directly with Neopiq.</p>
+    <p class="plan-card__line">We open a limited number of free trials each week; when this week's places are taken, join the waiting list and we write to you when a place opens.</p>
+    <ul class="plan-card__org">
+      <li>Customer directory, connection links, the active customer on every screen</li>
+      <li>Cross-tenant discovery: reads across connected tenants, never a write</li>
+    </ul>
+    <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=msp">Start a 14-day free trial</a></p>
   </article>
 </div>
 <p class="plan-cards__note">Buy Essential, Standard, Enterprise or MSP online, directly from us: each card's buy now link opens ChatAdmin's start page and its checkout. A single organisation can begin with a free first look and an IT service provider with its free trial; we also set up your plan with you when you write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20plan">contact@neopiq.ai</a>.</p>
@@ -254,7 +254,7 @@
     <div class="site-footer__grid">
       <div class="site-footer__about">
         <p class="site-footer__brand"><strong>Neopiq</strong> &mdash; ChatAdmin, Microsoft administration by conversation</p>
-        <p class="muted">Ask about your Microsoft tenants in plain language. ChatAdmin reads with your own Microsoft rights and explains what it finds. Nothing changes without a person saying yes.</p>
+        <p class="muted">Run Microsoft IT through a conversation. ChatAdmin works with your own Microsoft rights, prepares each change and makes it only after a person approves it.</p>
         <p class="small">
           Neopiq GmbH &middot; c/o Ludwig Limbeck AG, Sinserstrasse 67, 6330 Cham, Switzerland<br>
           UID CHE-345.914.300 &middot; not registered for VAT<br>
