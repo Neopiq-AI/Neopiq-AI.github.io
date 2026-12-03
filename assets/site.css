@@ -918,3 +918,21 @@ button.btn { font: inherit; font-weight: 600; }
 :lang(de) main p, :lang(de) main li, :lang(de) main h1, :lang(de) main h2, :lang(de) main h3, :lang(de) main dd,
 :lang(de) .site-footer p { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 12 5 4; overflow-wrap: break-word; }
 :lang(de) .btn { -webkit-hyphens: manual; hyphens: manual; }
+
+/* WEBREV (2026-12-03): the review's structure - labelled area groups, the plan card's fit line and its now / soon lists,
+   the short pricing line (wraps on a phone), the hero's static approval card, the per-area change list on home */
+.areas-groups { margin: 0 0 .5rem; }
+.areas__label { margin: .25rem 0 .35rem; font-size: var(--fs-sm); font-weight: 650; color: var(--text-muted); }
+.plan-card__fit { font-size: var(--fs-sm); color: var(--text-muted); margin-bottom: var(--s-3); }
+.plan-card__org-label { margin: .5rem 0 .2rem; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-muted); }
+.plan-card__org--soon li { color: var(--text-muted); }
+.plan-card__sample { font-size: var(--fs-sm); font-weight: 600; margin: .25rem 0 0; }
+.pricing-line strong { white-space: normal; }
+.pricing-line__item { white-space: nowrap; }
+.hero__card { margin-top: var(--s-5); }
+@media (min-width: 62rem) { .hero__card { margin-top: 0; } }
+.changes-list { list-style: none; padding: 0; margin: 0 0 var(--s-4); display: grid; gap: var(--s-3); }
+.changes-list li { margin: 0; padding: .7rem .9rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.changes-list__area { font-weight: 650; display: block; }
+.changes-list li.changes-list--read { background: var(--bg-sunken); }
+.h3 { font-size: var(--fs-lg); }

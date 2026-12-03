@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Get started with ChatAdmin — plans, prices, the free first look and the MSP trial</title>
-<meta name="description" content="Choose the ChatAdmin plan that fits (MSP for IT service providers, Standard or Essential for one organisation), start with a free first look or the MSP trial, connect your tenant with an administrator consent and ask. Prices in Swiss francs per month.">
+<title>ChatAdmin plans and prices — start with a free first look</title>
+<meta name="description" content="Essential, Standard and Enterprise for your organisation&rsquo;s IT team, MSP for IT service providers. Start with a free first look or the MSP trial, connect your tenant with an administrator consent, and ChatAdmin makes the changes you approve. Prices in Swiss francs per month.">
 <link rel="canonical" href="https://neopiq.ai/try.html">
 <!-- @include:alternates -->
 <link rel="alternate" hreflang="en" href="https://neopiq.ai/try.html">
@@ -13,8 +13,8 @@
 <!-- @end -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Neopiq">
-<meta property="og:title" content="Get started with ChatAdmin — plans, prices, the free first look and the MSP trial">
-<meta property="og:description" content="Choose the ChatAdmin plan that fits (MSP for IT service providers, Standard or Essential for one organisation), start with a free first look or the MSP trial, connect your tenant with an administrator consent and ask. Prices in Swiss francs per month.">
+<meta property="og:title" content="ChatAdmin plans and prices — start with a free first look">
+<meta property="og:description" content="Essential, Standard and Enterprise for your organisation&rsquo;s IT team, MSP for IT service providers. Start with a free first look or the MSP trial, connect your tenant with an administrator consent, and ChatAdmin makes the changes you approve. Prices in Swiss francs per month.">
 <meta property="og:url" content="https://neopiq.ai/try.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/site.css">
@@ -36,9 +36,10 @@
       <ul class="nav-list">
         <li><a href="demo/">Demo</a></li>
         <li><a href="security.html">Security</a></li>
+        <li><a href="try.html#plans" aria-current="page">Pricing</a></li>
         <li><a href="app.html?signin=1">Sign in</a></li>
       </ul>
-      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan">Get started</a>
+      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan and start free">Start free</a>
     </nav>
     <nav class="lang-switch" aria-label="Language"><a href="try.html" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="de/try.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a></nav>
   </div>
@@ -55,9 +56,11 @@
         <li><a href="#plans">Choose your plan</a></li>
         <li><a href="#start">Sign in and start</a></li>
         <li><a href="#connect">Connect your tenant</a></li>
-        <li><a href="#ask">Ask</a></li>
-        <li><a href="#buy">Buy when you are ready</a></li>
       </ol>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="app.html?plan=standard">Start your free first look</a>
+        <a class="btn btn--ghost" href="app.html?plan=msp">IT service provider? Start the free trial</a>
+      </div>
     </div>
   </section>
 
@@ -66,68 +69,74 @@
     <div class="wrap">
       <h2><span class="step-num" aria-hidden="true">1</span> Choose the plan that fits</h2>
       <p class="muted">Start with the sentence that sounds like you.</p>
+      <!-- @data:trial-line --><p class="trial-line">Free first look for any organisation: 15 questions today, 5 tomorrow, 3 the day after — read only, no payment method. From it, an administrator can unlock 7 days with changes, free. IT service providers: 14 days free with up to three customers.</p><!-- @end -->
       <!-- @data:pricing-cards -->
 <div class="plan-cards plan-cards--4">
   <article class="plan-card plan-card--essential" id="plan-essential">
     <p class="plan-card__statement">&ldquo;I manage Microsoft 365 and Microsoft Entra.&rdquo;</p>
     <h3 class="plan-card__name">Essential</h3>
+    <p class="plan-card__fit">Fits when one person looks after Microsoft 365 and Microsoft Entra.</p>
     <p class="plan-card__scope">Microsoft 365 + Microsoft Entra</p>
-    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 55 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=essential">buy now</a></p>
-    <p class="plan-card__users">1 ChatAdmin operator</p>
-    <p class="plan-card__line">One organisation, one Microsoft tenant. Exchange Online, Teams, SharePoint, OneDrive, users, groups and licences.</p>
+    <p class="plan-card__price"><span class="plan-card__amount">CHF 55 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=essential">buy now</a></p>
+    <p class="plan-card__users">1 operator (a person who can make changes); read-only members free</p>
+    <p class="plan-card__line">One organisation, one Microsoft tenant: users, groups, licences, Microsoft Teams, SharePoint and OneDrive; Exchange Online mailboxes read only.</p>
+    <p class="plan-card__line">Makes the changes you approve in Microsoft 365 and Microsoft Entra, and reads the result back from Microsoft.</p>
     <p class="plan-card__line">The same ChatAdmin as every plan: the boundary is scope, not quality.</p>
-    <p class="plan-card__line">Start with a free first look: an administrator of your tenant starts it at once, with no form and no payment method - 15 questions today, 5 tomorrow and 3 the day after; ChatAdmin reads and checks, it changes nothing. Then buy the plan online, or we set it up with you directly.</p>
     <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=essential">Start your free first look</a></p>
   </article>
-  <article class="plan-card plan-card--standard plan-card--recommended" id="plan-standard">
-    <p class="plan-card__badge">Recommended</p>
+  <article class="plan-card plan-card--standard" id="plan-standard">
     <p class="plan-card__statement">&ldquo;I manage Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform.&rdquo;</p>
     <h3 class="plan-card__name">Standard</h3>
+    <p class="plan-card__fit">Fits organisations that also run Microsoft Azure or Microsoft Power Platform.</p>
     <p class="plan-card__scope">Microsoft 365 + Microsoft Entra + Microsoft Azure + Microsoft Power Platform + Microsoft Intune (read only) + Microsoft Defender (read only)</p>
-    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 109 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=standard">buy now</a></p>
-    <p class="plan-card__users">2 ChatAdmin operators included; each additional operator CHF 43 / month incl. VAT (Direct).</p>
+    <p class="plan-card__price"><span class="plan-card__amount">CHF 109 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=standard">buy now</a></p>
+    <p class="plan-card__users">2 operators (people who can make changes) included; each additional operator CHF 43 / month incl. VAT. Read-only members free.</p>
     <p class="plan-card__line">One organisation, one Microsoft tenant: all these platforms in one conversation.</p>
-    <p class="plan-card__line">The best fit for most small and mid-sized organisations that run on Microsoft; it keeps growing deeper inside these platforms.</p>
-    <p class="plan-card__line">Microsoft Intune and Microsoft Defender included, read only: devices, compliance, apps; security incidents, alerts and Secure Score, where your tenant has them.</p>
-    <p class="plan-card__line">Start with a free first look: an administrator of your tenant starts it at once, with no form and no payment method - 15 questions today, 5 tomorrow and 3 the day after; ChatAdmin reads and checks, it changes nothing. Then buy the plan online, or we set it up with you directly.</p>
+    <p class="plan-card__line">Makes the changes you approve in Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform, and reads the result back from Microsoft.</p>
+    <p class="plan-card__line">Reads and explains Microsoft Intune and Microsoft Defender: devices, compliance, apps; incidents, alerts and Secure Score, where your tenant has them.</p>
     <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=standard">Start your free first look</a></p>
   </article>
   <article class="plan-card plan-card--enterprise" id="plan-enterprise">
     <p class="plan-card__statement">&ldquo;We need governance, management reports and our other systems connected.&rdquo;</p>
     <h3 class="plan-card__name">Enterprise</h3>
+    <p class="plan-card__fit">Fits when management wants reports and governance — and, soon, when your IT works in ServiceNow or Okta.</p>
     <p class="plan-card__scope">Standard + governance + reports + enterprise integrations</p>
-    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 990 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=enterprise">buy now</a></p>
-    <p class="plan-card__users">5 ChatAdmin operators included; each additional operator CHF 88 / month incl. VAT (Direct).</p>
-    <p class="plan-card__users plan-card__intro">Introductory offer: 44% off for the first 12 months - for the first 10 organisations<span class="plan-card__intro-left" data-intro-left></span>. That is CHF 554.40 / month incl. VAT; each additional operator CHF 49.28 / month incl. VAT.</p>
+    <p class="plan-card__price"><span class="plan-card__amount">CHF 990 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=enterprise">buy now</a></p>
+    <p class="plan-card__users">5 operators (people who can make changes) included; each additional operator CHF 88 / month incl. VAT. Read-only members free.</p>
+    <p class="plan-card__users plan-card__intro">Introductory offer for the first 10 organisations<span class="plan-card__intro-left" data-intro-left></span>: CHF 554.40 / month incl. VAT for 12 months (44% off); each additional operator CHF 49.28 / month incl. VAT.</p>
     <p class="plan-card__users">Annual billing: CHF 9,900 per year incl. VAT (pay 10 months, use 12); each additional operator CHF 880 per year.</p>
-    <p class="plan-card__line">Everything in Standard, including Microsoft Intune and Microsoft Defender read only, for organisations that need governance, management reports and their other systems connected.</p>
-    <p class="plan-card__line">Bought online: you choose the operators and monthly or annual billing at the checkout and pay through Paddle. Need a signed order form? Write to us.</p>
+    <p class="plan-card__line">Everything in Standard, for one organisation and one Microsoft tenant.</p>
+    <p class="plan-card__line">Bought online: choose the operators and monthly or annual billing at the checkout. Need a signed order form? Write to us.</p>
+    <p class="plan-card__org-label">Included now</p>
     <ul class="plan-card__org">
-      <li>CIO panel: findings, verified savings and the work done, for administrators and Observe members</li>
+      <li>CIO panel: findings, verified savings and the work done, for administrators and free read-only members</li>
       <li>Monthly management report (PDF)</li>
       <li>ISO 27001 access-control evidence report</li>
-      <li>ServiceNow and Okta connectors <span class="status status--planned">coming soon</span></li>
-      <li>HR joiner / mover / leaver webhook: signed work items from your HR system, each change on an approval card <span class="status status--planned">coming soon</span></li>
-      <li>Approval outside the conversation: a pending change waits for an administrator and is decided later</li>
+      <li>A pending change survives a closed browser tab: reopen ChatAdmin and decide it on its card</li>
       <li>Execution guarantee: every change read back from Microsoft, as in every plan</li>
-      <li>Approval in Microsoft Teams <span class="status status--planned">coming soon</span></li>
-      <li>Jira connector <span class="status status--planned">coming soon</span></li>
-      <li>Organisations with a paid Standard plan can try Enterprise free for 30 days, once, started from ChatAdmin's plans page: nothing is charged; afterwards the organisation is back on Standard and what only Enterprise uses is kept inactive until you order Enterprise <span class="status status--planned">coming soon</span></li>
+      <li>Standard customers: try Enterprise free for 30 days, once</li>
     </ul>
+    <p class="plan-card__org-label">Coming soon</p>
+    <ul class="plan-card__org plan-card__org--soon">
+      <li>ServiceNow and Okta connectors</li>
+      <li>HR joiner / mover / leaver webhook: each change on an approval card</li>
+      <li>Approval in Microsoft Teams</li>
+      <li>Jira connector</li>
+    </ul>
+    <p class="plan-card__sample"><a href="demo/report.html">See a sample management report &rarr;</a></p>
     <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=enterprise">Get started with Enterprise</a></p>
   </article>
   <article class="plan-card plan-card--msp" id="plan-msp">
     <p class="plan-card__statement">&ldquo;I manage Microsoft environments for customers.&rdquo;</p>
     <h3 class="plan-card__name">MSP</h3>
+    <p class="plan-card__fit">Fits when you look after your customers’ Microsoft tenants.</p>
     <p class="plan-card__scope">Multi-tenant administration for service providers</p>
-    <p class="plan-card__price">Direct: <span class="plan-card__amount">CHF 329 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=msp">buy now</a></p>
-    <p class="plan-card__users">Includes 5 managed customers; each additional managed customer CHF 32 / month incl. VAT (Direct).</p>
-    <p class="plan-card__users">Example: 20 customers = CHF 329 + 15 × CHF 32 = CHF 809 / month incl. VAT (Direct).</p>
-    <p class="plan-card__line">One workspace across your customers' Microsoft tenants: each customer kept separate, your technicians signed in with their own Microsoft accounts, one overview across every connected customer.</p>
-    <p class="plan-card__line">Each managed customer gets Standard. Microsoft Intune and Microsoft Defender included, read only: devices, compliance, apps; security incidents, alerts and Secure Score, where the customer's tenant has them.</p>
-    <p class="plan-card__line">In your customers' tenants ChatAdmin reads and checks, and makes the changes a technician approves on a card - within that technician's own Microsoft rights there.</p>
-    <p class="plan-card__line">Free for 14 days with up to three managed customers, each with Standard; no payment method. The trial starts at once when ChatAdmin confirms that your organisation is an IT service provider: ChatAdmin checks your Microsoft partner relationships or your company website's verified domain. If it cannot confirm, write to contact@neopiq.ai. After it, buy the MSP plan online or set it up directly with Neopiq.</p>
-    <p class="plan-card__line">We open a limited number of free trials each week; when this week's places are taken, join the waiting list and we write to you when a place opens.</p>
+    <p class="plan-card__price"><span class="plan-card__amount">CHF 329 <small>/ month</small></span> <small>incl. VAT</small> &middot; <a href="app.html?plan=msp">buy now</a></p>
+    <p class="plan-card__users">Includes 5 managed customers; each additional managed customer CHF 32 / month incl. VAT.</p>
+    <p class="plan-card__users">Example: 20 customers = CHF 329 + 15 × CHF 32 = CHF 809 / month incl. VAT.</p>
+    <p class="plan-card__line">One workspace across your customers' Microsoft tenants: each customer kept separate, your technicians signed in with their own Microsoft accounts, one overview across every customer.</p>
+    <p class="plan-card__line">Makes the changes a technician approves on a card in a customer's tenant, within that technician's own Microsoft rights there. Each managed customer gets Standard; Microsoft Intune and Microsoft Defender read only.</p>
+    <p class="plan-card__line">Free for 14 days with up to three managed customers, no payment method. It starts at once when ChatAdmin confirms that you are an IT service provider, from your Microsoft partner relationships or your website's verified domain. Places open weekly; when they are taken, you join the waiting list.</p>
     <ul class="plan-card__org">
       <li>Customer directory, connection links, the active customer on every screen</li>
       <li>Cross-tenant discovery: reads across connected tenants, never a write</li>
@@ -135,10 +144,8 @@
     <p class="plan-card__action"><a class="btn btn--primary btn--small" href="app.html?plan=msp">Start a 14-day free trial</a></p>
   </article>
 </div>
-<p class="plan-cards__note">Buy Essential, Standard, Enterprise or MSP online, directly from us: each card's buy now link opens ChatAdmin's start page and its checkout. A single organisation can begin with a free first look and an IT service provider with its free trial; we also set up your plan with you when you write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20plan">contact@neopiq.ai</a>.</p>
-<p class="plan-cards__note"><a href="https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin" rel="noopener">Find ChatAdmin on Microsoft Marketplace &rarr;</a></p>
-<p class="plan-cards__note">Prices in Swiss francs per month: Essential, Standard and Enterprise per organisation, for one Microsoft tenant, with the ChatAdmin operators each card names; MSP per service provider, with the managed customers above. No per-employee licensing, no execution credits. Buy directly from us: the price includes VAT and is billed by Paddle, our reseller and Merchant of Record. Neopiq GmbH is not registered for VAT. What a plan includes does not depend on where you buy it.</p>
-<p class="plan-cards__note"><strong>A plan is not Microsoft authority: it decides what ChatAdmin can do for your organisation and never adds Microsoft rights to anyone.</strong></p>
+<p class="plan-cards__note">Each card's buy now link opens ChatAdmin's start page and its checkout. Prefer to set up your plan with us? Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20plan">contact@neopiq.ai</a>.</p>
+<p class="plan-cards__note">Prices per month in Swiss francs: Essential, Standard and Enterprise per organisation and Microsoft tenant; MSP per IT service provider. No per-employee licensing, nothing metered per change. VAT included, billed by Paddle, our reseller and Merchant of Record; Neopiq GmbH is not registered for VAT. Microsoft Marketplace: coming soon. What a plan includes does not depend on where you buy it. Your plan never gives anyone extra Microsoft rights: ChatAdmin does only what the signed-in person could do in the Microsoft admin centers.</p>
 <!-- @end -->
       <details class="faq__item mt-4">
         <summary>What every plan includes</summary>
@@ -156,72 +163,47 @@
     </div>
   </section>
 
-  <!-- 2. Start: what happens after the click, per audience -->
+  <!-- 2. Start: what happens after the click, per audience (the organisation first) -->
   <section class="section section--alt" id="start">
     <div class="wrap">
       <h2><span class="step-num" aria-hidden="true">2</span> Sign in and start</h2>
-      <p>ChatAdmin accepts organisations based in the countries on <a href="regions.html">this list</a>, including the European Union, Iceland, Liechtenstein and Norway. Elsewhere? Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20in%20my%20country">contact@neopiq.ai</a> and we tell you when ChatAdmin opens in your country.</p>
       <div class="grid grid--2">
         <div class="card">
-          <h3>IT service providers (MSP)</h3>
-          <p>Select the trial on the MSP card and sign in with your Microsoft work account. ChatAdmin checks automatically whether your organisation is an IT service provider; when it can confirm it, your free trial starts at once. ChatAdmin checks your Microsoft partner relationships or your company website&rsquo;s verified domain. If it cannot confirm, write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20MSP%20trial">contact@neopiq.ai</a>; meanwhile an administrator can take the first look. No payment method.</p>
+          <h3>Your organisation (Essential, Standard, Enterprise)</h3>
+          <p>Start with the free first look: an administrator of your Microsoft tenant (Global Administrator or Privileged Role Administrator) signs in and starts it at once, with no form and no payment method; a question is one message. The first look reads and explains, so you see what ChatAdmin finds in your tenant.</p>
+          <p>From it, an administrator can unlock 7 days of Standard with changes, free, by answering a short form &mdash; and sees the Enterprise CIO panel and reports as a preview during those days. Places open weekly; when they are taken, you join the waiting list. Buy your plan online whenever you are ready.</p>
         </div>
         <div class="card">
-          <h3>One organisation (Standard or Essential)</h3>
-          <p>Start with a free first look: an administrator of your Microsoft tenant (Global Administrator or Privileged Role Administrator) signs in and starts it at once, with no form and no payment method. You have 15 questions on the first day, 5 on the second and 3 on the third; a question is one message. ChatAdmin reads and checks; it changes nothing. We open a limited number of free trials each week; when this week&rsquo;s places are taken, join the waiting list and we write to you when a place opens. Buy your plan online when you are ready, or we set it up with you directly: <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20plan">contact@neopiq.ai</a>.</p>
+          <h3>IT service providers (MSP)</h3>
+          <p>Select the trial on the MSP card and sign in with your Microsoft work account. ChatAdmin checks your Microsoft partner relationships or your company website&rsquo;s verified domain; when it can confirm that you are an IT service provider, your free trial starts at once. If it cannot, write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20MSP%20trial">contact@neopiq.ai</a>; meanwhile an administrator can take the first look. No payment method.</p>
         </div>
       </div>
-      <div class="card mt-4" id="invite">
-        <h3>Invite another organisation, get more days</h3>
-        <p>Your first look comes with an invitation link. When an administrator of another organisation starts its own first look through it, your first look gets more days: for each of the first three such organisations one more day with 5 more questions, from the fourth two more days with 10 more questions each, and from the ninth three more days with 15 more questions each. The invited organisation starts its own first look as usual, with no extra days or questions. Your own organisation never counts, and there is no limit on invitations. Neopiq sends no invitation e-mail: you share the link yourself, from Outlook, Teams or LinkedIn, or by copying it.</p>
-      </div>
+      <p class="mt-4">ChatAdmin accepts organisations based in the countries on <a href="regions.html">this list</a>, including the European Union, Iceland, Liechtenstein and Norway. Elsewhere? Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20in%20my%20country">contact@neopiq.ai</a> and we tell you when ChatAdmin opens in your country.</p>
+      <p id="invite">Your first look comes with an invitation link: each organisation that starts its own first look through it gives you extra days. Details in ChatAdmin.</p>
       <p class="small muted mt-4">Signing in identifies you: ChatAdmin learns your name, sign-in name and tenant. It reads and changes nothing in your tenant. ChatAdmin pauses when nobody uses it, so the first visit after a quiet spell can take up to half a minute.</p>
     </div>
   </section>
 
-  <!-- 3. Connect -->
-  <section class="section" id="connect">
+  <!-- 3. Questions a careful buyer asks: connecting, asking, buying (the former steps 3-5, review: a page for deciding, not a manual) -->
+  <section class="section" id="questions">
     <div class="wrap narrow">
-      <h2><span class="step-num" aria-hidden="true">3</span> Connect your tenant</h2>
-      <p>A Global Administrator of your tenant accepts Microsoft&rsquo;s consent for the permissions ChatAdmin uses to read; some areas ask for their own consent the first time you use them. Nothing is installed, and no Neopiq key or secret is kept in your tenant. ChatAdmin then reads with your own Microsoft rights, never more.</p>
-      <p>Not a Global Administrator yourself? ChatAdmin gives you an address to send to one. It holds nothing secret and grants nothing.</p>
-      <p>IT service providers connect each customer the same way: ChatAdmin makes a connection link for the customer&rsquo;s administrator, and every customer stays separate.</p>
-    </div>
-  </section>
-
-  <!-- 4. Ask -->
-  <section class="section section--alt" id="ask">
-    <div class="wrap narrow">
-      <h2><span class="step-num" aria-hidden="true">4</span> Ask</h2>
-      <p>Ask in your own words about Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft Power Platform, Microsoft Intune and Microsoft Defender. For example:</p>
-      <ul class="bullets bullets--read">
-        <li>Who has administrator access?</li>
-        <li>Review our available Microsoft licences.</li>
-        <li>Why did our Azure resources change?</li>
-      </ul>
-      <p>ChatAdmin reads and explains, and makes the changes you approve: each one waits on your own Approve card. Microsoft Intune, Microsoft Defender and mailboxes are read only; for a change there, ChatAdmin gives you the steps in the Microsoft admin center.</p>
-      <p>ChatAdmin&rsquo;s answers are generated by AI (Anthropic&rsquo;s Claude) and can be wrong; check them before you rely on them.</p>
-      <p>Today ChatAdmin finds why a Copilot Studio agent will not publish or work in your tenant. Deploying agents for you is not open yet - write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Copilot%20Studio">contact@neopiq.ai</a> to hear when it opens.</p>
-      <p><a href="demo/">See these requests on a sample environment &rarr;</a></p>
-    </div>
-  </section>
-
-  <!-- 5. Buy -->
-  <section class="section" id="buy">
-    <div class="wrap narrow">
-      <h2><span class="step-num" aria-hidden="true">5</span> Buy when you are ready</h2>
-      <p>From your first look or your trial: ChatAdmin&rsquo;s start page shows how to continue before it ends. Your workspace, customers and connections stay as they are. If no plan is ordered, everything ChatAdmin holds about the organisation is deleted 30 days after the trial ends; nothing in your Microsoft tenant is deleted.</p>
-      <p>Or from this page: choose your plan in <a href="#plans">step 1</a>.</p>
-      <p>Paying online: ChatAdmin&rsquo;s start page takes you to the checkout of Paddle, our reseller and Merchant of Record, at the direct price including VAT. Buying through Microsoft Marketplace is <span class="status status--planned">coming soon</span>. Or Neopiq sets up the plan with you directly: write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20plan">contact@neopiq.ai</a>.</p>
-      <p><a href="https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin" rel="noopener">Find ChatAdmin on Microsoft Marketplace &rarr;</a></p>
-    </div>
-  </section>
-
-  <!-- Questions a careful buyer asks before signing in -->
-  <section class="section section--alt" id="questions">
-    <div class="wrap narrow">
-      <h2>Questions</h2>
+      <h2><span class="step-num" aria-hidden="true">3</span> Connect, ask, buy &mdash; your questions</h2>
       <div class="faq">
+        <details class="faq__item" id="connect">
+          <summary>What does connecting my tenant involve?</summary>
+          <p>A Global Administrator of your tenant accepts Microsoft&rsquo;s consent for reading &mdash; and, the first time you make a change in an area, the consent for that area. Nothing is installed, and no Neopiq key or secret is kept in your tenant. ChatAdmin works with your own Microsoft rights, never more.</p>
+          <p>Not a Global Administrator yourself? ChatAdmin gives you an address to send to one. It holds nothing secret and grants nothing. IT service providers connect each customer the same way: ChatAdmin makes a connection link for the customer&rsquo;s administrator, and every customer stays separate.</p>
+        </details>
+        <details class="faq__item" id="ask">
+          <summary>What can I ask?</summary>
+          <p>Anything about Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft Power Platform, Microsoft Intune and Microsoft Defender, in your own words &mdash; &ldquo;Who has administrator access?&rdquo;, &ldquo;Set up Sarah, who starts on Monday&rdquo;, &ldquo;Why did our Azure resources change?&rdquo;. ChatAdmin explains what it finds and makes the changes you approve, each on its own card. Microsoft Intune, Microsoft Defender and mailboxes are read only; for a change there, ChatAdmin gives you the steps in the Microsoft admin center.</p>
+          <p>Today ChatAdmin finds why a Microsoft Copilot Studio agent will not publish or work in your tenant. Deploying agents for you is not open yet &mdash; write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Copilot%20Studio">contact@neopiq.ai</a> to hear when it opens.</p>
+          <p>ChatAdmin&rsquo;s answers are written by AI (Anthropic&rsquo;s Claude) and can be wrong. That is why nothing changes without your approval, and every change is read back from Microsoft. <a href="demo/">See requests on a sample environment &rarr;</a></p>
+        </details>
+        <details class="faq__item" id="buy">
+          <summary>How do I buy after the first look or the trial?</summary>
+          <p>ChatAdmin&rsquo;s start page shows how to continue before your first look or trial ends, and takes you to the checkout of Paddle, our reseller and Merchant of Record, at the price including VAT. Your workspace, customers and connections stay as they are. If no plan is ordered, everything ChatAdmin holds about the organisation is deleted 30 days after the trial ends; nothing in your Microsoft tenant is deleted. Buying through Microsoft Marketplace is <span class="status status--planned">coming soon</span>.</p>
+        </details>
         <details class="faq__item">
           <summary>Do I need a payment method for the first look or the trial?</summary>
           <p>No. Neither the free first look nor the free trial for IT service providers needs a payment method.</p>
@@ -240,7 +222,7 @@
         </details>
         <details class="faq__item">
           <summary>We are a larger organisation.</summary>
-          <p>Look at the <a href="#plan-enterprise">Enterprise plan</a>: it is set up with you by contract. Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Enterprise%20plan">contact@neopiq.ai</a> and we agree the plan, the operators and the start date with you.</p>
+          <p>Look at the <a href="#plan-enterprise">Enterprise plan</a>: buy it online and choose the operators and monthly or annual billing at the checkout. Your procurement needs a signed order form? Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20Enterprise%20plan">contact@neopiq.ai</a>.</p>
         </details>
       </div>
       <p class="small muted mt-4">Not ready to sign in? <a href="demo/">Try the demo</a>: eight requests on a sample environment, no sign-in.</p>

@@ -35,7 +35,7 @@
     joiner: {
       id: 'joiner',
       label: 'Set up the Microsoft account for Sarah, who starts in Finance on Monday.',
-      short: 'New user account · 6 changes on 2 cards · Microsoft Entra, Microsoft 365',
+      short: 'New user account · 5 changes on 2 cards · Microsoft Entra, Microsoft 365',
       areas: 'Microsoft Entra · Microsoft 365',
       keywords: ['sarah', 'join', 'joins', 'joiner', 'start', 'starts', 'onboard', 'new colleague', 'new hire', 'hire', 'prepare', 'monday', 'needs'],
       inspect: [
@@ -47,11 +47,13 @@
           read: ['Entra', 'list_subscribed_skus', 'Business Basic 3 owned, 2 used, 1 free; Business Standard 12 of 12 used'] },
         { text: 'Finance team identified — private, owner Mary Jones, the same 4 members',
           read: ['Microsoft 365', 'list_teams', 'search "Finance": team Finance, private, owner Mary Jones, 4 members'] },
-        { text: 'Relevant mailbox identified — Invoices@contoso.example, shared, used by the same four people',
+        { text: 'Finance files located — the Budget folder on the Finance site, editable by the same four people',
+          read: ['Microsoft 365', 'list_folder_access', 'site Finance, folder Budget: edit for Mary Jones, Lukas Frei, Nina Roth, Jonas Huber'] },
+        { text: 'Shared mailbox noted — Invoices@contoso.example, used by the same four people (mailboxes are read only for ChatAdmin)',
           read: ['Microsoft 365', 'audit_mailbox_permissions', 'Invoices@contoso.example: shared mailbox; Full Access: the 4 Finance members; Send As: Mary Jones'] }
       ],
-      reason: 'Sarah needs what the four Finance people have; Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the mailbox and the team.',
-      proposal: { count: 6, note: '2 cards · Microsoft Entra, then Microsoft 365' },
+      reason: 'Sarah needs what the four Finance people have; Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the team and the Budget folder. The Invoices mailbox is read only for me — I give you its two steps at the end.',
+      proposal: { count: 5, note: '2 cards · Microsoft Entra, then Microsoft 365' },
       cards: [
         { id: 'card-joiner-entra', area: 'Microsoft Entra', agent: 'Agent E', env: ENV_E, risk: 'approval',
           identity: 'the delegated sign-in of a named administrator, acting with that person’s rights and never more',
@@ -71,31 +73,28 @@
             explain: 'Rejected — nothing ran. Tell me what to change (a different licence, another group, a different sign-in name) and I will propose the card again. I do not retry on my own.'
           }
         },
-        { id: 'card-joiner-m365', area: 'Microsoft 365', agent: 'Agent M', env: ENV_M, risk: 'high',
-          riskReason: 'Full Access to a mailbox is a permission change on a principal',
-          identity: 'the application “ChatAdmin Agent M” with a certificate, Exchange Administrator role, no permission on mail content',
+        { id: 'card-joiner-m365', area: 'Microsoft 365', agent: 'Agent M', env: ENV_M, risk: 'approval',
+          identity: 'the delegated sign-in of a named administrator, acting with that person’s rights and never more',
           steps: [
-            ['ensure_mailbox', 'Wait for Sarah’s mailbox — it appears a few minutes after the licence (a read step)'],
             ['add_team_member', 'Add her to the Finance team'],
-            ['grant_mailbox_permission', 'Give her Full Access to Invoices@contoso.example']
+            ['grant_folder_access', 'Give her edit access to the Budget folder on the Finance site, like the other four']
           ],
-          preview: 'Checked before this card: the team exists and has an owner · the shared mailbox exists and is not protected. No message is read.',
+          preview: 'Checked before this card: the team exists and has an owner · the folder exists and the four Finance members can edit it · no file is opened or moved, no sharing link is created.',
           run: [
-            ['ensure_mailbox', 'Mailbox — read back: exists for sarah.meier@contoso.example', 'state provisioned'],
             ['add_team_member', 'Finance team — read back: member (Teams may lag the group by a minute)', 'POST /teams/{id}/members; re-read: 5 members'],
-            ['grant_mailbox_permission', 'Invoices mailbox — read back: Full Access for 5 people', 'Add-MailboxPermission -AutoMapping; re-read: the rights table']
+            ['grant_folder_access', 'Budget folder — read back: edit for 5 people', 'POST /drives/{id}/items/{id}/invite (write, requireSignIn, no mail); re-read: list_folder_access']
           ],
           onReject: {
-            result: { state: 'partial', executed: '3 of 6 steps ran — the Microsoft 365 steps did not run', verified: 'the account, group membership and licence from the first card stay as they are', audit: '2 cards shown: 1 approved, 1 rejected' },
-            explain: 'Rejected — the mailbox and team steps did not run. Sarah’s account, group membership and licence exist from the first card. Say what to change and I will propose the Microsoft 365 card again; I do not retry on my own.'
+            result: { state: 'partial', executed: '3 of 5 steps ran — the Microsoft 365 steps did not run', verified: 'the account, group membership and licence from the first card stay as they are', audit: '2 cards shown: 1 approved, 1 rejected' },
+            explain: 'Rejected — the team and folder steps did not run. Sarah’s account, group membership and licence exist from the first card. Say what to change and I will propose the Microsoft 365 card again; I do not retry on my own.'
           }
         }
       ],
-      result: { state: 'executed', executed: '6 of 6 steps', verified: 'every object read back from the sample tenant, not assumed', audit: '2 cards shown, 2 approved; everything in the session transcript' },
-      explain: 'Sarah’s account exists, she is in the Finance group and team, has the Business Basic licence and Full Access to the Invoices mailbox. What I could not do: give her a first password — issue a Temporary Access Pass or reset it in the portal.',
+      result: { state: 'executed', executed: '5 of 5 steps', verified: 'every object read back from the sample tenant, not assumed', audit: '2 cards shown, 2 approved; everything in the session transcript' },
+      explain: 'Sarah’s account exists, she is in the Finance group and team, has the Business Basic licence and can edit the Budget folder. Two things I did not do. Her first password: issue a Temporary Access Pass or reset it in the portal. Full Access to Invoices@contoso.example: mailboxes are read only for me — in the Exchange admin center open Recipients › Mailboxes › Invoices › Delegation › Read and manage (Full Access) and add Sarah Meier.',
       tech: {
         specialists: 'Microsoft Entra (Agent E), Microsoft 365 (Agent M), coordinated by ChatAdmin’s coordinator, which holds no key and cannot approve.',
-        identifiers: 'user id 6f1c… · group Finance 53be… · Business Basic (O365_BUSINESS_ESSENTIALS): 1 seat free of 3 before, 0 after'
+        identifiers: 'user id 6f1c… · group Finance 53be… · folder Budget 01QX… · Business Basic (O365_BUSINESS_ESSENTIALS): 1 seat free of 3 before, 0 after'
       }
     },
 
@@ -126,116 +125,109 @@
       }
     },
 
-    mailbox: {
-      id: 'mailbox',
-      label: 'Create a shared mailbox for Finance.',
-      short: 'A shared mailbox · 1 change on 1 card · Microsoft 365',
+    folder: {
+      id: 'folder',
+      label: 'Give the Finance team access to the Budget folder in SharePoint.',
+      short: 'Folder access · 1 change on 1 card · Microsoft 365',
       areas: 'Microsoft 365',
-      keywords: ['mailbox', 'shared', 'mail', 'create a shared', 'finance@', 'inbox', 'exchange'],
+      keywords: ['folder', 'sharepoint', 'budget', 'files', 'document', 'documents', 'share', 'site', 'onedrive'],
       inspect: [
-        { text: 'Address checked — Finance@contoso.example is held by nobody',
-          read: ['Microsoft 365', 'audit_recipient_addresses', 'Finance@contoso.example: no mailbox, mail user or group holds it'] },
-        { text: 'Existing Finance mailboxes found — Invoices@contoso.example, shared, 4 people',
-          read: ['Microsoft 365', 'find_mailbox', 'query "Finance", kind all: Invoices@contoso.example (shared), no other match'] },
-        { text: 'Finance group read — owner Mary Jones, 4 members',
-          read: ['Entra', 'describe_group', 'Finance: Mary Jones (owner), Lukas Frei, Nina Roth, Jonas Huber'] }
+        { text: 'Budget folder found — Finance site, Documents › Budget; only Mary Jones can edit it today',
+          read: ['Microsoft 365', 'list_folder_access', 'site Finance, folder Budget: edit Mary Jones (owner); no group has access'] },
+        { text: 'Finance team identified — private, owner Mary Jones, 4 members; its Microsoft 365 group is Finance',
+          read: ['Microsoft 365', 'list_teams', 'team Finance, private, owner Mary Jones, members Mary Jones, Lukas Frei, Nina Roth, Jonas Huber'] },
+        { text: 'Finance site checked — sharing inside Contoso only, no guests',
+          read: ['Microsoft 365', 'list_sites', 'Finance: internal sharing only; 0 guests'] }
       ],
-      reason: 'The address is free and the Finance people already share Invoices@. I propose one shared mailbox Finance@contoso.example with Mary Jones as owner (Full Access and Send As) and the three other members with Full Access. A shared mailbox under 50 GB without an archive needs no licence. One card, one change.',
+      reason: 'The team’s members should be able to open and edit the folder, and Mary keeps it. One card, one change: edit access for the Finance group on this folder only — no other folder, no guest, no sharing link.',
       proposal: { count: 1, note: '1 card · Microsoft 365' },
       cards: [
-        { id: 'card-mailbox-m365', area: 'Microsoft 365', agent: 'Agent M', env: ENV_M, risk: 'approval',
-          identity: 'the application “ChatAdmin Agent M” with a certificate, Exchange Administrator role, no permission on mail content',
+        { id: 'card-folder-m365', area: 'Microsoft 365', agent: 'Agent M', env: ENV_M, risk: 'approval',
+          identity: 'the delegated sign-in of a named administrator, acting with that person’s rights and never more',
           steps: [
-            ['create_shared_mailbox', 'Create the shared mailbox Finance, Finance@contoso.example — owner Mary Jones (Full Access and Send As), members Lukas Frei, Nina Roth, Jonas Huber (Full Access)']
+            ['grant_folder_access', 'Give the Finance group edit access to the folder Budget on the Finance site — Mary Jones stays its owner']
           ],
-          preview: 'Checked before this card: the name and the address are free · one mailbox per card · a shared mailbox, never a user mailbox.',
+          preview: 'Checked before this card: Finance is a group with 4 members and no guests · this folder only · no file is opened or moved, no sharing link is created.',
           run: [
-            ['create_shared_mailbox', 'Mailbox created — read back: Finance@contoso.example, shared', 'New-Mailbox -Shared; Add-MailboxPermission -AutoMapping; Add-RecipientPermission; re-read: audit_mailbox_permissions'],
-            ['audit_mailbox_permissions', 'Permissions — read back: Full Access 4 people, Send As Mary Jones', 'the verification read']
+            ['grant_folder_access', 'Budget folder — read back: the Finance group can edit; Mary Jones owner', 'POST /drives/{id}/items/{id}/invite (write, requireSignIn, no mail); re-read: list_folder_access']
           ],
           onReject: {
-            result: { state: 'declined', executed: 'nothing ran', verified: 'no mailbox was created', audit: '1 card shown, rejected' },
-            explain: 'Rejected — nothing ran. Tell me who should own it or have access and I will propose the card again.'
+            result: { state: 'declined', executed: 'nothing ran', verified: 'the Budget folder’s access is unchanged', audit: '1 card shown, rejected' },
+            explain: 'Rejected — nothing ran; only Mary can edit the Budget folder. If only some people should get access, or only to read, say so and I will propose a narrower card.'
           }
         }
       ],
-      result: { state: 'executed', executed: '1 of 1 step', verified: 'the mailbox and its rights table read back', audit: '1 card shown, 1 approved; everything in the session transcript' },
-      explain: 'Finance@contoso.example exists as a shared mailbox; Mary can send as it, all four can open it, and it appears in their Outlook within the hour. Nothing else was changed — tell me if someone else should have access.',
+      result: { state: 'executed', executed: '1 of 1 step', verified: 'the folder’s access list read back', audit: '1 card shown, 1 approved; everything in the session transcript' },
+      explain: 'The Finance team can now open and edit Documents › Budget on the Finance site; nobody else gained access and Mary Jones still owns it. Nothing else was changed — tell me if someone outside Finance needs to read it.',
       tech: {
-        specialists: 'Microsoft 365 (Agent M), through Microsoft Graph and the Exchange Online administration endpoint.',
-        identifiers: 'exchange guid 9a2e… · recipient type SharedMailbox · no licence attached'
+        specialists: 'Microsoft 365 (Agent M), through Microsoft Graph, with the approving administrator’s own delegated sign-in.',
+        identifiers: 'site Finance 7c21… · folder Budget 01QX… · group Finance 53be…'
       }
     },
 
     leaver: {
       id: 'leaver',
       label: 'Remove Peter’s access after his last day.',
-      short: 'Departing user’s access · 8 changes on 2 cards · Microsoft 365, Microsoft Entra',
+      short: 'Departing user’s access · 5 changes on 2 cards · Microsoft 365, Microsoft Entra',
       areas: 'Microsoft 365 · Microsoft Entra',
       keywords: ['peter', 'offboard', 'leav', 'leaving', 'left', 'depart', 'resign', 'quit', 'last day', 'disable', 'safely'],
       inspect: [
         { text: 'Peter identified — Peter Weber, Procurement, Business Standard licence, manager Anna Keller, account enabled',
           read: ['Entra', 'describe_user', 'peter.weber@contoso.example: Procurement, licence Business Standard, manager Anna Keller, enabled, no directory role'] },
-        { text: 'His mailbox checked — a user mailbox, 18.2 GB, no archive',
-          read: ['Microsoft 365', 'find_mailbox', 'user mailbox, 18.2 GB of 50 GB, no archive'] },
         { text: 'His files located — OneDrive 9.1 GB, 1 240 files, last activity yesterday',
           read: ['Microsoft 365', 'lookup_onedrive', 'active; 9.1 GB; manager Anna Keller as the natural transferee'] },
         { text: 'His teams checked — co-owner of Procurement with Anna Keller; member of Marketing',
           read: ['Microsoft 365', 'audit_team_membership', 'Procurement: owners Anna Keller, Peter Weber; Marketing: member'] },
-        { text: 'What his licence covers — mailbox, Teams, OneDrive; nothing else depends on it',
+        { text: 'His mailbox checked — a user mailbox, 18.2 GB, no archive (mailboxes are read only for ChatAdmin)',
+          read: ['Microsoft 365', 'find_mailbox', 'user mailbox, 18.2 GB of 50 GB, no archive'] },
+        { text: 'What his licence covers — mailbox, Teams, OneDrive; removing it before the mailbox is shared would lose his mail after 30 days',
           read: ['Microsoft 365', 'analyze_license_impact', 'remove Business Standard: Exchange mailbox kept 30 days then deleted unless shared first, Teams lost, OneDrive lost after grace'] }
       ],
-      reason: 'Safely means nothing of his is lost or deleted and he cannot sign in afterwards: his mailbox becomes shared (under 50 GB, no archive, so no licence) and his manager Anna Keller takes over the mailbox and the files. Two cards: the Microsoft 365 hand-over first, then the Microsoft Entra steps that lock the account — I have no timer, so approve the second on his last day.',
-      proposal: { count: 8, note: '2 cards · Microsoft 365, then Microsoft Entra' },
+      reason: 'Safely means nothing of his is lost and he cannot sign in afterwards. Two cards: the Microsoft 365 hand-over first — his OneDrive to his manager Anna Keller, and out of both teams (Anna keeps Procurement) — then the Microsoft Entra steps that lock the account. His mailbox is read only for me, so the licence stays until you have made it shared: the steps are at the end. I have no timer, so approve the second card on his last day.',
+      proposal: { count: 5, note: '2 cards · Microsoft 365, then Microsoft Entra' },
       cards: [
         { id: 'card-leaver-m365', area: 'Microsoft 365', agent: 'Agent M', env: ENV_M, risk: 'high',
-          riskReason: 'a mailbox type change, a forwarding, a permission grant and an ownership transfer',
-          identity: 'the application “ChatAdmin Agent M” with a certificate, Exchange Administrator role, no permission on mail content',
+          riskReason: 'an access grant on a person’s files and two team removals',
+          identity: 'the delegated sign-in of a named administrator, acting with that person’s rights and never more',
           steps: [
-            ['convert_mailbox_to_shared', 'Convert his mailbox to a shared mailbox — the card restates the exact name: Peter Weber'],
-            ['grant_mailbox_permission', 'Give Anna Keller Full Access to it'],
-            ['set_mailbox_forwarding', 'Forward new mail to Anna, keeping a copy — internal only; external forwarding is never possible'],
-            ['set_auto_reply', 'Set the auto-reply “Peter Weber has left Contoso. Please contact Anna Keller.” — internal and external'],
-            ['transfer_onedrive_access', 'Give Anna write access to his OneDrive files']
+            ['transfer_onedrive_access', 'Give Anna Keller write access to his OneDrive files — the card restates the exact name: Peter Weber'],
+            ['remove_team_member', 'Remove him from the Procurement team — Anna Keller stays its owner'],
+            ['remove_team_member', 'Remove him from the Marketing team']
           ],
-          preview: 'No message is read or moved. Checked before this card: the mailbox is under 50 GB with no archive · Anna is an active member · Procurement keeps an owner.',
+          preview: 'No file is opened or moved. Checked before this card: Anna is an active member · Procurement keeps an owner · Marketing keeps its owners.',
           run: [
-            ['convert_mailbox_to_shared', 'Mailbox — read back: shared; the licence may go', 'Set-Mailbox -Type Shared; re-read: RecipientTypeDetails SharedMailbox'],
-            ['grant_mailbox_permission', 'Full Access — read back: Anna Keller', 'Add-MailboxPermission -AutoMapping'],
-            ['set_mailbox_forwarding', 'Forwarding — read back: to Anna Keller, copy kept', 'Set-Mailbox -ForwardingAddress -DeliverToMailboxAndForward true'],
-            ['set_auto_reply', 'Auto-reply — read back: on, both audiences', 'Set-MailboxAutoReplyConfiguration; re-read: Get-MailboxAutoReplyConfiguration'],
-            ['transfer_onedrive_access', 'OneDrive — read back: Anna Keller has write access', 'POST /users/{id}/drive/root/invite, requireSignIn, no invitation mail']
+            ['transfer_onedrive_access', 'OneDrive — read back: Anna Keller has write access', 'POST /users/{id}/drive/root/invite, requireSignIn, no invitation mail'],
+            ['remove_team_member', 'Procurement — read back: owner Anna Keller, Peter not a member', 'DELETE /teams/{id}/members/{id}; re-read'],
+            ['remove_team_member', 'Marketing — read back: Peter not a member', 'DELETE /teams/{id}/members/{id}; re-read']
           ],
           onReject: {
-            result: { state: 'declined', executed: 'nothing ran', verified: 'Peter’s mailbox, files and teams are unchanged', audit: '1 card shown, rejected' },
-            explain: 'Rejected — nothing ran. If someone other than Anna should take over, say who and I will propose the card again.'
+            result: { state: 'declined', executed: 'nothing ran', verified: 'Peter’s files and teams are unchanged', audit: '1 card shown, rejected' },
+            explain: 'Rejected — nothing ran. If someone other than Anna should take over his files, say who and I will propose the card again.'
           }
         },
         { id: 'card-leaver-entra', area: 'Microsoft Entra', agent: 'Agent E', env: ENV_E, risk: 'high',
-          riskReason: 'disabling an account, revoking sessions and removing a licence cut a person off',
+          riskReason: 'disabling an account and revoking its sessions cut a person off',
           identity: 'the delegated sign-in of a named administrator, acting with that person’s rights and never more',
           steps: [
             ['update_user', 'Disable the account peter.weber@contoso.example'],
-            ['revoke_user_sessions', 'Sign him out everywhere'],
-            ['remove_license', 'Remove the Business Standard licence — the shared mailbox needs none']
+            ['revoke_user_sessions', 'Sign him out everywhere']
           ],
-          preview: 'Checked before this card: the account is not an administrator and not the last of anything. In the real product this card declines itself after 15 minutes — you would ask again on his last day; here it waits.',
+          preview: 'Checked before this card: the account is not an administrator and not the last of anything. The licence stays until his mailbox is shared. In the real product this card declines itself after 15 minutes — you would ask again on his last day; here it waits.',
           run: [
             ['update_user', 'Account — read back: disabled', 'PATCH /users/{id} accountEnabled false; re-read'],
-            ['revoke_user_sessions', 'Sessions — read back: revoked', 'POST /users/{id}/revokeSignInSessions'],
-            ['remove_license', 'Licence — read back: none; one Business Standard seat freed', 'POST /users/{id}/assignLicense removeLicenses; re-read']
+            ['revoke_user_sessions', 'Sessions — read back: revoked', 'POST /users/{id}/revokeSignInSessions']
           ],
           onReject: {
-            result: { state: 'partial', executed: '5 of 8 steps ran — the Microsoft Entra steps did not run', verified: 'the hand-over from the first card stays in place; Peter’s account is still enabled', audit: '2 cards shown: 1 approved, 1 rejected' },
-            explain: 'Rejected — Peter’s account stays enabled and licensed; the mailbox and file hand-over from the first card remain. Ask again on his last day and I will propose the same three steps.'
+            result: { state: 'partial', executed: '3 of 5 steps ran — the Microsoft Entra steps did not run', verified: 'the hand-over from the first card stays in place; Peter’s account is still enabled', audit: '2 cards shown: 1 approved, 1 rejected' },
+            explain: 'Rejected — Peter’s account stays enabled; the file hand-over and team changes from the first card remain. Ask again on his last day and I will propose the same two steps.'
           }
         }
       ],
-      result: { state: 'executed', executed: '8 of 8 steps', verified: 'shared mailbox, forwarding, auto-reply and OneDrive access read back · account disabled, sessions revoked, licence removed', audit: '2 cards shown, 2 approved; everything in the session transcript' },
-      explain: 'Peter’s mailbox is shared and forwards to Anna with a copy kept, Anna has Full Access and his files, the auto-reply is on, the account is disabled and signed out, and the seat is free. Not done: deleting the account — it stays, disabled, until you ask; a delete card restates the exact sign-in name.',
+      result: { state: 'executed', executed: '5 of 5 steps', verified: 'OneDrive access and both teams read back · account disabled, sessions revoked', audit: '2 cards shown, 2 approved; everything in the session transcript' },
+      explain: 'Anna can open and edit Peter’s OneDrive files, he is out of both teams (Anna still owns Procurement), and his account is disabled and signed out everywhere. His mailbox is yours, because mailboxes are read only for me: in the Exchange admin center open Recipients › Mailboxes › Peter Weber, choose Convert to shared mailbox, then under Delegation give Anna Read and manage (Full Access). Then ask me to remove his Business Standard licence — a shared mailbox needs none. Not done: deleting the account — it stays, disabled, until you ask.',
       tech: {
         specialists: 'Microsoft 365 (Agent M), Microsoft Entra (Agent E), coordinated by ChatAdmin’s coordinator, which holds no key and cannot approve.',
-        identifiers: 'user id 2b7d… · drive id b!9f… · team Procurement 3f45… · Business Standard (O365_BUSINESS_PREMIUM) 12 of 12 used before, 11 after'
+        identifiers: 'user id 2b7d… · drive id b!9f… · teams Procurement 3f45…, Marketing 8d02… · Business Standard (O365_BUSINESS_PREMIUM) still assigned until the mailbox is shared'
       }
     },
 
@@ -256,11 +248,11 @@
           read: ['Microsoft 365', 'analyze_license_impact', 'lena.vogt@, marco.rossi@: Exchange mailbox lost_after_grace (30 days), Teams and OneDrive lost; no other SKU covers them'] }
       ],
       answer: 'You own three licences. Business Basic is full (3 of 3). Business Standard has 2 free seats and 2 more held by disabled accounts — Lena Vogt and Marco Rossi have left; their mailboxes would be deleted 30 days after the licence goes, so if their mail must be kept, convert the mailboxes to shared first. Microsoft Entra ID P1 is full. No enabled account is idle. Nothing changes from this answer; reads need no approval.',
-      limits: 'If you want the two seats freed, say so and I will propose one card with two steps (remove the licence from each account) — or four, with the two mailbox conversions first. I do not change a licence without a card.',
+      limits: 'If you want the two seats freed, say so and I will propose one card with two steps (remove the licence from each account). If their mail must be kept, convert the two mailboxes to shared in the Exchange admin center first — mailboxes are read only for me. I do not change a licence without a card.',
       result: { state: 'read', executed: 'no change proposed — reads only', verified: '4 reads, 0 cards', audit: 'the question and the four reads are in the session transcript' },
       tech: {
         specialists: 'Microsoft Entra (Agent E) for the licences and accounts, Microsoft 365 (Agent M) for the impact analysis.',
-        identifiers: 'SKUs O365_BUSINESS_ESSENTIALS, O365_BUSINESS_PREMIUM, AAD_PREMIUM · the freeing card would be remove_license × 2 (Agent E), convert_mailbox_to_shared × 2 (Agent M)'
+        identifiers: 'SKUs O365_BUSINESS_ESSENTIALS, O365_BUSINESS_PREMIUM, AAD_PREMIUM · the freeing card would be remove_license × 2 (Agent E)'
       }
     },
 
@@ -466,7 +458,7 @@
     }
   };
 
-  var ORDER = ['joiner', 'roles', 'mailbox', 'leaver', 'licences', 'azure', 'powerplatform', 'copilot'];
+  var ORDER = ['joiner', 'leaver', 'licences', 'roles', 'folder', 'azure', 'powerplatform', 'copilot'];
   var ORDINALS = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth'];
   var RISK_WORDS = { approval: 'approval required — a state change behind one card',
                      high: 'high — the card plus a typed confirmation of the target in the customer model',

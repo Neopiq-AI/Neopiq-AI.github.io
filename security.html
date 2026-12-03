@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Security — what ChatAdmin reads and changes, what it never does, and who approves</title>
-<meta name="description" content="Signing in reads and changes nothing; ChatAdmin reads with your own Microsoft rights after an administrator consent and makes a change only when a person approves its card, never with more rights than that person. What it changes per area, what it never does, what is stored and for how long. Neopiq holds no security certification.">
+<meta name="description" content="How ChatAdmin protects your Microsoft tenant: your own Microsoft rights, never more; every change approved by a person and read back from Microsoft; what it changes per area and what it never does; transcripts stored in Microsoft Azure, Switzerland North.">
 <link rel="canonical" href="https://neopiq.ai/security.html">
 <!-- @include:alternates -->
 <link rel="alternate" hreflang="en" href="https://neopiq.ai/security.html">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Neopiq">
 <meta property="og:title" content="Security — what ChatAdmin reads and changes, what it never does, and who approves">
-<meta property="og:description" content="Signing in reads and changes nothing; ChatAdmin reads with your own Microsoft rights after an administrator consent and makes a change only when a person approves its card, never with more rights than that person. What it changes per area, what it never does, what is stored and for how long. Neopiq holds no security certification.">
+<meta property="og:description" content="How ChatAdmin protects your Microsoft tenant: your own Microsoft rights, never more; every change approved by a person and read back from Microsoft; what it changes per area and what it never does; transcripts stored in Microsoft Azure, Switzerland North.">
 <meta property="og:url" content="https://neopiq.ai/security.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/site.css">
@@ -36,9 +36,10 @@
       <ul class="nav-list">
         <li><a href="demo/">Demo</a></li>
         <li><a href="security.html" aria-current="page">Security</a></li>
+        <li><a href="try.html#plans">Pricing</a></li>
         <li><a href="app.html?signin=1">Sign in</a></li>
       </ul>
-      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan">Get started</a>
+      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan and start free">Start free</a>
     </nav>
     <nav class="lang-switch" aria-label="Language"><a href="security.html" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="de/security.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a></nav>
   </div>
@@ -51,6 +52,13 @@
     <div class="wrap">
       <h1>Security</h1>
       <p class="lead">ChatAdmin reads your Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft Power Platform, Microsoft Intune and Microsoft Defender environment with your own Microsoft rights, and makes a change only when a person approves it. This is how it stays under your control.</p>
+      <ul class="bullets bullets--large" aria-label="In short">
+        <li><strong>Your rights, never more</strong> &mdash; delegated sign-in, no Neopiq key or secret in your tenant.</li>
+        <li><strong>A person approves every change</strong> &mdash; software can only reject.</li>
+        <li><strong>Read back from Microsoft</strong> after every step.</li>
+        <li><strong>Nothing runs between your turns</strong> &mdash; no schedules.</li>
+        <li><strong>Transcripts in Switzerland North</strong>, deleted after 90 days.</li>
+      </ul>
     </div>
   </section>
 
@@ -60,7 +68,7 @@
       <ul class="bullets">
         <li>You sign in with your Microsoft work account, identity scopes only. ChatAdmin learns your name, sign-in name and tenant id, and shows them on every card.</li>
         <li>Signing in asks for no administrative access; nothing in your tenant is read or changed. The sign-in token is verified once and discarded.</li>
-        <li>An organisation with a ChatAdmin plan uses it in its own tenant; without a plan you see the plans.</li>
+        <li>An organisation with a ChatAdmin plan uses it in its own tenant. Without a plan, an administrator starts the free first look or chooses a plan.</li>
         <li>To connect your organisation, a Global Administrator accepts Microsoft&rsquo;s consent for the permissions ChatAdmin uses to read; some areas ask for their own consent the first time you use them. The permissions for changes are asked separately, per area, the first time a change is made there, and an administrator accepts them on Microsoft&rsquo;s consent page. Nothing is installed, and no Neopiq key or secret is kept in your tenant.</li>
         <li>ChatAdmin then works with your own delegated Microsoft sign-in: it reads and changes only what you could read and change yourself in the Microsoft admin centers, never more.</li>
       </ul>
@@ -96,17 +104,19 @@
         <li>Microsoft Power Platform: environments, their settings and users, Dataverse, environment backups, data-loss-prevention policies for single environments, app owners, and switching flows on or off.</li>
         <li>Microsoft Intune and Microsoft Defender: read only.</li>
       </ul>
+      <h3>Why the Microsoft consent screen shows broader permissions</h3>
       <p>Some Microsoft permissions ChatAdmin asks for are broader than these operations: Microsoft offers Azure, Power Platform and Dataverse only with permissions that allow any change within your own rights, and Files.Read.All and Sites.Read.All would allow reading file content. ChatAdmin&rsquo;s code uses them only for the reads and the approved changes listed here, and never reads file content. The full list is in the <a href="service.html">Service Description</a>.</p>
       <p><strong>It never:</strong></p>
       <ul class="bullets bullets--never">
         <li>Read the body of a message, a calendar entry, a chat or a file</li>
         <li>Create a client secret, show or keep a password, or read a secret out of a vault (a new user&rsquo;s first password is random, must be changed at the first sign-in, and is never shown or kept)</li>
         <li>Assign Global Administrator or another privileged directory role, or grant Owner or another role that manages access in Azure</li>
-        <li>Forward mail outside your organisation, or delete a mailbox, team, site or file on its own (deleting a user, which takes the user&rsquo;s mailbox with it, can be undone for 30 days)</li>
+        <li>Change a mailbox &mdash; mailboxes are read only: no forwarding, no permissions, no deletion (deleting a user, which takes the user&rsquo;s mailbox with it, can be undone for 30 days)</li>
+        <li>Delete a team, site or file on its own</li>
         <li>Change Conditional Access, authentication methods, domains or tenant-wide settings</li>
         <li>Act in your tenant between your turns: nothing reads or changes it on a schedule</li>
       </ul>
-      <p id="no-decisions-about-people"><strong>No decisions about people.</strong> ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people &mdash; not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.</p>
+      <p class="small muted" id="no-decisions-about-people">No decisions about people. ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people &mdash; not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.</p>
     </div>
   </section>
 
@@ -120,7 +130,9 @@
         <li>A daily job deletes conversations 90 days after the day of the conversation. When a contract or trial ends, the organisation can download its data for 30 days; then everything ChatAdmin holds about the organisation is deleted, nothing in your Microsoft tenant (<a href="terms.html#clause-17">Subscription Terms 17.3</a>), and deleted data leaves the recovery point after 14 days.</li>
         <li>This website sets no cookies and tracks nothing; pages with a sign-in action send one request without cookie or identifier to start ChatAdmin.</li>
       </ul>
-      <p>Neopiq holds no security certification: no SOC&nbsp;2 report, no ISO&nbsp;27001. Report a vulnerability to <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> with a subject starting <span class="mono">SECURITY</span>.</p>
+      <p>Report a vulnerability to <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> with a subject starting <span class="mono">SECURITY</span>.</p>
+      <h3>Certifications</h3>
+      <p>Neopiq holds no SOC&nbsp;2 report or ISO&nbsp;27001 certificate. What protects your tenant is the design on this page: your own rights, a person&rsquo;s approval, a read-back from Microsoft, nothing running between your turns.</p>
     </div>
   </section>
 
@@ -130,7 +142,7 @@
       <p>ChatAdmin&rsquo;s infrastructure is in Microsoft Azure, region Switzerland North, operated by Neopiq GmbH, a Swiss company, and subject to Swiss law. The language model is provided by Anthropic and processes conversations in the United States (<a href="subprocessors.html">subprocessors.html</a>). Measures against governmental access to customer data: encryption at rest; no standing access by anyone at Neopiq; disclosure only against a legally binding order, limited to what it compels, with notice to the customer unless the order lawfully prevents it.</p>
       <p>The contract documents: <a href="terms.html">Subscription Terms</a>, <a href="dpa.html">Data Processing Agreement</a>, <a href="service.html">Service Description</a>.</p>
       <div class="cta-row mt-4">
-        <a class="btn btn--primary" href="try.html">Get started</a>
+        <a class="btn btn--primary" href="try.html">Start free</a>
       </div>
     </div>
   </section>

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChatAdmin demo — eight requests on a sample environment, no sign-in</title>
-<meta name="description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a new user account, administrator access, a shared mailbox, a departing user&rsquo;s access, a licence review, an Azure change investigation and a Power Platform environment. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
+<meta name="description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a new user account, a departing user&rsquo;s access, a licence review, administrator access, SharePoint folder access, an Azure change investigation, a Power Platform environment and a Microsoft Copilot Studio diagnosis. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
 <link rel="canonical" href="https://neopiq.ai/demo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Neopiq">
 <meta property="og:title" content="ChatAdmin demo — eight requests on a sample environment, no sign-in">
-<meta property="og:description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a new user account, administrator access, a shared mailbox, a departing user&rsquo;s access, a licence review, an Azure change investigation and a Power Platform environment. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
+<meta property="og:description" content="Play eight scripted ChatAdmin requests over the fictional sample tenant Contoso Example: a new user account, a departing user&rsquo;s access, a licence review, administrator access, SharePoint folder access, an Azure change investigation, a Power Platform environment and a Microsoft Copilot Studio diagnosis. The real operating model: inspection, a proposal, an Approve / Reject card you click, execution, verification, an explanation. Not connected to your Microsoft environment; every result is simulated.">
 <meta property="og:url" content="https://neopiq.ai/demo/">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/site.css">
@@ -31,9 +31,10 @@
       <ul class="nav-list">
         <li><a href="../demo/" aria-current="page">Demo</a></li>
         <li><a href="../security.html">Security</a></li>
+        <li><a href="../try.html#plans">Pricing</a></li>
         <li><a href="../app.html?signin=1">Sign in</a></li>
       </ul>
-      <a class="btn btn--primary btn--small site-nav__open" href="../try.html" title="Choose your plan">Get started</a>
+      <a class="btn btn--primary btn--small site-nav__open" href="../try.html" title="Choose your plan and start free">Start free</a>
     </nav>
     <nav class="lang-switch" aria-label="Language"><a href="../demo/index.html" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="../de/index.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a></nav>
   </div>
@@ -53,21 +54,20 @@
     <div class="wrap">
       <h1>ChatAdmin demo</h1>
       <p class="lede">Eight requests across Microsoft Entra, Microsoft 365, Microsoft Azure and Microsoft Power Platform on the sample environment Contoso Example: no sign-in, nothing of yours touched, every result simulated. Pick one, or type your own.</p>
-      <p class="hero__scope" id="no-decisions-about-people">ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people &mdash; not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.</p>
 
       <div class="demo-layout">
         <aside class="demo-side">
           <div class="card">
             <h2 style="font-size:1.05rem">Pick a request</h2>
             <ul class="demo-scenarios">
-              <li><button type="button" id="copilot" data-scenario="copilot" aria-pressed="false">Our Microsoft Copilot Studio agent &ldquo;Helpdesk Helper&rdquo; won&rsquo;t publish to Microsoft Teams. Find out why.<small>A diagnosis across six areas &middot; 4 changes on 4 cards &middot; Microsoft Copilot Studio, Microsoft Teams</small></button></li>
-              <li><button type="button" id="joiner" data-scenario="joiner" aria-pressed="false">Set up the Microsoft account for Sarah, who starts in Finance on Monday.<small>New user account &middot; 6 changes on 2 cards &middot; Microsoft Entra, Microsoft 365</small></button></li>
-              <li><button type="button" id="roles" data-scenario="roles" aria-pressed="false">Who has administrator access?<small>Reads only &middot; no card &middot; Microsoft Entra</small></button></li>
-              <li><button type="button" id="mailbox" data-scenario="mailbox" aria-pressed="false">Create a shared mailbox for Finance.<small>1 change on 1 card &middot; Microsoft 365</small></button></li>
-              <li><button type="button" id="leaver" data-scenario="leaver" aria-pressed="false">Remove Peter&rsquo;s access after his last day.<small>Departing user&rsquo;s access &middot; 8 changes on 2 cards &middot; Microsoft 365, Microsoft Entra</small></button></li>
+              <li><button type="button" id="joiner" data-scenario="joiner" aria-pressed="false">Set up the Microsoft account for Sarah, who starts in Finance on Monday.<small>New user account &middot; 5 changes on 2 cards &middot; Microsoft Entra, Microsoft 365</small></button></li>
+              <li><button type="button" id="leaver" data-scenario="leaver" aria-pressed="false">Remove Peter&rsquo;s access after his last day.<small>Departing user&rsquo;s access &middot; 5 changes on 2 cards &middot; Microsoft 365, Microsoft Entra</small></button></li>
               <li><button type="button" id="licences" data-scenario="licences" aria-pressed="false">Review our available Microsoft licences.<small>Reads only &middot; no card &middot; Microsoft Entra, Microsoft 365</small></button></li>
+              <li><button type="button" id="roles" data-scenario="roles" aria-pressed="false">Who has administrator access?<small>Reads only &middot; no card &middot; Microsoft Entra</small></button></li>
+              <li><button type="button" id="folder" data-scenario="folder" aria-pressed="false">Give the Finance team access to the Budget folder in SharePoint.<small>Folder access &middot; 1 change on 1 card &middot; Microsoft 365</small></button></li>
               <li><button type="button" id="azure" data-scenario="azure" aria-pressed="false">Why did our Azure resources change?<small>Reads only &middot; no card &middot; Microsoft Azure</small></button></li>
               <li><button type="button" id="powerplatform" data-scenario="powerplatform" aria-pressed="false">Create a sandbox environment for Finance.<small>1 change on 1 card &middot; Microsoft Power Platform</small></button></li>
+              <li><button type="button" id="copilot" data-scenario="copilot" aria-pressed="false">Our Microsoft Copilot Studio agent &ldquo;Helpdesk Helper&rdquo; won&rsquo;t publish to Microsoft Teams. Find out why.<small>A diagnosis across six areas &middot; 4 changes on 4 cards &middot; Microsoft Copilot Studio, Microsoft Teams</small></button></li>
             </ul>
             <form class="demo-form" id="demo-form" autocomplete="off" hidden>
               <label for="demo-input">Or type a request</label>
@@ -98,8 +98,8 @@
           <template id="demo-convert">
             <div class="convert" role="group" aria-label="Next step">
               <p class="convert__q">Want this on your own Microsoft environment?</p>
-              <p class="convert__action"><a class="btn btn--primary" href="../try.html">Get started</a></p>
-              <p class="convert__note">Choose your plan, then sign in with your Microsoft work account; signing in reads and changes nothing in your tenant. In your own tenant ChatAdmin reads and explains, and makes changes like the ones played here only after you approve each card; mailboxes, Microsoft Intune and Microsoft Defender stay read only.</p>
+              <p class="convert__action"><a class="btn btn--primary" href="../try.html">Start free</a></p>
+              <p class="convert__note">Choose your plan, then sign in with your Microsoft work account; signing in reads and changes nothing in your tenant. In your own tenant ChatAdmin makes changes like the ones played here only after you approve each card. Mailboxes, Microsoft Intune and Microsoft Defender are read only.</p>
             </div>
           </template>
           <p class="demo-note">Agent names, API operations and identifiers live under &ldquo;Show technical details&rdquo; at the end of each request &mdash; closed by default, never needed to follow along.</p>
@@ -115,11 +115,14 @@
         <li>A real card is approved by a signed-in person and declines itself after 15 minutes of silence. Here it waits.</li>
         <li>Real execution reads every changed object back from Microsoft. Here the read-back is scripted.</li>
         <li>Real answers come from your environment and your own words. Here free text picks the nearest of eight scripted requests.</li>
-        <li>This demo plays in Neopiq&rsquo;s own environment. In your own tenant ChatAdmin makes changes like these only after you approve each card, within your own Microsoft rights. Mailboxes, Microsoft Intune and Microsoft Defender stay read only: for the mailbox steps played here, ChatAdmin gives you the steps in the Microsoft admin center instead.</li>
+        <li>This demo plays in Neopiq&rsquo;s own environment. In your own tenant ChatAdmin makes changes like these only after you approve each card, within your own Microsoft rights.</li>
+        <li>Mailboxes, Microsoft Intune and Microsoft Defender are read only, here as in the product: where a request touches a mailbox, ChatAdmin gives you the steps in the Exchange admin center.</li>
       </ul>
+      <p><a href="report.html">Enterprise: see a sample management report &rarr;</a></p>
       <div class="cta-row">
-        <a class="btn btn--primary" href="../try.html">Get started</a>
+        <a class="btn btn--primary" href="../try.html">Start free</a>
       </div>
+      <p class="small muted mt-4" id="no-decisions-about-people">ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people &mdash; not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.</p>
     </div>
   </section>
 

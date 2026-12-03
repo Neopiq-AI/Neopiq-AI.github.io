@@ -36,9 +36,10 @@
       <ul class="nav-list">
         <li><a href="demo/">Demo</a></li>
         <li><a href="security.html">Security</a></li>
+        <li><a href="try.html#plans">Pricing</a></li>
         <li><a href="app.html?signin=1">Sign in</a></li>
       </ul>
-      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan">Get started</a>
+      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan and start free">Start free</a>
     </nav>
     <nav class="lang-switch" aria-label="Language"><a href="index.html" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="de/index.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a></nav>
   </div>
@@ -48,67 +49,56 @@
 
 <main id="main">
 
-  <!-- 1. The value, in the visitor's words; one primary action (Get started), the demo as the quiet alternative -->
+  <!-- 1. The value: what it does (changes, after approval), for whom, the two groups of areas; one primary action (Start free), the demo as the quiet alternative; a static approval card shows the product in one glance -->
   <section class="hero hero--home">
-    <div class="wrap">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
       <h1>Run Microsoft IT through a conversation.</h1>
-      <p class="lead">Tell ChatAdmin what you need: set up a new starter&rsquo;s account, remove access for someone who leaves, clean up licences, find out why a Copilot Studio agent will not publish. ChatAdmin checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve it on a card &mdash; and reads the result back. It answers questions too: who has administrator access, which licences sit unused, what changed in Microsoft Azure and why.</p>
+      <p class="lead">Tell ChatAdmin what you need: set up a new starter, remove a leaver&rsquo;s access, clean up licences, create a Microsoft Power Platform sandbox. It checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve &mdash; and reads the result back from Microsoft.</p>
       <p class="hero__for">For your organisation&rsquo;s IT team &mdash; and for IT service providers who look after their customers&rsquo; tenants.</p>
       <!-- @data:areas -->
-<ul class="areas" aria-label="The Microsoft areas ChatAdmin operates">
-  <li class="areas__item areas__item--base">Microsoft 365</li>
-  <li class="areas__item areas__item--base">Microsoft Entra</li>
-  <li class="areas__item">Microsoft Azure</li>
-  <li class="areas__item">Microsoft Power Platform</li>
-  <li class="areas__item">Microsoft Intune</li>
-  <li class="areas__item">Microsoft Defender</li>
-</ul>
+<div class="areas-groups">
+  <p class="areas__label">Changes, after your approval:</p>
+  <ul class="areas" aria-label="The Microsoft areas where ChatAdmin makes the changes you approve">
+    <li class="areas__item areas__item--base">Microsoft 365</li>
+    <li class="areas__item areas__item--base">Microsoft Entra</li>
+    <li class="areas__item areas__item--base">Microsoft Azure</li>
+    <li class="areas__item areas__item--base">Microsoft Power Platform</li>
+  </ul>
+  <p class="areas__label">Reads and explains:</p>
+  <ul class="areas" aria-label="The Microsoft areas ChatAdmin reads and explains">
+    <li class="areas__item">Microsoft Intune</li>
+    <li class="areas__item">Microsoft Defender</li>
+  </ul>
+</div>
 <!-- @end -->
       <div class="cta-row">
-        <a class="btn btn--primary btn--large" href="try.html">Get started</a>
+        <a class="btn btn--primary btn--large" href="try.html">Start free</a>
         <a class="btn btn--ghost btn--large" href="demo/">Try the demo</a>
       </div>
-      <!-- @data:trial-line --><p class="trial-line">In Switzerland, the United States and the other countries where ChatAdmin is offered: a free first look for every organisation - 15 questions today, 5 tomorrow and 3 the day after - and, for IT service providers, 14 days free with up to three managed customers. No payment method.</p><!-- @end -->
-      <p class="small muted"><a href="regions.html">The countries where ChatAdmin is offered</a>, including the European Union, Iceland, Liechtenstein and Norway. Elsewhere? Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20in%20my%20country">contact@neopiq.ai</a> and we tell you when ChatAdmin opens in your country.</p>
-    </div>
-  </section>
-
-  <!-- 2. Self-identification: the visitor's own sentence leads to the plan card in Get started's first step -->
-  <section class="section section--alt" id="who">
-    <div class="wrap">
-      <h2>Which describes you?</h2>
-      <!-- @data:identify -->
-<ul class="identify identify--4" aria-label="Which of these describes you?">
-  <li class="identify__row">
-    <a class="identify__item identify__item--essential" href="try.html#plan-essential">
-      <span class="identify__statement">&ldquo;I manage Microsoft 365 and Microsoft Entra.&rdquo;</span>
-      <span class="identify__plan">Essential &middot; CHF 55 / month incl. VAT (Direct)</span>
-      <span class="identify__go" aria-hidden="true">&rarr;</span>
-    </a>
-  </li>
-  <li class="identify__row">
-    <a class="identify__item identify__item--standard" href="try.html#plan-standard">
-      <span class="identify__statement">&ldquo;I manage Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform.&rdquo;</span>
-      <span class="identify__plan">Standard &middot; CHF 109 / month incl. VAT (Direct) &middot; Recommended</span>
-      <span class="identify__go" aria-hidden="true">&rarr;</span>
-    </a>
-  </li>
-  <li class="identify__row">
-    <a class="identify__item identify__item--enterprise" href="try.html#plan-enterprise">
-      <span class="identify__statement">&ldquo;We need governance, management reports and our other systems connected.&rdquo;</span>
-      <span class="identify__plan">Enterprise &middot; CHF 990 / month incl. VAT (Direct) &middot; 5 ChatAdmin operators included</span>
-      <span class="identify__go" aria-hidden="true">&rarr;</span>
-    </a>
-  </li>
-  <li class="identify__row">
-    <a class="identify__item identify__item--msp" href="try.html#plan-msp">
-      <span class="identify__statement">&ldquo;I manage Microsoft environments for customers.&rdquo;</span>
-      <span class="identify__plan">MSP &middot; CHF 329 / month incl. VAT (Direct) &middot; 5 managed customers included</span>
-      <span class="identify__go" aria-hidden="true">&rarr;</span>
-    </a>
-  </li>
-</ul>
-<!-- @end -->
+      <!-- @data:trial-line --><p class="trial-line">Free first look for any organisation: 15 questions today, 5 tomorrow, 3 the day after — read only, no payment method. From it, an administrator can unlock 7 days with changes, free. IT service providers: 14 days free with up to three customers.</p><!-- @end -->
+      <p class="small muted">Offered in Switzerland, the EU/EEA, the UK, the US and <a href="regions.html">more countries</a>. Elsewhere? Write to <a href="mailto:contact@neopiq.ai?subject=ChatAdmin%20in%20my%20country">contact@neopiq.ai</a>.</p>
+      </div>
+      <div class="hero__card">
+        <div class="card-approval" role="group" aria-label="A sample approval card, simulated">
+          <div class="card-approval__head">
+            <h2 class="h3">Microsoft Entra &mdash; 3 steps, one approval</h2>
+            <span class="tag tag--sim">simulated</span>
+          </div>
+          <p class="card-approval__env">Environment: <strong>Contoso Example &middot; Microsoft Entra tenant</strong></p>
+          <ol class="plan">
+            <li>Create the account Sarah Meier, sarah.meier@contoso.example</li>
+            <li>Add her to the Finance group</li>
+            <li>Assign the free Business Basic seat</li>
+          </ol>
+          <p class="card-approval__preview">Checked before this card: the sign-in name is free &middot; the group exists &middot; a seat is free. After approval, every step is read back from Microsoft.</p>
+          <div class="card-approval__actions">
+            <span class="btn btn--primary btn--small" aria-hidden="true">Approve</span>
+            <span class="btn btn--ghost btn--small" aria-hidden="true">Reject</span>
+            <p class="small">Approve runs the three steps with your own Microsoft rights; Reject runs nothing.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -124,14 +114,14 @@
         </div>
         <nav class="demo-picks" aria-label="Requests to play">
           <ul>
-            <li><a href="demo/#copilot" data-scenario="copilot" aria-current="true">Copilot Studio agent won&rsquo;t publish to Teams</a></li>
-            <li><a href="demo/#joiner" data-scenario="joiner">Set up Sarah&rsquo;s account</a></li>
-            <li><a href="demo/#roles" data-scenario="roles">Who has administrator access?</a></li>
-            <li><a href="demo/#mailbox" data-scenario="mailbox">Create a shared mailbox</a></li>
+            <li><a href="demo/#joiner" data-scenario="joiner" aria-current="true">Set up Sarah&rsquo;s account</a></li>
             <li><a href="demo/#leaver" data-scenario="leaver">Remove Peter&rsquo;s access</a></li>
             <li><a href="demo/#licences" data-scenario="licences">Review our licences</a></li>
+            <li><a href="demo/#roles" data-scenario="roles">Who has administrator access?</a></li>
+            <li><a href="demo/#folder" data-scenario="folder">Give Finance access to a folder</a></li>
             <li><a href="demo/#azure" data-scenario="azure">Why did Azure change?</a></li>
             <li><a href="demo/#powerplatform" data-scenario="powerplatform">Create a sandbox environment</a></li>
+            <li><a href="demo/#copilot" data-scenario="copilot">Copilot Studio agent won&rsquo;t publish to Teams</a></li>
           </ul>
         </nav>
         <div class="demo-frame__body">
@@ -150,13 +140,14 @@
                 <li>Finance group identified &mdash; a security group with 4 members, usage location Switzerland</li>
                 <li>Licence availability checked &mdash; one Business Basic seat free</li>
                 <li>Finance team identified &mdash; private, owner Mary Jones, the same 4 members</li>
-                <li>Relevant mailbox identified &mdash; Invoices@contoso.example, shared, used by the same four people</li>
+                <li>Finance files located &mdash; the Budget folder on the Finance site, editable by the same four people</li>
+                <li>Shared mailbox noted &mdash; Invoices@contoso.example, used by the same four people (mailboxes are read only for ChatAdmin)</li>
               </ul>
-              <p>Sarah needs what the four Finance people have. Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the mailbox and the team.</p>
+              <p>Sarah needs what the four Finance people have. Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the team and the Budget folder. The Invoices mailbox is read only for me &mdash; I give you its two steps at the end.</p>
             </div>
 
             <div class="proposal">
-              <p class="proposal__count">6 changes ready <small>2 cards &middot; Microsoft Entra, then Microsoft 365</small></p>
+              <p class="proposal__count">5 changes ready <small>2 cards &middot; Microsoft Entra, then Microsoft 365</small></p>
               <p class="proposal__action"><a class="btn btn--primary" href="demo/#joiner" data-scenario="joiner">Review &amp; approve</a></p>
             </div>
 
@@ -187,19 +178,18 @@
               </ul>
             </div>
 
-            <p class="msg msg--system">Second card &mdash; Microsoft 365 &middot; 3 steps &middot; approved</p>
+            <p class="msg msg--system">Second card &mdash; Microsoft 365 &middot; 2 steps &middot; approved</p>
 
             <div class="msg msg--admin">
               <span class="phase">Execute &middot; verify</span>
               <ul class="run">
-                <li>Mailbox &mdash; read back: exists for sarah.meier@contoso.example</li>
                 <li>Finance team &mdash; read back: member</li>
-                <li>Invoices mailbox &mdash; read back: Full Access for 5 people</li>
+                <li>Budget folder &mdash; read back: edit for 5 people</li>
               </ul>
               <p class="small muted">Verified after change: the state read back, not the intention.</p>
               <div class="result" aria-label="Result">
                 <dl>
-                  <dt>executed</dt><dd>6 of 6 steps</dd>
+                  <dt>executed</dt><dd>5 of 5 steps</dd>
                   <dt>verified</dt><dd>every object read back from the sample tenant, not assumed</dd>
                   <dt>audit</dt><dd>2 cards shown, 2 approved; everything in the session transcript</dd>
                 </dl>
@@ -208,7 +198,7 @@
 
             <div class="msg msg--admin">
               <span class="phase">Explain</span>
-              <p>Sarah&rsquo;s account exists, she is in the Finance group and team, has the Business Basic licence and Full Access to the Invoices mailbox. What I could not do: give her a first password &mdash; issue a Temporary Access Pass or reset it in the portal.</p>
+              <p>Sarah&rsquo;s account exists, she is in the Finance group and team, has the Business Basic licence and can edit the Budget folder. Two things I did not do. Her first password: issue a Temporary Access Pass or reset it in the portal. Full Access to Invoices@contoso.example: mailboxes are read only for me &mdash; in the Exchange admin center open Recipients &rsaquo; Mailboxes &rsaquo; Invoices &rsaquo; Delegation &rsaquo; Read and manage (Full Access) and add Sarah Meier.</p>
               <details class="tech">
                 <summary>Show technical details</summary>
                 <div class="tech__body">
@@ -219,6 +209,7 @@
                     <li><span class="chip chip--read"><span class="chip__area">Entra &middot;</span> describe_group</span></li>
                     <li><span class="chip chip--read"><span class="chip__area">Entra &middot;</span> list_subscribed_skus</span></li>
                     <li><span class="chip chip--read"><span class="chip__area">Microsoft 365 &middot;</span> list_teams</span></li>
+                    <li><span class="chip chip--read"><span class="chip__area">Microsoft 365 &middot;</span> list_folder_access</span></li>
                     <li><span class="chip chip--read"><span class="chip__area">Microsoft 365 &middot;</span> audit_mailbox_permissions</span></li>
                   </ul>
                   <p><span class="tech__k">Changes</span></p>
@@ -226,11 +217,10 @@
                     <li><span class="chip chip--change"><span class="chip__area">Entra &middot;</span> create_user</span></li>
                     <li><span class="chip chip--change"><span class="chip__area">Entra &middot;</span> add_group_members</span></li>
                     <li><span class="chip chip--change"><span class="chip__area">Entra &middot;</span> assign_license</span></li>
-                    <li><span class="chip chip--change"><span class="chip__area">Microsoft 365 &middot;</span> ensure_mailbox</span></li>
                     <li><span class="chip chip--change"><span class="chip__area">Microsoft 365 &middot;</span> add_team_member</span></li>
-                    <li><span class="chip chip--change"><span class="chip__area">Microsoft 365 &middot;</span> grant_mailbox_permission</span></li>
+                    <li><span class="chip chip--change"><span class="chip__area">Microsoft 365 &middot;</span> grant_folder_access</span></li>
                   </ul>
-                  <p><span class="tech__k">Identifiers</span> user id 6f1c&hellip; &middot; group Finance 53be&hellip; &middot; Business Basic: 1 seat free of 3 before, 0 after</p>
+                  <p><span class="tech__k">Identifiers</span> user id 6f1c&hellip; &middot; group Finance 53be&hellip; &middot; folder Budget 01QX&hellip; &middot; Business Basic: 1 seat free of 3 before, 0 after</p>
                   <pre class="audit">{"event":"card_resolved","environment":"Contoso Example","cards":2,"decisions":["approved","approved"],"approved_by":"jack.miller@contoso.example","simulated":true}</pre>
                 </div>
               </details>
@@ -241,7 +231,7 @@
         <div class="demo-frame__foot">
           <div class="convert" role="group" aria-label="Next step">
             <p class="convert__q">Want this on your own Microsoft environment?</p>
-            <p class="convert__action"><a class="btn btn--primary" href="try.html">Get started</a> <a class="btn btn--ghost btn--small" href="demo/">Open the full demo</a></p>
+            <p class="convert__action"><a class="btn btn--primary" href="try.html">Start free</a> <a class="btn btn--ghost btn--small" href="demo/">Open the full demo</a></p>
             <p class="convert__note">A sample environment, every result simulated. In your own tenant a change like this one waits on your own Approve card.</p>
           </div>
         </div>
@@ -253,31 +243,19 @@
     </div>
   </section>
 
-  <!-- 4. The path, in the order the visitor walks it -->
-  <section class="section section--alt" id="how">
-    <div class="wrap">
-      <h2>From first click to first result</h2>
-      <ol class="journey journey--4" aria-label="How getting started works">
-        <li class="journey__step">
-          <span class="journey__name">Choose your plan</span>
-          <p class="journey__note">Essential or Standard for your organisation, Enterprise for governance and integrations; MSP for IT service providers.</p>
-        </li>
-        <li class="journey__step">
-          <span class="journey__name">Sign in with Microsoft</span>
-          <p class="journey__note">Your Microsoft work account. An administrator of your tenant starts the free first look at once, with no form; an IT service provider confirmed by ChatAdmin starts its free trial.</p>
-        </li>
-        <li class="journey__step">
-          <span class="journey__name">Connect your tenant</span>
-          <p class="journey__note">A Global Administrator accepts Microsoft&rsquo;s consent for ChatAdmin once. Nothing to install.</p>
-        </li>
-        <li class="journey__step">
-          <span class="journey__name">Ask and approve</span>
-          <p class="journey__note">Users, licences, administrator roles, Azure resources, Power Platform environments, why a Copilot Studio agent will not publish, managed devices and security alerts: ChatAdmin reads and explains, and makes the changes you approve on a card. Microsoft Intune, Microsoft Defender and mailboxes stay read only.</p>
-        </li>
-      </ol>
-      <div class="cta-row mt-4">
-        <a class="btn btn--primary" href="try.html">Get started</a>
-      </div>
+  <!-- 3b. What it changes per area, and what it only reads (review P1-4): the objection 'is it read only?' answered before the prices -->
+  <section class="section section--alt" id="changes">
+    <div class="wrap narrow">
+      <h2>What ChatAdmin changes &mdash; and what it only reads</h2>
+      <ul class="changes-list">
+        <li><span class="changes-list__area">Microsoft Entra</span> users, groups and members, licences, guest invitations, app registrations and enterprise apps, roles that are not privileged; sign a user out everywhere.</li>
+        <li><span class="changes-list__area">Microsoft 365</span> teams and members, SharePoint folders and who can open them, a leaver&rsquo;s OneDrive handed to a colleague, Microsoft Teams apps. Mailboxes: read only.</li>
+        <li><span class="changes-list__area">Microsoft Azure</span> resource groups, resources, tags, template deployments, role assignments that do not manage access.</li>
+        <li><span class="changes-list__area">Microsoft Power Platform</span> environments, their settings and users, Dataverse, backups, data-loss-prevention policies for single environments, app owners, flows on or off.</li>
+        <li class="changes-list--read"><span class="changes-list__area">Microsoft Intune and Microsoft Defender</span> read and explain &mdash; devices, compliance, apps; incidents, alerts, Secure Score.</li>
+      </ul>
+      <p>Every change waits on an Approve / Reject card, runs with the approver&rsquo;s own Microsoft rights and is read back from Microsoft afterwards.</p>
+      <p><a href="security.html#limits">Everything ChatAdmin changes, and what it never does &rarr;</a></p>
     </div>
   </section>
 
@@ -290,10 +268,73 @@
         <li>ChatAdmin works with your own Microsoft rights, never more, and keeps no Neopiq key or secret in your tenant.</li>
         <li>A person approves every change on an Approve / Reject card; software never approves. A change that cannot be undone asks you to type its target&rsquo;s name, and an unanswered card declines itself after 15 minutes.</li>
         <li>Conversations are deleted 90 days after the day of the conversation. This website sets no cookies and tracks nothing.</li>
-        <li>ChatAdmin&rsquo;s answers are generated by AI (Anthropic&rsquo;s Claude) and can be wrong; check them before you rely on them.</li>
+        <li>ChatAdmin&rsquo;s answers are written by AI (Anthropic&rsquo;s Claude) and can be wrong. That is why nothing changes without your approval, and every change is read back from Microsoft.</li>
       </ul>
-      <p id="no-decisions-about-people"><strong>No decisions about people.</strong> ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people &mdash; not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.</p>
+      <p class="small muted" id="no-decisions-about-people">ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people &mdash; not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.</p>
       <p><a href="security.html">How ChatAdmin protects your tenant &rarr;</a></p>
+    </div>
+  </section>
+
+  <!-- 2. Self-identification: the visitor's own sentence leads to the plan card in Get started's first step -->
+  <section class="section section--alt" id="who">
+    <div class="wrap">
+      <h2>Which describes you?</h2>
+      <!-- @data:identify -->
+<ul class="identify identify--4" aria-label="Which of these describes you?">
+  <li class="identify__row">
+    <a class="identify__item identify__item--essential" href="try.html#plan-essential">
+      <span class="identify__statement">&ldquo;I manage Microsoft 365 and Microsoft Entra.&rdquo;</span>
+      <span class="identify__plan">Essential &middot; CHF 55 / month incl. VAT</span>
+      <span class="identify__go" aria-hidden="true">&rarr;</span>
+    </a>
+  </li>
+  <li class="identify__row">
+    <a class="identify__item identify__item--standard" href="try.html#plan-standard">
+      <span class="identify__statement">&ldquo;I manage Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform.&rdquo;</span>
+      <span class="identify__plan">Standard &middot; CHF 109 / month incl. VAT</span>
+      <span class="identify__go" aria-hidden="true">&rarr;</span>
+    </a>
+  </li>
+  <li class="identify__row">
+    <a class="identify__item identify__item--enterprise" href="try.html#plan-enterprise">
+      <span class="identify__statement">&ldquo;We need governance, management reports and our other systems connected.&rdquo;</span>
+      <span class="identify__plan">Enterprise &middot; CHF 990 / month incl. VAT &middot; 5 operators included</span>
+      <span class="identify__go" aria-hidden="true">&rarr;</span>
+    </a>
+  </li>
+  <li class="identify__row">
+    <a class="identify__item identify__item--msp" href="try.html#plan-msp">
+      <span class="identify__statement">&ldquo;I manage Microsoft environments for customers.&rdquo;</span>
+      <span class="identify__plan">MSP &middot; CHF 329 / month incl. VAT &middot; 5 managed customers included</span>
+      <span class="identify__go" aria-hidden="true">&rarr;</span>
+    </a>
+  </li>
+</ul>
+<!-- @end -->
+    </div>
+  </section>
+
+  <!-- 4. How to start, in three steps (the plan statements come just before) -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <h2>From first click to first result</h2>
+      <ol class="journey journey--3" aria-label="How getting started works">
+        <li class="journey__step">
+          <span class="journey__name">Sign in with Microsoft</span>
+          <p class="journey__note">Your Microsoft work account. An administrator of your tenant starts the free first look at once, with no form; an IT service provider confirmed by ChatAdmin starts its free trial.</p>
+        </li>
+        <li class="journey__step">
+          <span class="journey__name">Connect your tenant</span>
+          <p class="journey__note">A Global Administrator accepts Microsoft&rsquo;s consent for reading &mdash; and, the first time you make a change in an area, the consent for that area. Nothing to install.</p>
+        </li>
+        <li class="journey__step">
+          <span class="journey__name">Ask and approve</span>
+          <p class="journey__note">Ask in your own words. ChatAdmin explains what it finds, prepares each change on a card and makes it once you approve. Microsoft Intune, Microsoft Defender and mailboxes are read only.</p>
+        </li>
+      </ol>
+      <div class="cta-row mt-4">
+        <a class="btn btn--primary" href="try.html">Start free</a>
+      </div>
     </div>
   </section>
 
@@ -301,9 +342,9 @@
   <section class="section cta-band" id="start">
     <div class="wrap center">
       <h2>Start with ChatAdmin</h2>
-      <!-- @data:pricing-line --><p class="pricing-line">Essential <strong>CHF 55 / month incl. VAT (Direct)</strong> &middot; Standard <strong>CHF 109 / month incl. VAT (Direct)</strong> <span class="pricing-line__rec">Recommended</span> &middot; Enterprise <strong>CHF 990 / month incl. VAT (Direct)</strong> (5 ChatAdmin operators included) &middot; MSP <strong>CHF 329 / month incl. VAT (Direct)</strong> (5 managed customers included)</p><!-- @end -->
+      <!-- @data:pricing-line --><p class="pricing-line"><span class="pricing-line__item">Essential <strong>CHF 55</strong></span> &middot; <span class="pricing-line__item">Standard <strong>CHF 109</strong></span> &middot; <span class="pricing-line__item">Enterprise <strong>CHF 990</strong></span> &middot; <span class="pricing-line__item">MSP <strong>CHF 329</strong></span> &mdash; per month, incl. VAT</p><!-- @end -->
       <div class="cta-row">
-        <a class="btn btn--primary btn--large" href="try.html">Get started</a>
+        <a class="btn btn--primary btn--large" href="try.html">Start free</a>
       </div>
       <p class="small muted mt-4">Already using ChatAdmin? <a href="app.html?signin=1">Sign in</a></p>
     </div>

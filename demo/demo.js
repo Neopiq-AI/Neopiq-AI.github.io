@@ -62,8 +62,11 @@
     });
   }
 
-  /* deep links: demo/#joiner, #roles, #mailbox, #leaver, #licences, #azure, #powerplatform, #copilot */
+  /* deep links: demo/#joiner, #leaver, #licences, #roles, #folder, #azure, #powerplatform, #copilot; #mailbox (the
+     shared-mailbox request until 2026-12-03 - mailboxes are read only in ChatAdmin) plays the folder request instead */
+  var ALIAS = { mailbox: 'folder' };
   var hash = (location.hash || '').replace('#', '');
+  hash = ALIAS[hash] || hash;
   if (D.SCENARIOS[hash]) {
     player.start(hash);
   } else {
@@ -71,6 +74,7 @@
   }
   window.addEventListener('hashchange', function () {
     var h = (location.hash || '').replace('#', '');
+    h = ALIAS[h] || h;
     if (D.SCENARIOS[h] && h !== active) player.start(h);
   });
 })();
