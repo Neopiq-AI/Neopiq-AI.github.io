@@ -1,6 +1,6 @@
 # Neopiq ChatAdmin
 
-> Run Microsoft IT through a conversation. It checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve — and reads the result back from Microsoft. Made by Neopiq GmbH, Zug, Switzerland.
+> Microsoft gives each admin center its own assistant. ChatAdmin carries one request across Microsoft Entra, Microsoft 365, Microsoft Azure and Microsoft Power Platform — and, on the Enterprise plan, your ServiceNow or Okta — with every change approved by a person, sent at most once and read back as evidence. Made by Neopiq GmbH, Zug, Switzerland.
 
 Base URL: https://neopiq.ai/
 
@@ -24,7 +24,7 @@ Safety facts, quoted word for word from https://neopiq.ai/security.html (that pa
 
 ## Product
 
-- [Home](https://neopiq.ai/): what ChatAdmin does, who it is for, the free first look
+- [Home](https://neopiq.ai/): one request across Microsoft's admin centers, who it is for, the free first look
 - [Demo](https://neopiq.ai/demo/): requests run end to end in a sample environment, every result simulated
 - [Sample management report](https://neopiq.ai/demo/report.html): the Enterprise monthly report on sample data
 - [Security](https://neopiq.ai/security.html): the source of the safety facts above, in full

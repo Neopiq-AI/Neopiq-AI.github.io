@@ -1,12 +1,24 @@
 # Neopiq ChatAdmin - full text for language models
 
-> Run Microsoft IT through a conversation. It checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve — and reads the result back from Microsoft. Made by Neopiq GmbH, Zug, Switzerland.
+> Microsoft gives each admin center its own assistant. ChatAdmin carries one request across Microsoft Entra, Microsoft 365, Microsoft Azure and Microsoft Power Platform — and, on the Enterprise plan, your ServiceNow or Okta — with every change approved by a person, sent at most once and read back as evidence. Made by Neopiq GmbH, Zug, Switzerland.
 
 Base URL: https://neopiq.ai/
 
-This file collects the published facts of neopiq.ai in one place. The pages it links are the source; where this file and a page differ, the page is right. The English contract documents are binding. Every safety sentence below is quoted word for word from https://neopiq.ai/security.html or https://neopiq.ai/try.html (check-site.py rule 17 fails the build when it is not).
+This file collects the published facts of neopiq.ai in one place. The pages it links are the source; where this file and a page differ, the page is right. The English contract documents are binding. Every safety sentence below is quoted word for word from https://neopiq.ai/security.html, https://neopiq.ai/try.html or the home page https://neopiq.ai/ (check-site.py rule 17 fails the build when it is not).
 
 ## What ChatAdmin does
+
+One request, across Microsoft's admin centers. The demo's example is the request "Set up the Microsoft account for Sarah, who starts in Finance on Monday."
+
+- Microsoft Entra, first card:
+  - The account, the Finance group and an unused Business Basic seat: three steps on one approval card.
+- Microsoft 365, second card:
+  - The Finance team and the Budget folder in SharePoint: a second card.
+- Afterwards:
+  - After approval, every step is read back. Mailbox access, which ChatAdmin only reads, comes as two steps for the Exchange admin center.
+- With Standard, Microsoft Azure and Microsoft Power Platform are part of the same conversation; with Enterprise, a request from ServiceNow or a change in your Okta org too.
+- Each approved change is sent at most once (Service Description, section 4b).
+- Service Description: https://neopiq.ai/service.html
 
 Tell ChatAdmin what you need: set up a new starter, remove a leaver’s access, clean up licences, create a Microsoft Power Platform sandbox. It checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve — and reads the result back from Microsoft. For your organisation’s IT team — and for IT service providers who look after their customers’ tenants.
 
