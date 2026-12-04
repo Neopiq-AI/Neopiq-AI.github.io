@@ -4,6 +4,8 @@
 
 No implementation project. For Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform there are no workflows to design, no scripts to write and no consultants to hire: sign in, accept Microsoft’s consent, and ask.
 
+On the Enterprise plan, connecting ServiceNow is a setup of about 30 minutes, not an integration project: one update set, one Microsoft Entra app registration, a connection check. Setup guide: https://neopiq.ai/servicenow.html
+
 Base URL: https://neopiq.ai/
 
 This file collects the published facts of neopiq.ai in one place. The pages it links are the source; where this file and a page differ, the page is right. The English contract documents are binding. Every safety sentence below is quoted word for word from https://neopiq.ai/security.html, https://neopiq.ai/try.html or the home page https://neopiq.ai/ (check-site.py rule 17 fails the build when it is not).

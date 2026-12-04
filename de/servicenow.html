@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ServiceNow in etwa 30 Minuten mit ChatAdmin verbinden</title>
+<meta name="description" content="Einrichtungsanleitung für den Enterprise-Plan: Verbinden Sie Ihre ServiceNow-Instanz in etwa 30 Minuten mit ChatAdmin – ein Update-Set, eine App-Registrierung in Microsoft Entra und eine Verbindungsprüfung. Kein Passwort und kein Secret wird mit Neopiq geteilt.">
+<link rel="canonical" href="https://neopiq.ai/de/servicenow.html">
+<!-- @include:alternates -->
+<link rel="alternate" hreflang="en" href="https://neopiq.ai/servicenow.html">
+<link rel="alternate" hreflang="de" href="https://neopiq.ai/de/servicenow.html">
+<link rel="alternate" hreflang="fr" href="https://neopiq.ai/fr/servicenow.html">
+<link rel="alternate" hreflang="x-default" href="https://neopiq.ai/servicenow.html">
+<!-- @end -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neopiq">
+<meta property="og:title" content="ServiceNow in etwa 30 Minuten mit ChatAdmin verbinden">
+<meta property="og:description" content="Einrichtungsanleitung für den Enterprise-Plan: Verbinden Sie Ihre ServiceNow-Instanz in etwa 30 Minuten mit ChatAdmin – ein Update-Set, eine App-Registrierung in Microsoft Entra und eine Verbindungsprüfung. Kein Passwort und kein Secret wird mit Neopiq geteilt.">
+<meta property="og:url" content="https://neopiq.ai/de/servicenow.html">
+<meta property="og:locale" content="de_CH">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<!-- @include:header -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../de/index.html">
+      <span class="brand__mark" aria-hidden="true">N</span>
+      <span class="brand__text">Neopiq<span class="brand__sub">ChatAdmin &ndash; Microsoft-Administration im Dialog</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Hauptnavigation">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle__box">
+      <label for="nav-toggle" class="nav-toggle"><span class="nav-toggle__icon" aria-hidden="true"></span><span class="nav-toggle__text">Men&uuml;</span></label>
+      <ul class="nav-list">
+        <li><a href="../demo/" hreflang="en">Demo</a></li>
+        <li><a href="../de/security.html">Sicherheit</a></li>
+        <li><a href="../de/try.html#plans">Preise</a></li>
+        <li><a href="../app.html?signin=1" hreflang="en">Anmelden</a></li>
+      </ul>
+      <a class="btn btn--primary btn--small site-nav__open" href="../de/try.html" title="Plan wählen und kostenlos starten">Kostenlos starten</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Sprache"><a href="../servicenow.html" hreflang="en" lang="en" aria-label="English">EN</a><span aria-hidden="true">|</span><a href="../de/servicenow.html" hreflang="de" lang="de" aria-label="Deutsch" aria-current="true">DE</a><span aria-hidden="true">|</span><a href="../fr/servicenow.html" hreflang="fr" lang="fr" aria-label="Français">FR</a></nav>
+  </div>
+  <script src="../assets/js/wake.js" defer></script>
+</header>
+<!-- @end -->
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap narrow">
+      <p class="eyebrow">Enterprise-Plan &middot; Einrichtungsanleitung</p>
+      <h1>ServiceNow in etwa 30 Minuten mit ChatAdmin verbinden</h1>
+      <p class="lead">Kein Integrationsprojekt, keine von Beratern entworfenen Flows: Ihr ServiceNow-Admin importiert ein Update-Set, Ihr Microsoft Entra-Admin registriert eine App, und eine Verbindungsprüfung in ChatAdmin bestätigt, dass beide Seiten einander vertrauen. Etwa 30 Minuten ist unsere Schätzung aus unserer eigenen Einrichtung auf einer ServiceNow-Entwicklerinstanz.</p>
+      <ul class="bullets bullets--large" aria-label="Kurz gesagt">
+        <li><strong>Kein Passwort und kein Secret wird mit Neopiq geteilt</strong> &ndash; ChatAdmin speichert keine ServiceNow-Zugangsdaten; jeder Aufruf nutzt die eigene Microsoft-Anmeldung des angemeldeten Administrators.</li>
+        <li><strong>Zuerst der Schattenmodus</strong> &ndash; ChatAdmin zeigt, was es tun würde, bevor es in ServiceNow etwas ändert.</li>
+        <li><strong>Eine Person gibt jede Änderung frei</strong>, auf der Freigabekarte von ChatAdmin; das Ergebnis wird mit seinem Nachweis in die Aufgabe zurückgeschrieben.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="who">
+    <div class="wrap narrow">
+      <h2>Wen Sie brauchen</h2>
+      <ul class="bullets">
+        <li>Einen ServiceNow-Admin Ihrer Instanz.</li>
+        <li>Einen Microsoft Entra-Admin Ihres Tenants: Die Rolle Application Administrator (Anwendungsadministrator) genügt.</li>
+        <li>Einen ChatAdmin-Administrator Ihrer Organisation im Enterprise-Plan.</li>
+      </ul>
+      <p>Die ServiceNow-Verbindung gehört nur zum <a href="try.html#plan-enterprise">Enterprise-Plan</a>. Beginnen Sie auf einer Test- oder Entwicklerinstanz.</p>
+    </div>
+  </section>
+
+  <section class="section" id="adds">
+    <div class="wrap narrow">
+      <h2>Was in Ihrer Instanz dazukommt</h2>
+      <ul class="bullets">
+        <li>Eine Scoped Application, «NeoPIQ ChatAdmin»</li>
+        <li>Eine Tabelle, NeoPIQ Execution Task</li>
+        <li>Drei Rollen: requester (legt Aufgaben an), executor (führt sie aus ChatAdmin aus), connection check (für den Test)</li>
+        <li>Zugriffskontrollen für diese Tabelle</li>
+        <li>Zwei Schutzregeln (Guard Rules) auf dieser Tabelle</li>
+      </ul>
+      <p>Sonst ändert sich nichts in Ihrer Instanz. In Ihrem Microsoft Entra-Tenant kommt eine App-Registrierung dazu: kein Secret, kein Zertifikat, kein Zustimmungsdialog.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="tasks">
+    <div class="wrap narrow">
+      <h2>So läuft eine Aufgabe</h2>
+      <ul class="bullets">
+        <li><strong>Ihr eigener ServiceNow-Flow oder Ihre eigene Freigabe legt die Aufgabe an</strong> und setzt sie auf <code>ready</code>. Dieser Teil bleibt bei Ihnen: Eine Aufgabe nennt Ihre Microsoft-Tenant-ID, eine von zehn festen Aktionen und deren Parameter.</li>
+        <li>Die zehn Aktionen: eine Lizenz zuweisen oder entfernen, ein Gruppenmitglied hinzufügen oder entfernen, eine Person von allen Sitzungen abmelden, eine Person deaktivieren oder aktivieren, eine Person zu einer Microsoft Power Platform-Umgebung hinzufügen oder dort eine Rolle entfernen, eine Microsoft Azure-Ressourcengruppe anlegen.</li>
+        <li>Ein ChatAdmin-Administrator meldet sich an und drückt «Fetch ready tasks». Aufgaben werden nur abgeholt, während ein Administrator angemeldet ist und danach fragt.</li>
+        <li>Jede Aufgabe wird zu einer Freigabekarte in ChatAdmin, mit der Aktion und ihren Parametern, nie mit dem Text des Tickets. Eine Person gibt sie mit ihrer eigenen Anmeldung frei; eine Karte, die von ihrer Aufgabe abweicht, wird blockiert; eine Aufgabe läuft höchstens einmal.</li>
+        <li>ChatAdmin schreibt das Ergebnis in die Aufgabe zurück &ndash; <code>done</code>, <code>rejected</code> oder <code>failed</code> &ndash; mit seinem Nachweis.</li>
+      </ul>
+      <p>Die vollständige Beschreibung: <a href="../service.html" hreflang="en">Leistungsbeschreibung</a>, Abschnitt 5b (englisch).</p>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <div class="wrap narrow">
+      <h2>Die Einrichtung in 11 Schritten</h2>
+      <p>Menü- und Feldnamen wie in der englischen Oberfläche von Microsoft Entra und ServiceNow.</p>
+
+      <h3 id="entra">A. Microsoft Entra (Ihr Tenant)</h3>
+      <ol class="steps setup-steps">
+        <li>Öffnen Sie im Microsoft Entra Admin Center App registrations &gt; New registration. Name: «ServiceNow for ChatAdmin»; nur Konten in diesem Organisationsverzeichnis; keine Redirect-URI. Registrieren Sie die App und notieren Sie die Application (client) ID.</li>
+        <li>Expose an API &gt; Application ID URI &gt; Add: <code>api:&#47;&#47;&lt;client id&gt;</code> beibehalten und speichern. Einen Scope <code>ServiceNow.Access</code> hinzufügen: Admins and users, Enabled.</li>
+        <li>Expose an API &gt; Add a client application: <code>40acb46d-97e5-451c-bf92-3815c4ffe6b0</code> (die ChatAdmin API), und den Scope ankreuzen. Damit kann ChatAdmin die eigene Anmeldung Ihres Administrators gegen ein ServiceNow-Token tauschen: kein Zustimmungsdialog, kein Secret.</li>
+        <li>Manifest: <code>api.requestedAccessTokenVersion</code> auf <code>2</code> setzen und speichern.</li>
+      </ol>
+
+      <h3 id="servicenow">B. ServiceNow (Ihre Instanz)</h3>
+      <ol class="steps setup-steps" start="5">
+        <li>Mit der Anwendungsauswahl auf Global: System Update Sets &gt; Retrieved Update Sets &gt; Import Update Set from XML. Laden Sie <code>neopiq_chatadmin_update_set.xml</code> hoch, dann Preview Update Set und Commit Update Set. Die Datei sendet Ihnen Neopiq für Ihre Enterprise-Organisation: Schreiben Sie an <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a>.</li>
+        <li>System OAuth &gt; Application Registry &gt; New &gt; «Configure an OIDC provider to verify ID tokens» (in manchen Releases beginnt die Bezeichnung mit «[Deprecated UI]»):
+          <ul>
+            <li>Name «ChatAdmin via Microsoft Entra»; Client ID: die Client-ID aus Schritt 1; Client Secret: leer lassen.</li>
+            <li>OAuth OIDC Provider Configuration: eine neue, mit OIDC Metadata URL <code>https:&#47;&#47;login.microsoftonline.com/&lt;your tenant id&gt;/v2.0/.well-known/openid-configuration</code>, User Claim <code>preferred_username</code>, User Field <code>email</code> und Enable JTI claim verification aus.</li>
+            <li>Scope Restriction: <strong>Broadly scoped</strong>. Dann Submit. Das Token handelt weiterhin nur als der zugeordnete ServiceNow-Benutzer, mit dessen NeoPIQ ChatAdmin-Rolle.</li>
+          </ul>
+        </li>
+        <li>Für jede Person, die Aufgaben aus ChatAdmin ausführen wird: ein ServiceNow-Benutzer, dessen Email ihr Microsoft-Anmeldename ist, nur mit Web service access und nur mit der Rolle <code>x_neopiq_chatadmin.executor</code>. Auf der Testinstanz zusätzlich <code>x_neopiq_chatadmin.connection_check</code> für die Prüfung in Schritt 10; danach wieder entfernen.</li>
+        <li>Geben Sie den Personen oder dem Flow, die Aufgaben anlegen, die Rolle <code>x_neopiq_chatadmin.requester</code>. Ihr Flow legt einen NeoPIQ Execution Task an (Tenant-ID, eine der zehn festen Aktionen, deren Parameter als JSON) und setzt ihn nach Ihrer eigenen Freigabe auf <code>ready</code>.</li>
+      </ol>
+
+      <h3 id="chatadmin">C. ChatAdmin</h3>
+      <ol class="steps setup-steps" start="9">
+        <li>Melden Sie sich bei ChatAdmin an, nutzen Sie «Connect your environment» und öffnen Sie Integrations &gt; ServiceNow. Speichern Sie die Adresse der Instanz (<code>https:&#47;&#47;&lt;name&gt;.service-now.com</code>) und den Scope <code>api:&#47;&#47;&lt;client id&gt;/ServiceNow.Access</code>.</li>
+        <li>Kreuzen Sie «This is a test or developer instance» an und drücken Sie «Check connection»: Alle sieben Schritte sollten bestehen. Auf einer als Testinstanz markierten Instanz legt die Prüfung eine gekennzeichnete Entwurfs-Testaufgabe an, die nie laufen kann, schreibt ein Ergebnis hinein und löscht sie im selben Durchlauf; auf jeder anderen Instanz legt ChatAdmin nichts an.</li>
+        <li>Die Verbindung startet im Schattenmodus: «Fetch ready tasks» zeigt, was ChatAdmin tun würde, ohne in ServiceNow etwas zu ändern. Wenn die Vorschläge stimmen, schalten Sie die Ausführung ein (dafür ist eine frische Anmeldung nötig). Ab dann: Fetch, Run in ChatAdmin, die Karte mit Ihrer eigenen Anmeldung freigeben, und die Aufgabe zeigt <code>done</code> (oder <code>rejected</code> / <code>failed</code>) mit dem Nachweis.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="fixes">
+    <div class="wrap narrow">
+      <h2>Wenn ein Schritt scheitert</h2>
+      <p>Die Verbindungsprüfung nennt die Lösung in einem Satz. Die zwei häufigsten:</p>
+      <ul class="bullets">
+        <li><strong>Scope Restriction</strong> des OIDC-Providers ist nicht «Broadly scoped» (Schritt 6): Dann lehnt ServiceNow jeden Aufruf ab.</li>
+        <li><strong>Die Email des Benutzers</strong> in ServiceNow ist nicht sein Microsoft-Anmeldename (Schritt 7).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="wrap center">
+      <h2>ServiceNow im Enterprise-Plan verbinden</h2>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="try.html#plan-enterprise">Zum Enterprise-Plan</a>
+        <a class="btn btn--ghost" href="mailto:contact@neopiq.ai">Update-Set anfragen</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- @include:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <p class="site-footer__brand"><strong>Neopiq</strong> &ndash; ChatAdmin, Microsoft-Administration im Dialog</p>
+        <p class="muted">Erledigen Sie Ihre Microsoft-IT im Gespr&auml;ch. ChatAdmin arbeitet mit Ihren eigenen Microsoft-Rechten, bereitet jede &Auml;nderung vor und f&uuml;hrt sie erst aus, wenn ein Mensch sie freigibt.</p>
+        <p class="small">
+          Neopiq GmbH &middot; c/o Ludwig Limbeck AG, Sinserstrasse 67, 6330 Cham, Schweiz<br>
+          UID CHE-345.914.300 &middot; nicht f&uuml;r die Mehrwertsteuer registriert<br>
+          <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> &middot;
+          <a href="tel:0041782236716">0041 78 223 6716</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h2>ChatAdmin</h2>
+        <ul>
+          <li><a href="../de/try.html">Jetzt starten</a></li>
+          <li><a href="../de/try.html#plans">Pläne und Preise</a></li>
+          <li><a href="../demo/" hreflang="en">Demo</a></li>
+          <li><a href="../de/security.html">Sicherheit</a></li>
+          <li><a href="../app.html?signin=1" hreflang="en">Anmelden</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Unternehmen</h2>
+        <ul>
+          <li><a href="../de/contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="../imprint.html" hreflang="en">Impressum</a></li>
+          <li><a href="../privacy.html" hreflang="en">Datenschutz</a></li>
+          <li><a href="../terms.html" hreflang="en">Abonnementbedingungen</a></li>
+          <li><a href="../refund.html" hreflang="en">Rückerstattung</a></li>
+          <li><a href="../dpa.html" hreflang="en">Auftragsverarbeitung (DPA)</a></li>
+          <li><a href="../subprocessors.html" hreflang="en">Unterauftragsverarbeiter</a></li>
+          <li><a href="../service.html" hreflang="en">Leistungsbeschreibung</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <p class="small">
+        Die Rechtstexte gibt es auf Englisch. Rechtlich verbindlich ist die englische Fassung.
+      </p>
+      <p class="small">
+        Microsoft, Microsoft Azure, Microsoft Entra, Microsoft 365, Microsoft Intune, Microsoft Defender,
+        Microsoft Copilot Studio und Microsoft Power Platform sind Marken der Microsoft-Unternehmensgruppe. Die Neopiq GmbH ist
+        ein unabh&auml;ngiger Softwareanbieter und ist mit Microsoft weder verbunden noch von Microsoft unterst&uuml;tzt, empfohlen oder gesponsert.
+      </p>
+      <p class="small">&copy; 2026 Neopiq GmbH</p>
+    </div>
+  </div>
+</footer>
+<!-- @end -->
+</body>
+</html>

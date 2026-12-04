@@ -936,3 +936,13 @@ button.btn { font: inherit; font-weight: 600; }
 .changes-list__area { font-weight: 650; display: block; }
 .changes-list li.changes-list--read { background: var(--bg-sunken); }
 .h3 { font-size: var(--fs-lg); }
+
+/* ==== SNOW-SETUP (2026-12-04): servicenow.html, the setup guide - the numbered steps continue across the groups A / B / C
+   (an ol with start 5 or 9 keeps counting), and a long setup value (an address, a role name) wraps at phone width.
+   Existing tokens only; nothing above this block is edited. ==== */
+.steps[start="5"] { counter-reset: step 4; }
+.steps[start="9"] { counter-reset: step 8; }
+.setup-steps code { overflow-wrap: anywhere; }
+.setup-steps ul { list-style: disc; padding-left: 1.2rem; margin: .5rem 0 0; }
+.setup-steps ul li { counter-increment: none; padding-left: 0; margin-bottom: .35rem; }
+.setup-steps ul li::before { content: none; }

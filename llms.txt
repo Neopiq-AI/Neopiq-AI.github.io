@@ -4,6 +4,8 @@
 
 No implementation project. For Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform there are no workflows to design, no scripts to write and no consultants to hire: sign in, accept Microsoft’s consent, and ask.
 
+On the Enterprise plan, connecting ServiceNow is a setup of about 30 minutes, not an integration project: one update set, one Microsoft Entra app registration, a connection check. Setup guide: https://neopiq.ai/servicenow.html
+
 Base URL: https://neopiq.ai/
 
 ChatAdmin is for an organisation's IT team and for IT service providers (MSPs) who look after their customers' Microsoft tenants: Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform; it reads and explains Microsoft Intune and Microsoft Defender.
