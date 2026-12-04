@@ -49,8 +49,8 @@
           read: ['Microsoft 365', 'list_teams', 'search "Finance": team Finance, private, owner Mary Jones, 4 members'] },
         { text: 'Finance files located — the Budget folder on the Finance site, editable by the same four people',
           read: ['Microsoft 365', 'list_folder_access', 'site Finance, folder Budget: edit for Mary Jones, Lukas Frei, Nina Roth, Jonas Huber'] },
-        { text: 'Shared mailbox noted — Invoices@contoso.example, used by the same four people (mailboxes are read only for ChatAdmin)',
-          read: ['Microsoft 365', 'audit_mailbox_permissions', 'Invoices@contoso.example: shared mailbox; Full Access: the 4 Finance members; Send As: Mary Jones'] }
+        { text: 'Mailbox noted — Invoices@contoso.example (mailboxes are read only for ChatAdmin; who can open it is managed in the Exchange admin center)',
+          read: ['Microsoft 365', 'find_mailbox', 'Invoices@contoso.example: a mailbox; its permissions are not read by ChatAdmin'] }
       ],
       reason: 'Sarah needs what the four Finance people have; Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the team and the Budget folder. The Invoices mailbox is read only for me — I give you its two steps at the end.',
       proposal: { count: 5, note: '2 cards · Microsoft Entra, then Microsoft 365' },

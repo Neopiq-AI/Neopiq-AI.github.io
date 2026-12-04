@@ -144,7 +144,7 @@
                 <li>Licence availability checked &mdash; one Business Basic seat free</li>
                 <li>Finance team identified &mdash; private, owner Mary Jones, the same 4 members</li>
                 <li>Finance files located &mdash; the Budget folder on the Finance site, editable by the same four people</li>
-                <li>Shared mailbox noted &mdash; Invoices@contoso.example, used by the same four people (mailboxes are read only for ChatAdmin)</li>
+                <li>Mailbox noted &mdash; Invoices@contoso.example (mailboxes are read only for ChatAdmin; who can open it is managed in the Exchange admin center)</li>
               </ul>
               <p>Sarah needs what the four Finance people have. Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the team and the Budget folder. The Invoices mailbox is read only for me &mdash; I give you its two steps at the end.</p>
             </div>
@@ -213,7 +213,7 @@
                     <li><span class="chip chip--read"><span class="chip__area">Entra &middot;</span> list_subscribed_skus</span></li>
                     <li><span class="chip chip--read"><span class="chip__area">Microsoft 365 &middot;</span> list_teams</span></li>
                     <li><span class="chip chip--read"><span class="chip__area">Microsoft 365 &middot;</span> list_folder_access</span></li>
-                    <li><span class="chip chip--read"><span class="chip__area">Microsoft 365 &middot;</span> audit_mailbox_permissions</span></li>
+                    <li><span class="chip chip--read"><span class="chip__area">Microsoft 365 &middot;</span> find_mailbox</span></li>
                   </ul>
                   <p><span class="tech__k">Changes</span></p>
                   <ul class="chips" aria-label="The operations on the two cards">
@@ -251,9 +251,9 @@
     <div class="wrap narrow">
       <h2>Was ChatAdmin ändert &ndash; und was es nur liest</h2>
       <ul class="changes-list">
-        <li><span class="changes-list__area">Microsoft Entra</span> Benutzer, Gruppen und Mitglieder, Lizenzen, Gasteinladungen, App-Registrierungen und Unternehmensanwendungen, nicht privilegierte Rollen; einen Benutzer überall abmelden.</li>
+        <li><span class="changes-list__area">Microsoft Entra</span> Benutzer, Gruppen und Mitglieder, Lizenzen, Gasteinladungen, App-Registrierungen und Unternehmensanwendungen, Verzeichnisrollen ausser den mächtigsten wie Globaler Administrator; einen Benutzer überall abmelden.</li>
         <li><span class="changes-list__area">Microsoft 365</span> Teams und Mitglieder, SharePoint-Ordner und wer sie öffnen kann, das OneDrive einer austretenden Person an eine Kollegin oder einen Kollegen übergeben, Microsoft Teams-Apps. Postfächer: nur lesend.</li>
-        <li><span class="changes-list__area">Microsoft Azure</span> Ressourcengruppen, Ressourcen, Tags, Vorlagenbereitstellungen, Rollenzuweisungen, die keine Zugriffe verwalten.</li>
+        <li><span class="changes-list__area">Microsoft Azure</span> Ressourcengruppen, Ressourcen, Tags, Rollenzuweisungen, die keine Zugriffe verwalten, und Vorlagenbereitstellungen, die ausführen, was ihre Vorlage enthält.</li>
         <li><span class="changes-list__area">Microsoft Power Platform</span> Umgebungen, ihre Einstellungen und Benutzer, Dataverse, Sicherungen, DLP-Richtlinien für einzelne Umgebungen, App-Besitzer, Flows ein- und ausschalten.</li>
         <li class="changes-list--read"><span class="changes-list__area">Microsoft Intune und Microsoft Defender</span> lesen und erklären &ndash; Geräte, Compliance, Apps; Vorfälle, Warnungen, Secure Score.</li>
       </ul>

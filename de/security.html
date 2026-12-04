@@ -85,10 +85,11 @@
         <li>Die Karte sagt, was sich ändert, wo und was das bedeutet. Die Schritte, die Prüfungen, die ChatAdmin ausgeführt hat, und die Microsoft-Rechte, die die Änderung braucht, stehen unter «Details».</li>
         <li>Ein Mensch gibt frei. Software gibt nie etwas frei; eine automatische Prüfung darf nur ablehnen.</li>
         <li>Eine Routineänderung oder eine, die sich rückgängig machen lässt, braucht einen Klick. Bei einer Änderung, die sich nicht rückgängig machen lässt, tippen Sie zuerst den Namen ihres Ziels ein.</li>
-        <li>Die Änderungsklasse mit dem höchsten Risiko ist noch nicht verfügbar: Tenant-weite oder sicherheitsrelevante Einstellungen, etwa die Zustimmung für eine App im Namen des ganzen Tenants, privilegierte Verzeichnisrollen, Tenant-weite Richtlinien zur Verhinderung von Datenverlust (DLP) oder das Löschen einer Azure-Ressourcengruppe.</li>
+        <li>Die Änderungsklasse mit dem höchsten Risiko ist noch nicht verfügbar: Tenant-weite oder sicherheitsrelevante Einstellungen, etwa die Zustimmung für eine App im Namen des ganzen Tenants, die mächtigsten Verzeichnisrollen (etwa Globaler Administrator, Benutzeradministrator, Sicherheitsadministrator oder Exchange-Administrator), Tenant-weite Richtlinien zur Verhinderung von Datenverlust (DLP) oder das Löschen einer Azure-Ressourcengruppe.</li>
         <li>Bleibt eine Karte 15 Minuten unbeantwortet, lehnt sie sich selbst ab: Schweigen ist nie ein Ja.</li>
         <li>Jede Karte ist an ihren Tenant, die freigebende Person, den Vorgang, sein Ziel und seine Parameter gebunden, und all das wird bei der Freigabe erneut geprüft: Hat sich etwas geändert, wird die Freigabe verweigert.</li>
-        <li>Nach jedem Schritt wird das Objekt von Microsoft zurückgelesen, und das Ergebnis meldet diesen Zustand. Das Aktivitätsprotokoll Ihrer Organisation hält fest, wer was wann freigegeben hat.</li>
+        <li>Nach jedem Schritt liest ChatAdmin das Objekt von Microsoft zurück und zeigt Ihnen den Zustand, den Microsoft meldet. Bei einigen Änderungen vergleicht es diesen Zustand noch nicht automatisch mit der Karte; prüfen Sie deshalb das Ergebnis.</li>
+        <li>Das Aktivitätsprotokoll Ihrer Organisation hält fest, wer welche Art von Änderung wann freigegeben hat, und das Ergebnis. Ziel und Schritte stehen im Transkript der Unterhaltung.</li>
         <li>Der kostenlose erste Einblick liest nur; Änderungen brauchen eine Testphase oder einen Plan.</li>
       </ul>
     </div>
@@ -97,12 +98,12 @@
   <section class="section" id="limits">
     <div class="wrap narrow">
       <h2>Was es liest, was es ändert und was es nie tut</h2>
-      <p>Es liest Verzeichnisobjekte, Lizenzen, Fehlercodes von Anmeldungen, Richtlinien für bedingten Zugriff, Postfachgrössen und -berechtigungen, Mitgliedschaften in Teams und SharePoint, Nutzungsberichte, Azure-Ressourcen und -Kosten, Power Platform-Umgebungen und Copilot Studio-Agenten, Intune-Informationen sowie Vorfälle und Warnungen aus Microsoft Defender &ndash; im Rahmen der Rechte der Person, die fragt.</p>
+      <p>Es liest Verzeichnisobjekte, Lizenzen, Fehlercodes von Anmeldungen, Richtlinien für bedingten Zugriff, Postfachgrössen, Mitgliedschaften in Teams und SharePoint, Nutzungsberichte, Azure-Ressourcen und -Kosten, Power Platform-Umgebungen und Copilot Studio-Agenten, Intune-Informationen sowie Vorfälle und Warnungen aus Microsoft Defender &ndash; im Rahmen der Rechte der Person, die fragt.</p>
       <p><strong>Was es ändert, pro Bereich</strong>, jede Änderung auf einer Karte, die ein Mensch freigibt:</p>
       <ul class="bullets">
-        <li>Microsoft Entra: Benutzer (einschliesslich der Abmeldung eines Benutzers von allen Sitzungen), Gruppen und ihre Mitglieder, Lizenzen, Gasteinladungen, App-Registrierungen und Unternehmensanwendungen mit ihren API-Berechtigungen und Zertifikaten sowie Verzeichnisrollen, die nicht privilegiert sind.</li>
+        <li>Microsoft Entra: Benutzer (einschliesslich der Abmeldung eines Benutzers von allen Sitzungen), Gruppen und ihre Mitglieder, Lizenzen, Gasteinladungen, App-Registrierungen und Unternehmensanwendungen mit ihren API-Berechtigungen und Zertifikaten sowie Verzeichnisrollen. Die mächtigsten Rollen, etwa Globaler Administrator, Benutzeradministrator, Sicherheitsadministrator oder Exchange-Administrator, sind nicht verfügbar. Andere Administratorrollen, auch solche, die Microsoft als privilegiert kennzeichnet, etwa Helpdesk-Administrator, werden wie jede andere Änderung auf einer Karte zugewiesen.</li>
         <li>Microsoft 365: Teams und ihre Mitglieder, SharePoint-Ordner und wer sie öffnen kann, die Übergabe des OneDrive einer ausscheidenden Person an eine Kollegin oder einen Kollegen sowie Teams-Apps. Postfächer: nur lesend.</li>
-        <li>Microsoft Azure: Ressourcengruppen, Ressourcen, Tags, Vorlagenbereitstellungen und Rollenzuweisungen.</li>
+        <li>Microsoft Azure: Ressourcengruppen, Ressourcen, Tags, Vorlagenbereitstellungen und Rollenzuweisungen. Eine Rollenzuweisung ist nie Besitzer oder eine andere Rolle, die Zugriffe verwaltet. Eine Vorlagenbereitstellung oder eine allgemeine Ressourcenänderung führt aus, was ihre Definition enthält, auch Rollenzuweisungen oder Skripte: Lesen Sie die Karte, bevor Sie freigeben.</li>
         <li>Microsoft Power Platform: Umgebungen, ihre Einstellungen und Benutzer, Dataverse, Sicherungen von Umgebungen, Richtlinien zur Verhinderung von Datenverlust für einzelne Umgebungen, App-Besitzer sowie das Ein- und Ausschalten von Flows.</li>
         <li>Microsoft Intune und Microsoft Defender: nur lesend.</li>
       </ul>
@@ -112,7 +113,7 @@
       <ul class="bullets bullets--never">
         <li>den Inhalt einer Nachricht, eines Kalendereintrags, eines Chats oder einer Datei lesen</li>
         <li>einen geheimen Clientschlüssel (Client Secret) erstellen, ein Passwort anzeigen oder speichern oder ein Geheimnis aus einem Tresor lesen (das erste Passwort eines neuen Benutzers ist zufällig, muss bei der ersten Anmeldung geändert werden und wird nie angezeigt oder gespeichert)</li>
-        <li>die Rolle Globaler Administrator oder eine andere privilegierte Verzeichnisrolle zuweisen oder in Azure die Rolle Besitzer oder eine andere Rolle vergeben, die Zugriffe verwaltet</li>
+        <li>die Rolle Globaler Administrator, Administrator für privilegierte Rollen oder Administrator für privilegierte Authentifizierung zuweisen oder den letzten Globalen Administrator entfernen</li>
         <li>ein Postfach ändern &ndash; Postfächer sind nur lesend: keine Weiterleitung, keine Berechtigungen, kein Löschen (das Löschen eines Benutzers, das sein Postfach mit einschliesst, lässt sich 30 Tage lang rückgängig machen)</li>
         <li>eigenständig ein Team, eine Website oder eine Datei löschen</li>
         <li>bedingten Zugriff, Authentifizierungsmethoden, Domains oder Tenant-weite Einstellungen ändern</li>

@@ -85,10 +85,11 @@
         <li>La carte indique ce qui va changer, où, et ce que cela signifie. Les étapes, les vérifications effectuées par ChatAdmin et les droits Microsoft dont la modification a besoin figurent sous «&nbsp;Details&nbsp;».</li>
         <li>Une personne approuve. Rien n’est approuvé par un logiciel&#8239;; une vérification automatique peut seulement refuser.</li>
         <li>Une modification courante, ou réversible, demande un clic. Une modification irréversible vous demande d’abord de saisir le nom de sa cible.</li>
-        <li>La catégorie de modifications au risque le plus élevé n’est pas encore disponible&nbsp;: les paramètres à l’échelle du tenant ou touchant une frontière de sécurité, comme le consentement pour une application au nom de tout le tenant, les rôles d’annuaire privilégiés, les stratégies de protection contre la perte de données à l’échelle du tenant ou la suppression d’un groupe de ressources Azure.</li>
+        <li>La catégorie de modifications au risque le plus élevé n’est pas encore disponible&nbsp;: les paramètres à l’échelle du tenant ou touchant une frontière de sécurité, comme le consentement pour une application au nom de tout le tenant, les rôles d’annuaire les plus puissants (par exemple Administrateur général, Administrateur d’utilisateurs, Administrateur de la sécurité ou Administrateur Exchange), les stratégies de protection contre la perte de données à l’échelle du tenant ou la suppression d’un groupe de ressources Azure.</li>
         <li>Restée sans réponse pendant 15 minutes, une carte est automatiquement refusée&nbsp;: le silence ne vaut jamais un oui.</li>
         <li>Chaque carte est liée à son tenant, à la personne qui approuve, à l’opération, à sa cible et à ses paramètres, et ceux-ci sont revérifiés au moment de l’approbation&nbsp;: si quelque chose a changé, l’approbation est refusée.</li>
-        <li>Après chaque étape, l’objet est relu depuis Microsoft, et le résultat rend compte de cet état. Le journal d’activité de votre organisation enregistre qui a approuvé quoi, et quand.</li>
+        <li>Après chaque étape, ChatAdmin relit l’objet depuis Microsoft et vous montre l’état que Microsoft indique. Pour certaines modifications, il ne compare pas encore automatiquement cet état avec la carte. Vérifiez donc le résultat.</li>
+        <li>Le journal d’activité de votre organisation enregistre qui a approuvé quel type de modification, quand, et le résultat. La cible et les étapes figurent dans la transcription de la conversation.</li>
         <li>Le premier aperçu gratuit ne fait que lire&#8239;; les modifications nécessitent un essai ou une formule.</li>
       </ul>
     </div>
@@ -97,12 +98,12 @@
   <section class="section" id="limits">
     <div class="wrap narrow">
       <h2>Ce qu’il lit, ce qu’il modifie et ce qu’il ne fait jamais</h2>
-      <p>Il lit les objets d’annuaire, les licences, les codes d’erreur de connexion, les stratégies d’accès conditionnel, la taille et les autorisations des boîtes aux lettres, l’appartenance à Teams et à SharePoint, les rapports d’utilisation, les ressources et les coûts Azure, les environnements Power Platform et les agents Copilot Studio, les informations Intune ainsi que les incidents et les alertes Microsoft Defender, dans les limites des droits de la personne qui pose la question.</p>
+      <p>Il lit les objets d’annuaire, les licences, les codes d’erreur de connexion, les stratégies d’accès conditionnel, la taille des boîtes aux lettres, l’appartenance à Teams et à SharePoint, les rapports d’utilisation, les ressources et les coûts Azure, les environnements Power Platform et les agents Copilot Studio, les informations Intune ainsi que les incidents et les alertes Microsoft Defender, dans les limites des droits de la personne qui pose la question.</p>
       <p><strong>Ce qu’il modifie, par domaine</strong>, chaque modification sur une carte qu’une personne approuve&nbsp;:</p>
       <ul class="bullets">
-        <li>Microsoft Entra&nbsp;: utilisateurs (y compris la déconnexion d’un utilisateur de toutes ses sessions), groupes et leurs membres, licences, invitations d’invités, inscriptions d’applications et applications d’entreprise avec leurs autorisations d’API et leurs certificats, et rôles d’annuaire non privilégiés.</li>
+        <li>Microsoft Entra&nbsp;: utilisateurs (y compris la déconnexion d’un utilisateur de toutes ses sessions), groupes et leurs membres, licences, invitations d’invités, inscriptions d’applications et applications d’entreprise avec leurs autorisations d’API et leurs certificats, et rôles d’annuaire. Les rôles les plus puissants, comme Administrateur général, Administrateur d’utilisateurs, Administrateur de la sécurité ou Administrateur Exchange, ne sont pas disponibles. Les autres rôles d’administrateur, y compris certains que Microsoft signale comme privilégiés, comme Administrateur du support technique, sont attribués sur une carte comme toute autre modification.</li>
         <li>Microsoft 365&nbsp;: équipes et leurs membres, dossiers SharePoint et qui peut les ouvrir, transfert du OneDrive d’un utilisateur qui part à un collègue, et applications Teams. Boîtes aux lettres&nbsp;: lecture seule.</li>
-        <li>Microsoft Azure&nbsp;: groupes de ressources, ressources, balises, déploiements de modèles et attributions de rôles.</li>
+        <li>Microsoft Azure&nbsp;: groupes de ressources, ressources, balises, déploiements de modèles et attributions de rôles. Une attribution de rôle n’est jamais Propriétaire (Owner) ni un autre rôle qui gère les accès. Un déploiement de modèle ou une modification générique de ressource exécute tout ce que sa définition contient, y compris des attributions de rôles ou des scripts. Lisez donc la carte avant d’approuver.</li>
         <li>Microsoft Power Platform&nbsp;: environnements, leurs paramètres et utilisateurs, Dataverse, sauvegardes d’environnements, stratégies de protection contre la perte de données pour des environnements individuels, propriétaires d’applications, et activation ou désactivation de flux.</li>
         <li>Microsoft Intune et Microsoft Defender&nbsp;: lecture seule.</li>
       </ul>
@@ -112,7 +113,7 @@
       <ul class="bullets bullets--never">
         <li>Lire le contenu d’un message, d’un rendez-vous de calendrier, d’un chat ou d’un fichier</li>
         <li>Créer un secret client, afficher ou conserver un mot de passe, ou lire un secret dans un coffre (le premier mot de passe d’un nouvel utilisateur est aléatoire, doit être changé à la première connexion, et n’est jamais affiché ni conservé)</li>
-        <li>Attribuer le rôle Administrateur général ou un autre rôle d’annuaire privilégié, ou accorder le rôle Propriétaire (Owner) ou un autre rôle qui gère les accès dans Azure</li>
+        <li>Attribuer le rôle Administrateur général, Administrateur de rôle privilégié ou Administrateur d’authentification privilégié, ou retirer le dernier Administrateur général</li>
         <li>Modifier une boîte aux lettres &ndash; les boîtes aux lettres sont en lecture seule&nbsp;: pas de transfert, pas d’autorisations, pas de suppression (la suppression d’un utilisateur, qui entraîne celle de sa boîte aux lettres, peut être annulée pendant 30 jours)</li>
         <li>Supprimer de lui-même une équipe, un site ou un fichier</li>
         <li>Modifier l’accès conditionnel, les méthodes d’authentification, les domaines ou les paramètres à l’échelle du tenant</li>
