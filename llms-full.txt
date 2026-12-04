@@ -88,11 +88,10 @@ ChatAdmin reads your Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft 
 
 ## Plans and prices
 
-Source: https://neopiq.ai/try.html . Prices per month in Swiss francs, VAT included, billed by Paddle (reseller and Merchant of Record); Neopiq GmbH is not registered for VAT. Essential, Standard and Enterprise are per organisation and Microsoft tenant; MSP per IT service provider. No per-employee licensing. Paid plans have no execution credits: nothing metered that you have to watch. An operator is a person who can make changes; read-only members are free.
+Source: https://neopiq.ai/try.html . Prices per month in Swiss francs, VAT included, billed by Paddle (reseller and Merchant of Record); Neopiq GmbH is not registered for VAT. Standard and Enterprise are per organisation and Microsoft tenant; MSP per IT service provider. No per-employee licensing. Paid plans have no execution credits: nothing metered that you have to watch. An operator is a person who can make changes; read-only members are free.
 
 - Free first look, any organisation: 15 questions the first day, 5 the second, 3 the third; read only; no form, no payment method. From it, an administrator can unlock 7 days of Standard with changes, free. Places open weekly; when taken, a waiting list.
-- Essential - CHF 55 / month: Microsoft 365 and Microsoft Entra; 1 operator. Exchange Online mailboxes read only.
-- Standard - CHF 109 / month: Microsoft 365, Microsoft Entra, Microsoft Azure, Microsoft Power Platform; Microsoft Intune and Microsoft Defender read only; 2 operators included, up to 4, each additional CHF 43 / month.
+- Standard - CHF 109 / month, the entry plan: Microsoft 365, Microsoft Entra, Microsoft Azure, Microsoft Power Platform; Microsoft Intune and Microsoft Defender read only; 2 operators included, up to 4, each additional CHF 43 / month.
 - Enterprise - CHF 990 / month: everything in Standard plus governance, reports and enterprise integrations; 5 operators included, each additional CHF 88 / month. Annual billing CHF 9,900 per year (pay 10 months, use 12). Introductory offer for the first 10 organisations: CHF 554.40 / month for 12 months. Included now: the CIO panel, the monthly management report (PDF), the ISO 27001 access-control evidence report, a pending change that survives a closed browser tab, and:
   - Every change read back from Microsoft after it runs, as in every plan
   - ServiceNow connector: an approved ServiceNow request runs on ChatAdmin's approval card, and the verified result is written back to ServiceNow
