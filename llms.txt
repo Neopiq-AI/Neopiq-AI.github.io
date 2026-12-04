@@ -1,0 +1,63 @@
+# Neopiq ChatAdmin
+
+> Run Microsoft IT through a conversation. It checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve — and reads the result back from Microsoft. Made by Neopiq GmbH, Zug, Switzerland.
+
+Base URL: https://neopiq.ai/
+
+ChatAdmin is for an organisation's IT team and for IT service providers (MSPs) who look after their customers' Microsoft tenants: Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform; it reads and explains Microsoft Intune and Microsoft Defender.
+
+Safety facts, quoted word for word from https://neopiq.ai/security.html (that page is the source; check-site.py rule 17 keeps these lines identical to it):
+
+- Your rights, never more — delegated sign-in, no Neopiq key or secret in your tenant.
+- A person approves every change — software can only reject.
+- A person approves. Nothing is approved by software; an automated check may only reject.
+- Unanswered for 15 minutes, a card declines itself: silence is never a yes.
+- After each step ChatAdmin reads the object back from Microsoft and shows you the state Microsoft reports. For some changes it does not yet compare that state with the card automatically, so check the result.
+- Your organisation’s activity log records who approved which kind of change, when, and the result. The target and the steps are in the conversation’s transcript.
+- The highest-risk class of change is not available yet: tenant-wide or security-boundary settings, such as consent for an app on behalf of the whole tenant, the most powerful directory roles (for example Global, User, Security or Exchange Administrator), tenant-wide data-loss-prevention policies or deleting an Azure resource group.
+- Other administrator roles, including some that Microsoft marks as privileged such as Helpdesk Administrator, are assigned on a card like any other change.
+- A template deployment or a generic resource change carries out whatever its definition contains, which can include role assignments or scripts: read the card before you approve.
+- Mailboxes: read only.
+- Microsoft Intune and Microsoft Defender: read only.
+- Nothing runs between your turns — no schedules.
+- Transcripts in Switzerland North, deleted after 90 days.
+
+## Product
+
+- [Home](https://neopiq.ai/): what ChatAdmin does, who it is for, the free first look
+- [Demo](https://neopiq.ai/demo/): requests run end to end in a sample environment, every result simulated
+- [Sample management report](https://neopiq.ai/demo/report.html): the Enterprise monthly report on sample data
+- [Security](https://neopiq.ai/security.html): the source of the safety facts above, in full
+
+## Plans and getting started
+
+Prices per month in Swiss francs, VAT included: Essential, Standard and Enterprise per organisation and Microsoft tenant; MSP per IT service provider. No per-employee licensing, nothing metered per change.
+
+- [Get started and prices](https://neopiq.ai/try.html): the plans, the free first look, sign in, connect, buy
+- Free first look for any organisation: 15 questions the first day, 5 the second, 3 the third; read only, no payment method. From it an administrator can unlock 7 days with changes, free.
+- Essential, CHF 55 / month: Microsoft 365 and Microsoft Entra, 1 operator (a person who can make changes); read-only members free.
+- Standard, CHF 109 / month: adds Microsoft Azure and Microsoft Power Platform, Microsoft Intune and Microsoft Defender read only; 2 operators included, each additional CHF 43 / month.
+- Enterprise, CHF 990 / month: Standard plus the CIO panel, the monthly management report, the ISO 27001 access-control evidence report and the ServiceNow connector; 5 operators included, each additional CHF 88 / month. Standard customers can try Enterprise free for 30 days, once.
+- MSP, CHF 329 / month: one workspace across customers' tenants, 5 managed customers included, CHF 32 / month for each additional one; each managed customer gets Standard. Free for 14 days with up to three managed customers once ChatAdmin confirms the IT service provider.
+- [Microsoft Marketplace listing](https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin)
+- [Open ChatAdmin](https://app.neopiq.ai/start): sign in and start
+
+## Legal and trust
+
+- [Subscription Terms](https://neopiq.ai/terms.html)
+- [Data Processing Agreement](https://neopiq.ai/dpa.html)
+- [Service Description](https://neopiq.ai/service.html): every operation ChatAdmin performs and the permissions it uses
+- [Privacy notice](https://neopiq.ai/privacy.html)
+- [Subprocessors](https://neopiq.ai/subprocessors.html)
+- [Regions](https://neopiq.ai/regions.html): where data is stored and which countries ChatAdmin is offered in
+- [Imprint](https://neopiq.ai/imprint.html)
+
+## Contact
+
+- [Contact](https://neopiq.ai/contact.html): contact@neopiq.ai
+- [Full text for language models](https://neopiq.ai/llms-full.txt): the facts above in more detail
+
+## Other languages
+
+- [Deutsch](https://neopiq.ai/de/)
+- [Français](https://neopiq.ai/fr/)

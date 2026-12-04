@@ -1,0 +1,123 @@
+# Neopiq ChatAdmin - full text for language models
+
+> Run Microsoft IT through a conversation. It checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve — and reads the result back from Microsoft. Made by Neopiq GmbH, Zug, Switzerland.
+
+Base URL: https://neopiq.ai/
+
+This file collects the published facts of neopiq.ai in one place. The pages it links are the source; where this file and a page differ, the page is right. The English contract documents are binding. Every safety sentence below is quoted word for word from https://neopiq.ai/security.html or https://neopiq.ai/try.html (check-site.py rule 17 fails the build when it is not).
+
+## What ChatAdmin does
+
+Tell ChatAdmin what you need: set up a new starter, remove a leaver’s access, clean up licences, create a Microsoft Power Platform sandbox. It checks your tenant with your own Microsoft rights, prepares the change, makes it once you approve — and reads the result back from Microsoft. For your organisation’s IT team — and for IT service providers who look after their customers’ tenants.
+
+- Changes: Microsoft 365, Microsoft Entra, Microsoft Azure, Microsoft Power Platform.
+- Reads and explains: Microsoft Intune, Microsoft Defender.
+- No deployment project. No Neopiq consulting required.
+
+Demo with sample data: https://neopiq.ai/demo/ . Sample Enterprise management report: https://neopiq.ai/demo/report.html .
+
+## Security, quoted from https://neopiq.ai/security.html
+
+ChatAdmin reads your Microsoft Entra, Microsoft 365, Microsoft Azure, Microsoft Power Platform, Microsoft Intune and Microsoft Defender environment with your own Microsoft rights, and makes a change only when a person approves it.
+
+### Signing in and connecting
+
+- You sign in with your Microsoft work account, identity scopes only. ChatAdmin learns your name, sign-in name and tenant id, and shows them on every card.
+- Signing in asks for no administrative access; nothing in your tenant is read or changed. The sign-in token is verified once and discarded.
+- To connect your organisation, a Global Administrator accepts Microsoft’s consent for the permissions ChatAdmin uses to read; some areas ask for their own consent the first time you use them. The permissions for changes are asked separately, per area, the first time a change is made there, and an administrator accepts them on Microsoft’s consent page. Nothing is installed, and no Neopiq key or secret is kept in your tenant.
+- ChatAdmin then works with your own delegated Microsoft sign-in: it reads and changes only what you could read and change yourself in the Microsoft admin centers, never more.
+
+### A person approves every change
+
+- Reads run at once. Every change waits on an Approve / Reject card in ChatAdmin, and a signed-in person decides it:
+- The card says what will change, where, and what it means. The steps, the checks ChatAdmin ran and the Microsoft rights the change needs are under Details.
+- A person approves. Nothing is approved by software; an automated check may only reject.
+- A routine change, or one that can be undone, takes one click. A change that cannot be undone asks you to type the name of its target first.
+- The highest-risk class of change is not available yet: tenant-wide or security-boundary settings, such as consent for an app on behalf of the whole tenant, the most powerful directory roles (for example Global, User, Security or Exchange Administrator), tenant-wide data-loss-prevention policies or deleting an Azure resource group.
+- Unanswered for 15 minutes, a card declines itself: silence is never a yes.
+- Each card is bound to its tenant, the person approving, the operation, its target and its parameters, and they are checked again at approval: if anything changed, the approval is refused.
+- After each step ChatAdmin reads the object back from Microsoft and shows you the state Microsoft reports. For some changes it does not yet compare that state with the card automatically, so check the result.
+- Your organisation’s activity log records who approved which kind of change, when, and the result. The target and the steps are in the conversation’s transcript.
+- The free first look only reads; changes need a trial or a plan.
+
+### What it reads and changes
+
+- It reads directory objects, licences, sign-in error codes, Conditional Access policies, mailbox sizes, Teams and SharePoint membership, usage reports, Azure resources and costs, Power Platform environments and Copilot Studio agents, Intune information and Microsoft Defender incidents and alerts, within the rights of the person who asks.
+- Microsoft Entra: users (including signing a user out of all sessions), groups and their members, licences, guest invitations, app registrations and enterprise apps with their API permissions and certificates, and directory roles. The most powerful roles, such as Global, User, Security or Exchange Administrator, are not available. Other administrator roles, including some that Microsoft marks as privileged such as Helpdesk Administrator, are assigned on a card like any other change.
+- Microsoft 365: teams and their members, SharePoint folders and who can open them, handing a departing user’s OneDrive to a colleague, and Teams apps. Mailboxes: read only.
+- Microsoft Azure: resource groups, resources, tags, template deployments and role assignments. A role assignment is never Owner or another role that manages access. A template deployment or a generic resource change carries out whatever its definition contains, which can include role assignments or scripts: read the card before you approve.
+- Microsoft Power Platform: environments, their settings and users, Dataverse, environment backups, data-loss-prevention policies for single environments, app owners, and switching flows on or off.
+- Microsoft Intune and Microsoft Defender: read only.
+- Some Microsoft permissions ChatAdmin asks for are broader than these operations: Microsoft offers Azure, Power Platform and Dataverse only with permissions that allow any change within your own rights, and Files.Read.All and Sites.Read.All would allow reading file content. ChatAdmin’s code uses them only for the reads and the approved changes listed here, and never reads file content.
+
+### It never:
+
+- Read the body of a message, a calendar entry, a chat or a file
+- Create a client secret, show or keep a password, or read a secret out of a vault (a new user’s first password is random, must be changed at the first sign-in, and is never shown or kept)
+- Assign Global Administrator, Privileged Role Administrator or Privileged Authentication Administrator, or remove the last Global Administrator
+- Change a mailbox — mailboxes are read only: no forwarding, no permissions, no deletion (deleting a user, which takes the user’s mailbox with it, can be undone for 30 days)
+- Delete a team, site or file on its own
+- Change Conditional Access, authentication methods, domains or tenant-wide settings
+- Act in your tenant between your turns: nothing reads or changes it on a schedule
+- No decisions about people. ChatAdmin administers Microsoft IT accounts and settings. It makes no decisions about people — not about hiring, ending employment, performance, pay, credit or anything else about an individual. When your organisation has already decided that someone joins or leaves, ChatAdmin prepares the account changes, and your administrator approves each one.
+
+### Data
+
+- Conversations (requests, answers, cards, decisions) are kept as transcripts in Neopiq’s own Microsoft Azure storage in Switzerland North, with secret-shaped values removed.
+- What ChatAdmin reads goes to the language model of Anthropic, which processes it in the United States; anything that looks like a key or password is blanked first.
+- A daily job deletes conversations 90 days after the day of the conversation. When a contract or trial ends, the organisation can download its data for 30 days; then everything ChatAdmin holds about the organisation is deleted, nothing in your Microsoft tenant (Subscription Terms 17.3), and deleted data leaves the recovery point after 14 days.
+- This website sets no cookies and tracks nothing; pages with a sign-in action send one request without cookie or identifier to start ChatAdmin.
+- Neopiq holds no SOC 2 report or ISO 27001 certificate. What protects your tenant is the design on this page: your own rights, a person’s approval, a read-back from Microsoft, nothing running between your turns.
+- ChatAdmin’s infrastructure is in Microsoft Azure, region Switzerland North, operated by Neopiq GmbH, a Swiss company, and subject to Swiss law.
+
+## Plans and prices
+
+Source: https://neopiq.ai/try.html . Prices per month in Swiss francs, VAT included, billed by Paddle (reseller and Merchant of Record); Neopiq GmbH is not registered for VAT. Essential, Standard and Enterprise are per organisation and Microsoft tenant; MSP per IT service provider. No per-employee licensing. Paid plans have no execution credits: nothing metered that you have to watch. An operator is a person who can make changes; read-only members are free.
+
+- Free first look, any organisation: 15 questions the first day, 5 the second, 3 the third; read only; no form, no payment method. From it, an administrator can unlock 7 days of Standard with changes, free. Places open weekly; when taken, a waiting list.
+- Essential - CHF 55 / month: Microsoft 365 and Microsoft Entra; 1 operator. Exchange Online mailboxes read only.
+- Standard - CHF 109 / month: Microsoft 365, Microsoft Entra, Microsoft Azure, Microsoft Power Platform; Microsoft Intune and Microsoft Defender read only; 2 operators included, up to 4, each additional CHF 43 / month.
+- Enterprise - CHF 990 / month: everything in Standard plus governance, reports and enterprise integrations; 5 operators included, each additional CHF 88 / month. Annual billing CHF 9,900 per year (pay 10 months, use 12). Introductory offer for the first 10 organisations: CHF 554.40 / month for 12 months. Included now: the CIO panel, the monthly management report (PDF), the ISO 27001 access-control evidence report, a pending change that survives a closed browser tab, and:
+  - Every change read back from Microsoft after it runs, as in every plan
+  - ServiceNow connector: an approved ServiceNow request runs on ChatAdmin's approval card, and the verified result is written back to ServiceNow
+  - Standard customers: try Enterprise free for 30 days, once
+- Enterprise, coming soon:
+  - Okta connector
+  - HR joiner / mover / leaver webhook: each change on an approval card
+  - Approval in Microsoft Teams
+  - Jira connector
+- MSP - CHF 329 / month: one workspace across customers' tenants, each customer kept separate, technicians signed in with their own Microsoft accounts; 5 managed customers included, CHF 32 / month for each additional one (example: 20 customers = CHF 809 / month); each managed customer gets Standard. Free for 14 days with up to three managed customers, no payment method. It starts at once when ChatAdmin confirms that you are an IT service provider, from your Microsoft partner relationships or your website's verified domain.
+
+What every plan includes:
+
+- A person approves every change: each one waits on your own Approve card, and its result is read back from Microsoft.
+- Your Microsoft licences, roles and service prerequisites still apply: a plan never adds Microsoft rights, and ChatAdmin asks for the permissions a capability needs before it uses them.
+
+Microsoft Marketplace listing: https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin
+
+## Getting started
+
+1. Choose a plan on https://neopiq.ai/try.html, or start the free first look.
+2. Sign in at https://app.neopiq.ai/start with a Microsoft work account.
+3. Connect your tenant (see "Signing in and connecting" above).
+4. Ask in your own words.
+5. Buy online when ready.
+
+## Where ChatAdmin is offered
+
+ChatAdmin is offered to businesses established in Switzerland, the EU/EEA, the United Kingdom, the United States and many more countries; the list follows the countries supported by Anthropic and leaves out sanctioned countries and countries where a local step is still missing. ChatAdmin checks the country in which the Microsoft tenant is registered. Full list: https://neopiq.ai/regions.html .
+
+## Contract documents
+
+- Subscription Terms: https://neopiq.ai/terms.html
+- Data Processing Agreement: https://neopiq.ai/dpa.html
+- Service Description (every operation and permission): https://neopiq.ai/service.html
+- Privacy notice: https://neopiq.ai/privacy.html
+- Refund policy: https://neopiq.ai/refund.html
+- Sub-processors: https://neopiq.ai/subprocessors.html
+- Data formats of an export: https://neopiq.ai/data-formats.html
+- Imprint: https://neopiq.ai/imprint.html
+
+## Contact
+
+contact@neopiq.ai (https://neopiq.ai/contact.html). Report a vulnerability to contact@neopiq.ai with a subject starting SECURITY.
