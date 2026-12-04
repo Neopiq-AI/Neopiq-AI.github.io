@@ -80,9 +80,9 @@ Source: https://neopiq.ai/try.html . Prices per month in Swiss francs, VAT inclu
 - Enterprise - CHF 990 / month: everything in Standard plus governance, reports and enterprise integrations; 5 operators included, each additional CHF 88 / month. Annual billing CHF 9,900 per year (pay 10 months, use 12). Introductory offer for the first 10 organisations: CHF 554.40 / month for 12 months. Included now: the CIO panel, the monthly management report (PDF), the ISO 27001 access-control evidence report, a pending change that survives a closed browser tab, and:
   - Every change read back from Microsoft after it runs, as in every plan
   - ServiceNow connector: an approved ServiceNow request runs on ChatAdmin's approval card, and the verified result is written back to ServiceNow
+  - Okta connector: suspend or unsuspend a user, end sessions, group membership and deactivation in your Okta org, each on ChatAdmin's approval card and read back from Okta
   - Standard customers: try Enterprise free for 30 days, once
 - Enterprise, coming soon:
-  - Okta connector
   - HR joiner / mover / leaver webhook: each change on an approval card
   - Approval in Microsoft Teams
   - Jira connector
