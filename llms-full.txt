@@ -96,6 +96,7 @@ Source: https://neopiq.ai/try.html . Prices per month in Swiss francs, VAT inclu
   - Every change read back from Microsoft after it runs, as in every plan
   - ServiceNow connector: an approved ServiceNow request runs on ChatAdmin's approval card, and the verified result is written back to ServiceNow
   - Okta connector: suspend or unsuspend a user, end sessions, group membership and deactivation in your Okta org, each on ChatAdmin's approval card and read back from Okta
+  - Verifiable audit evidence: each approved change is logged with the changed object, the values before and after where ChatAdmin reads them and Microsoft's correlation ID, in a hash chain you can verify in ChatAdmin and download as JSONL or CSV
   - Standard customers: try Enterprise free for 30 days, once
 - Enterprise, coming soon:
   - HR joiner / mover / leaver webhook: each change on an approval card
