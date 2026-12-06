@@ -19,7 +19,7 @@ Safety facts, quoted word for word from https://neopiq.ai/security.html (that pa
 - After each step ChatAdmin reads the object back from Microsoft and shows you the state Microsoft reports. For some changes it does not yet compare that state with the card automatically, so check the result.
 - Your organisation’s activity log records who approved which kind of change, when, and the result. The target and the steps are in the conversation’s transcript.
 - The highest-risk class of change is not available yet: tenant-wide or security-boundary settings, such as consent for an app on behalf of the whole tenant, the most powerful directory roles (for example Global, User, Security or Exchange Administrator), tenant-wide data-loss-prevention policies or deleting an Azure resource group.
-- Other administrator roles, including some that Microsoft marks as privileged such as Helpdesk Administrator, are assigned on a card like any other change.
+- Before it shows a role card, ChatAdmin checks Microsoft’s own classification of the role: a role that Microsoft marks as privileged, or does not classify, is refused, and so are powerful service roles such as Groups, Exchange, SharePoint or Teams Administrator. ChatAdmin does not add members to a group that can hold roles.
 - A role assignment is never Owner or another role that manages access. Template deployments and generic (raw) resource changes are switched off for now.
 - Mailboxes: read only.
 - Microsoft Intune and Microsoft Defender: read only.
