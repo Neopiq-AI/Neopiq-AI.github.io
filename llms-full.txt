@@ -19,7 +19,7 @@ One request, across Microsoft's admin centers. The demo's example is the request
 - Microsoft 365, second card:
   - The Finance team and the Budget folder in SharePoint: a second card.
 - Afterwards:
-  - After approval, every step is read back. Mailbox access, which ChatAdmin only reads, comes as two steps for the Exchange admin center.
+  - After approval, every step is read back. Mailboxes are read only: for access to a mailbox, ChatAdmin explains what to do in the Exchange admin center.
 - With Standard, Microsoft Azure and Microsoft Power Platform are part of the same conversation; with Enterprise, a request from ServiceNow or a change in your Okta org too.
 - Each approved change is sent at most once (Service Description, section 4b).
 - Service Description: https://neopiq.ai/service.html
