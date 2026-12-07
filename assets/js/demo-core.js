@@ -52,7 +52,7 @@
         { text: 'Mailbox noted — Invoices@contoso.example (mailboxes are read only for ChatAdmin; who can open it is managed in the Exchange admin center)',
           read: ['Microsoft 365', 'find_mailbox', 'Invoices@contoso.example: a mailbox; its permissions are not read by ChatAdmin'] }
       ],
-      reason: 'Sarah needs what the four Finance people have; Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the team and the Budget folder. The Invoices mailbox is read only for me — I give you its two steps at the end.',
+      reason: 'Sarah needs what the four Finance people have; Business Basic is the only licence with a free seat. Two Microsoft areas change, so two cards: the account first, then the team and the Budget folder. The Invoices mailbox is read only for me — at the end I explain what to do in the Exchange admin center.',
       proposal: { count: 5, note: '2 cards · Microsoft Entra, then Microsoft 365' },
       cards: [
         { id: 'card-joiner-entra', area: 'Microsoft Entra', agent: 'Agent E', env: ENV_E, risk: 'approval',
@@ -183,7 +183,7 @@
         { text: 'What his licence covers — mailbox, Teams, OneDrive; removing it before the mailbox is shared would lose his mail after 30 days',
           read: ['Microsoft 365', 'analyze_license_impact', 'remove Business Standard: Exchange mailbox kept 30 days then deleted unless shared first, Teams lost, OneDrive lost after grace'] }
       ],
-      reason: 'Safely means nothing of his is lost and he cannot sign in afterwards. Two cards: the Microsoft 365 hand-over first — his OneDrive to his manager Anna Keller, and out of both teams (Anna keeps Procurement) — then the Microsoft Entra steps that lock the account. His mailbox is read only for me, so the licence stays until you have made it shared: the steps are at the end. I have no timer, so approve the second card on his last day.',
+      reason: 'Safely means nothing of his is lost and he cannot sign in afterwards. Two cards: the Microsoft 365 hand-over first — his OneDrive to his manager Anna Keller, and out of both teams (Anna keeps Procurement) — then the Microsoft Entra steps that lock the account. His mailbox is read only for me, so the licence stays until you have made it shared: at the end I explain what to do in the Exchange admin center. I have no timer, so approve the second card on his last day.',
       proposal: { count: 5, note: '2 cards · Microsoft 365, then Microsoft Entra' },
       cards: [
         { id: 'card-leaver-m365', area: 'Microsoft 365', agent: 'Agent M', env: ENV_M, risk: 'high',
