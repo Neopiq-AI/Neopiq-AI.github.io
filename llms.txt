@@ -40,9 +40,9 @@ Prices per month in Swiss francs, VAT included: Standard and Enterprise per orga
 - [Get started and prices](https://neopiq.ai/try.html): the plans, the free first look, sign in, connect, buy
 - Free first look for any organisation: 15 questions the first day, 5 the second, 3 the third; read only, no payment method. From it an administrator can unlock 7 days with changes, free.
 - Standard, CHF 109 / month, the entry plan: Microsoft 365, Microsoft Entra, Microsoft Azure and Microsoft Power Platform, Microsoft Intune and Microsoft Defender read only; 2 operators included (an operator is a person who can make changes; read-only members free), each additional CHF 43 / month.
-- Enterprise, CHF 990 / month: Standard plus the CIO panel, the monthly management report, the ISO 27001 access-control evidence report and the ServiceNow connector; 5 operators included, each additional CHF 88 / month. Standard customers can try Enterprise free for 30 days, once.
+- Enterprise, CHF 990 / month: Standard plus the CIO panel, the monthly management report, the ISO 27001 access-control evidence report and the ServiceNow and Okta connectors; 5 operators included, each additional CHF 88 / month. Standard customers can try Enterprise free for 30 days, once.
 - MSP, CHF 329 / month: one workspace across customers' tenants, 5 managed customers included, CHF 32 / month for each additional one; each managed customer gets Standard. Free for 14 days with up to three managed customers once ChatAdmin confirms the IT service provider.
-- [Microsoft Marketplace listing](https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin)
+- [Microsoft Marketplace listing](https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin): ChatAdmin is listed on Microsoft Marketplace; it cannot be bought there today
 - [Open ChatAdmin](https://app.neopiq.ai/start): sign in and start
 
 ## Legal and trust

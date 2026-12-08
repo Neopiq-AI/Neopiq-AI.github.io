@@ -98,7 +98,7 @@ Source: https://neopiq.ai/try.html . Prices per month in Swiss francs, VAT inclu
   - Okta connector: suspend or unsuspend a user, end sessions, group membership and deactivation in your Okta org, each on ChatAdmin's approval card and read back from Okta
   - Verifiable audit evidence: each approved change is logged with the changed object, the values before and after where ChatAdmin reads them and Microsoft's correlation ID, in a hash chain you can verify in ChatAdmin and download as JSONL or CSV
   - Standard customers: try Enterprise free for 30 days, once
-- Enterprise, coming soon:
+- Not available today in Enterprise:
   - HR joiner / mover / leaver webhook: each change on an approval card
   - Approval in Microsoft Teams
   - Jira connector
@@ -109,7 +109,7 @@ What every plan includes:
 - A person approves every change: each one waits on your own Approve card, and its result is read back from Microsoft.
 - Your Microsoft licences, roles and service prerequisites still apply: a plan never adds Microsoft rights, and ChatAdmin asks for the permissions a capability needs before it uses them.
 
-Microsoft Marketplace listing: https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin
+ChatAdmin is listed on Microsoft Marketplace; it cannot be bought there today. Listing: https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin
 
 ## Getting started
 
