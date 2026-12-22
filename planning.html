@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neopiq Planning (Preview) &mdash; planning master data diagnosis for Microsoft Dynamics 365</title>
+<meta name="description" content="Preview: a read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, for consultants. 79 checks in nine areas, each finding with the field, the threshold used and where to fix it. Shown on Microsoft's Contoso demo data.">
+<link rel="canonical" href="https://neopiq.ai/planning.html">
+<!-- @include:alternates -->
+<link rel="alternate" hreflang="en" href="https://neopiq.ai/planning.html">
+<link rel="alternate" hreflang="de" href="https://neopiq.ai/de/planning.html">
+<link rel="alternate" hreflang="fr" href="https://neopiq.ai/fr/planning.html">
+<link rel="alternate" hreflang="x-default" href="https://neopiq.ai/planning.html">
+<!-- @end -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neopiq">
+<meta property="og:title" content="Neopiq Planning (Preview) &mdash; planning master data diagnosis for Microsoft Dynamics 365">
+<meta property="og:description" content="Preview: a read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, for consultants. 79 checks in nine areas, each finding with the field, the threshold used and where to fix it. Shown on Microsoft's Contoso demo data.">
+<meta property="og:url" content="https://neopiq.ai/planning.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- @include:header -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">N</span>
+      <span class="brand__text">Neopiq<span class="brand__sub">Neopiq Planning &mdash; preview</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle__box">
+      <label for="nav-toggle" class="nav-toggle"><span class="nav-toggle__icon" aria-hidden="true"></span><span class="nav-toggle__text">Menu</span></label>
+      <ul class="nav-list">
+        <li><a href="demo/">Demo</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="try.html#plans">Pricing</a></li>
+        <li><a href="app.html?signin=1">Sign in</a></li>
+        <li><a href="planning.html" aria-current="page">Planning (Preview)</a></li>
+      </ul>
+      <a class="btn btn--primary btn--small site-nav__open" href="try.html" title="Choose your plan and start free">Start free</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Language"><a href="planning.html" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="de/planning.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><a href="fr/planning.html" hreflang="fr" lang="fr" aria-label="Français">FR</a></nav>
+  </div>
+  <script src="assets/js/wake.js" defer></script>
+</header>
+<!-- @end -->
+
+<main id="main">
+  <section class="hero planning-hero">
+    <div class="wrap">
+      <p class="eyebrow">Preview &middot; Neopiq Planning for Microsoft Dynamics&nbsp;365</p>
+      <h1>Planning master data diagnosis for Microsoft Dynamics&nbsp;365</h1>
+      <p class="lead">Find what is wrong in the planning setup before the plan goes wrong. A read-only diagnosis of the planning master data and parameters in Microsoft Dynamics&nbsp;365 Supply Chain Management, made for consultants: 79 checks in nine areas, every finding ranked by the value at stake and explained with the field, the threshold used and the menu path to fix it.</p>
+      <ul class="bullets bullets--large" aria-label="In short">
+        <li><strong>Read-only</strong> &mdash; nothing is written to Dynamics&nbsp;365.</li>
+        <li><strong>Your own Dynamics&nbsp;365 roles apply</strong> &mdash; you sign in to the customer as you do today.</li>
+        <li><strong>At most one click for the customer</strong> &mdash; an administrator&rsquo;s consent on Microsoft&rsquo;s own consent page, when their organisation asks for it.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="mailto:contact@neopiq.ai?subject=Neopiq%20Planning%20early%20access%20(consultant)">Consultants: request early access</a>
+        <a class="btn btn--ghost" href="planning-sample-report.html">See the sample report</a>
+      </div>
+      <p class="small muted planning-hero__status"><span class="status status--dev">Preview</span> &mdash; runs today on Microsoft&rsquo;s Contoso demo data. Not open for sign-up yet: early access for consultants on request.</p>
+    </div>
+  </section>
+
+  <section class="section" id="result">
+    <div class="wrap">
+      <h2>One page that says what to fix first</h2>
+      <p class="lede">The diagnosis reads the planning setup of one legal entity and sorts what it finds by the value at stake. A <strong>finding</strong> is wrong or missing; a <strong>question</strong> may be intended &mdash; the planner decides.</p>
+      <figure class="shot">
+        <div class="shot__bar"><span class="shot__title">Planning master data diagnosis</span><span class="shot__env">Contoso demo company (USMF) &middot; Microsoft demo data</span></div>
+        <a class="shot__img" href="assets/planning/diagnosis-overview.webp"><img src="assets/planning/diagnosis-overview.webp" width="1800" height="1597" loading="lazy" alt="The diagnosis on the Contoso demo company: 2 findings and 26 questions from the 75 checks that ran on this data (79 in total; the others could not run or do not apply to Planning Optimization), a summary card per area (planning configuration, master data, lead times, coverage settings, bills of materials and routes, plan health), each with its count and highest value at stake."></a>
+        <figcaption>The result on Microsoft&rsquo;s Contoso demo company (USMF): the headline, then one card per area with its first items. Of the 79 checks, 75 ran on this data; the others could not run or do not apply to Planning Optimization.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="checks">
+    <div class="wrap">
+      <h2>What it checks: 79 checks in nine areas</h2>
+      <p class="lede">Each check is one plain rule. A few examples per area; the thresholds shown are the defaults, and you can change them for a run.</p>
+      <div class="grid grid--3 check-areas">
+        <div class="card">
+          <h3>Planning configuration</h3>
+          <ul class="bullets bullets--read">
+            <li>The coverage time fence is shorter than the item&rsquo;s lead time.</li>
+            <li>The explosion, capacity or action time fence is shorter than the coverage time fence.</li>
+            <li>A coverage group with working-day lead times has no working calendar, or the calendar ends inside the planning horizon (26 weeks).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Forecast reduction</h3>
+          <ul class="bullets bullets--read">
+            <li>The master plan includes the forecast, but the forecast is not reduced by customer orders.</li>
+            <li>The coverage group has no reduction key.</li>
+            <li>There is a forecast on an item that is stopped for sales.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Coverage codes</h3>
+          <ul class="bullets bullets--read">
+            <li>An item on min/max coverage has no maximum.</li>
+            <li>Manual coverage on an item that has demand.</li>
+            <li>An item covered per requirement gets more than 3 planned orders in one week.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Order quantity rules</h3>
+          <ul class="bullets bullets--read">
+            <li>The default order quantities contradict each other, for example a minimum above the maximum.</li>
+            <li>The smallest order is larger than 90 days of the item&rsquo;s demand.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Lead times</h3>
+          <ul class="bullets bullets--read">
+            <li>A bought item has no purchase lead time.</li>
+            <li>The purchase lead time is shorter or longer than the receipts of the last 180 days show.</li>
+            <li>A supplier&rsquo;s confirmed dates do not hold: 30&nbsp;% or more of the confirmed lines arrive more than 2 days late.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>BOM and route versions</h3>
+          <ul class="bullets bullets--read">
+            <li>A BOM or route version ends inside the planning horizon.</li>
+            <li>A component leaves the BOM inside the horizon.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Route operations</h3>
+          <ul class="bullets bullets--read">
+            <li>A route operation has no process or setup time.</li>
+            <li>A route operation has no resource requirement.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Plan health</h3>
+          <ul class="bullets bullets--read">
+            <li>Planned orders are dated in the past: the plan has not been re-run.</li>
+            <li>Planned orders are dated inside the firming or the freeze time fence.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Parameters that contradict each other</h3>
+          <ul class="bullets bullets--read">
+            <li>Positive days reach beyond the coverage time fence.</li>
+            <li>A component plans less far ahead than its parent needs.</li>
+            <li>One coverage group holds items with very different lead times.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="small muted">The checks use the value that Dynamics&nbsp;365 itself applies: master plan, then item coverage, then coverage group, then the general coverage group. Settings that Dynamics&nbsp;365 does not publish to other applications can be added from four standard Data management exports that the consultant uploads; the diagnosis never starts an export in the customer&rsquo;s environment. A separate check set covers Microsoft Dynamics&nbsp;365 Business Central.</p>
+    </div>
+  </section>
+
+  <section class="section" id="finding">
+    <div class="wrap">
+      <h2>Every finding explains itself</h2>
+      <div class="split">
+        <ul class="bullets">
+          <li><strong>The value at stake</strong>, so the list starts where it matters.</li>
+          <li><strong>The Dynamics&nbsp;365 field and the value read</strong>, so anyone can check it.</li>
+          <li><strong>The threshold used</strong>, named, with its default and its range.</li>
+          <li><strong>The menu path to fix it</strong> in Dynamics&nbsp;365.</li>
+          <li><strong>&ldquo;Not checked&rdquo;, with the reason</strong>, when the data for a check is missing &mdash; never a silent pass.</li>
+        </ul>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Findings, ranked by value at stake</span><span class="shot__env">Contoso demo data</span></div>
+          <a class="shot__img" href="assets/planning/diagnosis-findings.webp"><img src="assets/planning/diagnosis-findings.webp" width="1800" height="1011" loading="lazy" alt="The ranked findings table: for each item or setting, what was found, the Dynamics 365 field and the value read, the threshold used, where to fix it in Dynamics 365 and the value at stake."></a>
+          <figcaption>Three rows of the ranked list on the Contoso demo company.</figcaption>
+        </figure>
+      </div>
+      <div class="split split--reverse">
+        <div>
+          <h3>Thresholds you can see and change</h3>
+          <p>No hidden constants: every threshold a check uses is a named setting with its default and its allowed range. Change a value for one run, and the report says which values that run used.</p>
+        </div>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Set thresholds for this run</span><span class="shot__env">Contoso demo data</span></div>
+          <a class="shot__img" href="assets/planning/diagnosis-setrun.webp"><img src="assets/planning/diagnosis-setrun.webp" width="1800" height="956" loading="lazy" alt="The form to set thresholds for one run: each named threshold with its value, its meaning, the server's value and the allowed range."></a>
+          <figcaption>Each threshold with its meaning, its default and its range.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="how">
+    <div class="wrap">
+      <h2>How it works with early access</h2>
+      <p class="lede">With early access, a consultant works like this:</p>
+      <div class="split">
+        <ol class="stages">
+          <li><h3>Sign in with your own Microsoft account</h3><p>The first person of your firm creates the workspace; colleagues ask to join.</p></li>
+          <li><h3>Add a customer&rsquo;s environment</h3><p>Add the customer&rsquo;s Finance and Operations environment and sign in to the customer as you do today. Your own Dynamics&nbsp;365 roles apply to every read.</p></li>
+          <li><h3>Run the diagnosis</h3><p>Choose the legal entity and run. The data read is used for the run; only the result is kept.</p></li>
+          <li><h3>Share the result</h3><p>Print the report or share it with the customer behind their own sign-in.</p></li>
+        </ol>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Consultant workspace</span><span class="shot__env">Illustrative names</span></div>
+          <a class="shot__img" href="assets/planning/consultant-workspace.webp"><img src="assets/planning/consultant-workspace.webp" width="1800" height="1102" loading="lazy" alt="The consultant workspace page of one customer environment: the connection with its status and the legal entities you can read, the run form with an optional comment and thresholds for the run, and the optional upload of settings that Dynamics 365 does not publish."></a>
+          <figcaption>One customer environment in the workspace. The firm, person and address shown are illustrations.</figcaption>
+        </figure>
+      </div>
+      <p class="small muted">The customer does nothing beyond, at most, one administrator click on Microsoft&rsquo;s consent page.</p>
+    </div>
+  </section>
+
+  <section class="section" id="report">
+    <div class="wrap narrow">
+      <h2>The sample report</h2>
+      <p>The full diagnosis of Microsoft&rsquo;s Contoso demo company (USMF): the headline, the result per area, every finding and question ranked by the value at stake with its field, threshold and menu path, and the checks that could not run with the reason.</p>
+      <p><a class="btn btn--secondary" href="planning-sample-report.html">Open the sample report</a></p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="not">
+    <div class="wrap narrow">
+      <h2>What it is not</h2>
+      <ul class="bullets bullets--never">
+        <li>It does not write to Dynamics&nbsp;365 and sends nothing to suppliers or customers.</li>
+        <li>It does not replace Planning Optimization: it reads the planning setup and the planned orders, and explains what looks wrong.</li>
+        <li>It does not decide for the planner: a question may be intended.</li>
+        <li>It does not cover detailed scheduling, kanban, warehouse work or co-product planning.</li>
+      </ul>
+      <p class="small muted">Delivery risk, the constraint view and margin allocation are in development, shown on demo data in a later preview.</p>
+    </div>
+  </section>
+
+  <section class="section cta-band" id="access">
+    <div class="wrap center">
+      <h2>Consultants: request early access</h2>
+      <p>Write to us with your firm and the kind of Dynamics&nbsp;365 customers you look after. Early access opens in steps.</p>
+      <div class="cta-row cta-row--center">
+        <a class="btn btn--primary" href="mailto:contact@neopiq.ai?subject=Neopiq%20Planning%20early%20access%20(consultant)">Request early access</a>
+        <a class="btn btn--ghost" href="planning-sample-report.html">See the sample report</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- @include:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <p class="site-footer__brand"><strong>Neopiq</strong> &mdash; ChatAdmin, Microsoft administration by conversation</p>
+        <p class="muted">Run Microsoft IT through a conversation. ChatAdmin works with your own Microsoft rights, prepares each change and makes it only after a person approves it.</p>
+        <p class="small">
+          Neopiq GmbH &middot; c/o Ludwig Limbeck AG, Sinserstrasse 67, 6330 Cham, Switzerland<br>
+          UID CHE-345.914.300 &middot; not registered for VAT<br>
+          <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> &middot;
+          <a href="tel:0041782236716">0041 78 223 6716</a> &middot;
+          <a href="https://www.linkedin.com/company/neopiq-ai/" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h2>ChatAdmin</h2>
+        <ul>
+          <li><a href="try.html">Get started</a></li>
+          <li><a href="try.html#plans">Plans and prices</a></li>
+          <li><a href="demo/">Demo</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="app.html?signin=1">Sign in</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Neopiq Planning</h2>
+        <ul>
+          <li><a href="planning.html">Planning (Preview)</a></li>
+          <li><a href="planning-sample-report.html">Sample report</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="imprint.html">Imprint</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Subscription Terms</a></li>
+          <li><a href="refund.html">Refund Policy</a></li>
+          <li><a href="dpa.html">DPA</a></li>
+          <li><a href="subprocessors.html">Sub-processors</a></li>
+          <li><a href="service.html">Service Description</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <p class="small">
+        Microsoft, Microsoft Azure, Microsoft Entra, Microsoft 365, Microsoft Intune, Microsoft Defender,
+        Microsoft Copilot Studio, Microsoft Power Platform and Microsoft Dynamics 365 are trademarks of the Microsoft group of companies. Neopiq GmbH is
+        an independent software vendor and is not affiliated with, endorsed by, or sponsored by Microsoft.
+      </p>
+      <p class="small">&copy; 2026 Neopiq GmbH</p>
+    </div>
+  </div>
+</footer>
+<!-- @end -->
+</body>
+</html>

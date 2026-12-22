@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neopiq Planning (aper&ccedil;u) &ndash; diagnostic des donn&eacute;es de base de planification pour Microsoft Dynamics 365</title>
+<meta name="description" content="Aperçu : un diagnostic en lecture seule des données de base et des paramètres de planification dans Microsoft Dynamics 365 Supply Chain Management, pour les consultants. 79 contrôles dans neuf domaines ; chaque constat avec le champ, le seuil utilisé et l’endroit où le corriger. Présenté sur les données de démonstration Contoso de Microsoft.">
+<link rel="canonical" href="https://neopiq.ai/fr/planning.html">
+<!-- @include:alternates -->
+<link rel="alternate" hreflang="en" href="https://neopiq.ai/planning.html">
+<link rel="alternate" hreflang="de" href="https://neopiq.ai/de/planning.html">
+<link rel="alternate" hreflang="fr" href="https://neopiq.ai/fr/planning.html">
+<link rel="alternate" hreflang="x-default" href="https://neopiq.ai/planning.html">
+<!-- @end -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neopiq">
+<meta property="og:title" content="Neopiq Planning (aper&ccedil;u) &ndash; diagnostic des donn&eacute;es de base de planification pour Microsoft Dynamics 365">
+<meta property="og:description" content="Aperçu : un diagnostic en lecture seule des données de base et des paramètres de planification dans Microsoft Dynamics 365 Supply Chain Management, pour les consultants. 79 contrôles dans neuf domaines ; chaque constat avec le champ, le seuil utilisé et l’endroit où le corriger. Présenté sur les données de démonstration Contoso de Microsoft.">
+<meta property="og:url" content="https://neopiq.ai/fr/planning.html">
+<meta property="og:locale" content="fr_CH">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- @include:header -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../fr/index.html">
+      <span class="brand__mark" aria-hidden="true">N</span>
+      <span class="brand__text">Neopiq<span class="brand__sub">Neopiq Planning &ndash; aper&ccedil;u</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle__box">
+      <label for="nav-toggle" class="nav-toggle"><span class="nav-toggle__icon" aria-hidden="true"></span><span class="nav-toggle__text">Menu</span></label>
+      <ul class="nav-list">
+        <li><a href="../demo/" hreflang="en">Démo</a></li>
+        <li><a href="../fr/security.html">Sécurité</a></li>
+        <li><a href="../fr/try.html#plans">Tarifs</a></li>
+        <li><a href="../app.html?signin=1" hreflang="en">Se connecter</a></li>
+        <li><a href="../fr/planning.html" aria-current="page">Planning (aperçu)</a></li>
+      </ul>
+      <a class="btn btn--primary btn--small site-nav__open" href="../fr/try.html" title="Choisissez votre formule et démarrez gratuitement">Démarrer gratuitement</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Langue"><a href="../planning.html" hreflang="en" lang="en" aria-label="English">EN</a><span aria-hidden="true">|</span><a href="../de/planning.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><a href="../fr/planning.html" hreflang="fr" lang="fr" aria-label="Français" aria-current="true">FR</a></nav>
+  </div>
+  <script src="../assets/js/wake.js" defer></script>
+</header>
+<!-- @end -->
+
+<main id="main">
+  <section class="hero planning-hero">
+    <div class="wrap">
+      <p class="eyebrow">Aper&ccedil;u &middot; Neopiq Planning pour Microsoft Dynamics&nbsp;365</p>
+      <h1>Diagnostic des donn&eacute;es de base de planification pour Microsoft Dynamics&nbsp;365</h1>
+      <p class="lead">Trouvez ce qui ne va pas dans le param&eacute;trage de planification avant que le plan n&rsquo;&eacute;choue. Un diagnostic en lecture seule des donn&eacute;es de base et des param&egrave;tres de planification dans Microsoft Dynamics&nbsp;365 Supply Chain Management, con&ccedil;u pour les consultants&nbsp;: 79 contr&ocirc;les dans neuf domaines, chaque constat class&eacute; selon la valeur en jeu et expliqu&eacute; avec le champ, le seuil utilis&eacute; et le chemin de menu pour le corriger.</p>
+      <ul class="bullets bullets--large" aria-label="En bref">
+        <li><strong>Lecture seule</strong> &ndash; rien n&rsquo;est &eacute;crit dans Dynamics&nbsp;365.</li>
+        <li><strong>Vos propres r&ocirc;les Dynamics&nbsp;365 s&rsquo;appliquent</strong> &ndash; vous vous connectez chez le client comme aujourd&rsquo;hui.</li>
+        <li><strong>Au plus un clic pour le client</strong> &ndash; le consentement d&rsquo;un administrateur sur la page de consentement de Microsoft, si l&rsquo;organisation du client l&rsquo;exige.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="mailto:contact@neopiq.ai?subject=Neopiq%20Planning%20early%20access%20(consultant)">Consultants&nbsp;: demander un acc&egrave;s anticip&eacute;</a>
+        <a class="btn btn--ghost" href="../planning-sample-report.html" hreflang="en">Voir l&rsquo;exemple de rapport (en anglais)</a>
+      </div>
+      <p class="small muted planning-hero__status"><span class="status status--dev">Aper&ccedil;u</span> &ndash; fonctionne aujourd&rsquo;hui sur les donn&eacute;es de d&eacute;monstration Contoso de Microsoft. Pas encore d&rsquo;inscription&nbsp;: acc&egrave;s anticip&eacute; pour les consultants sur demande.</p>
+    </div>
+  </section>
+
+  <section class="section" id="result">
+    <div class="wrap">
+      <h2>Une page qui dit quoi corriger en premier</h2>
+      <p class="lede">Le diagnostic lit le param&eacute;trage de planification d&rsquo;une entit&eacute; juridique et classe ce qu&rsquo;il trouve selon la valeur en jeu. Un <strong>constat</strong> est faux ou manquant&nbsp;; une <strong>question</strong> peut &ecirc;tre voulue &ndash; le planificateur d&eacute;cide.</p>
+      <figure class="shot">
+        <div class="shot__bar"><span class="shot__title">Diagnostic des donn&eacute;es de base de planification</span><span class="shot__env">Soci&eacute;t&eacute; de d&eacute;monstration Contoso (USMF) &middot; donn&eacute;es de d&eacute;monstration Microsoft</span></div>
+        <a class="shot__img" href="../assets/planning/diagnosis-overview.webp" hreflang="en"><img src="../assets/planning/diagnosis-overview.webp" width="1800" height="1597" loading="lazy" alt="Le diagnostic de la soci&eacute;t&eacute; de d&eacute;monstration Contoso (application en anglais)&nbsp;: 2 constats et 26 questions issus des 75 contr&ocirc;les ex&eacute;cut&eacute;s sur ces donn&eacute;es (79 au total&nbsp;; les autres n&rsquo;ont pas pu s&rsquo;ex&eacute;cuter ou ne s&rsquo;appliquent pas &agrave; l&rsquo;optimisation de la planification), une carte par domaine (configuration de la planification, donn&eacute;es de base, d&eacute;lais, param&egrave;tres de couverture, nomenclatures et gammes, &eacute;tat du plan) avec le nombre et la valeur en jeu la plus &eacute;lev&eacute;e."></a>
+        <figcaption>Le r&eacute;sultat pour la soci&eacute;t&eacute; de d&eacute;monstration Contoso de Microsoft (USMF)&nbsp;: la phrase cl&eacute;, puis une carte par domaine avec ses premiers &eacute;l&eacute;ments. Sur les 79 contr&ocirc;les, 75 ont &eacute;t&eacute; ex&eacute;cut&eacute;s sur ces donn&eacute;es&nbsp;; les autres n&rsquo;ont pas pu s&rsquo;ex&eacute;cuter ou ne s&rsquo;appliquent pas &agrave; l&rsquo;optimisation de la planification. L&rsquo;application est aujourd&rsquo;hui en anglais.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="checks">
+    <div class="wrap">
+      <h2>Ce qui est contr&ocirc;l&eacute;&nbsp;: 79 contr&ocirc;les dans neuf domaines</h2>
+      <p class="lede">Chaque contr&ocirc;le est une r&egrave;gle simple. Quelques exemples par domaine&nbsp;; les seuils indiqu&eacute;s sont les valeurs par d&eacute;faut, et vous pouvez les modifier pour une ex&eacute;cution.</p>
+      <div class="grid grid--3 check-areas">
+        <div class="card">
+          <h3>Configuration de la planification</h3>
+          <ul class="bullets bullets--read">
+            <li>La barri&egrave;re temporelle de couverture est plus courte que le d&eacute;lai de l&rsquo;article.</li>
+            <li>La barri&egrave;re temporelle d&rsquo;&eacute;clatement, de capacit&eacute; ou des messages d&rsquo;action est plus courte que la barri&egrave;re de couverture.</li>
+            <li>Un groupe de couverture avec des d&eacute;lais en jours ouvr&eacute;s n&rsquo;a pas de calendrier, ou le calendrier se termine dans l&rsquo;horizon de planification (26 semaines).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>R&eacute;duction des pr&eacute;visions</h3>
+          <ul class="bullets bullets--read">
+            <li>Le plan g&eacute;n&eacute;ral inclut la pr&eacute;vision, mais celle-ci n&rsquo;est pas r&eacute;duite par les commandes client.</li>
+            <li>Le groupe de couverture n&rsquo;a pas de cl&eacute; de r&eacute;duction.</li>
+            <li>Il existe une pr&eacute;vision pour un article bloqu&eacute; &agrave; la vente.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Codes de couverture</h3>
+          <ul class="bullets bullets--read">
+            <li>Un article en couverture min./max. n&rsquo;a pas de maximum.</li>
+            <li>Couverture manuelle sur un article qui a des besoins.</li>
+            <li>Un article couvert par besoin re&ccedil;oit plus de 3 ordres planifi&eacute;s en une semaine.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>R&egrave;gles de quantit&eacute; de commande</h3>
+          <ul class="bullets bullets--read">
+            <li>Les quantit&eacute;s de commande par d&eacute;faut se contredisent, par exemple un minimum au-dessus du maximum.</li>
+            <li>La plus petite commande d&eacute;passe 90 jours de besoins de l&rsquo;article.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>D&eacute;lais</h3>
+          <ul class="bullets bullets--read">
+            <li>Un article achet&eacute; n&rsquo;a pas de d&eacute;lai d&rsquo;achat.</li>
+            <li>Le d&eacute;lai d&rsquo;achat est plus court ou plus long que ne le montrent les r&eacute;ceptions des 180 derniers jours.</li>
+            <li>Les dates confirm&eacute;es d&rsquo;un fournisseur ne tiennent pas&nbsp;: 30&nbsp;% ou plus des lignes confirm&eacute;es arrivent avec plus de 2 jours de retard.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Versions de nomenclature et de gamme</h3>
+          <ul class="bullets bullets--read">
+            <li>Une version de nomenclature ou de gamme se termine dans l&rsquo;horizon de planification.</li>
+            <li>Un composant sort de la nomenclature dans l&rsquo;horizon.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Op&eacute;rations de gamme</h3>
+          <ul class="bullets bullets--read">
+            <li>Une op&eacute;ration de gamme n&rsquo;a ni temps d&rsquo;ex&eacute;cution ni temps de r&eacute;glage.</li>
+            <li>Une op&eacute;ration de gamme n&rsquo;a pas de besoin en ressources.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>&Eacute;tat du plan</h3>
+          <ul class="bullets bullets--read">
+            <li>Des ordres planifi&eacute;s sont dat&eacute;s dans le pass&eacute;&nbsp;: le plan n&rsquo;a pas &eacute;t&eacute; recalcul&eacute;.</li>
+            <li>Des ordres planifi&eacute;s sont dat&eacute;s dans la barri&egrave;re de confirmation ou de gel.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Param&egrave;tres qui se contredisent</h3>
+          <ul class="bullets bullets--read">
+            <li>Les jours positifs d&eacute;passent la barri&egrave;re temporelle de couverture.</li>
+            <li>Un composant planifie moins loin que ce dont son parent a besoin.</li>
+            <li>Un m&ecirc;me groupe de couverture contient des articles aux d&eacute;lais tr&egrave;s diff&eacute;rents.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="small muted">Les contr&ocirc;les utilisent la valeur que Dynamics&nbsp;365 applique lui-m&ecirc;me&nbsp;: plan g&eacute;n&eacute;ral, puis couverture d&rsquo;article, puis groupe de couverture, puis groupe de couverture g&eacute;n&eacute;ral. Les param&egrave;tres que Dynamics&nbsp;365 ne publie pas pour d&rsquo;autres applications peuvent &ecirc;tre ajout&eacute;s &agrave; partir de quatre exports standard de la gestion des donn&eacute;es, t&eacute;l&eacute;vers&eacute;s par le consultant&nbsp;; le diagnostic ne lance jamais d&rsquo;export dans l&rsquo;environnement du client. Un jeu de contr&ocirc;les distinct couvre Microsoft Dynamics&nbsp;365 Business Central.</p>
+    </div>
+  </section>
+
+  <section class="section" id="finding">
+    <div class="wrap">
+      <h2>Chaque constat s&rsquo;explique lui-m&ecirc;me</h2>
+      <div class="split">
+        <ul class="bullets">
+          <li><strong>La valeur en jeu</strong>, pour que la liste commence l&agrave; o&ugrave; cela compte.</li>
+          <li><strong>Le champ Dynamics&nbsp;365 et la valeur lue</strong>, pour que chacun puisse v&eacute;rifier.</li>
+          <li><strong>Le seuil utilis&eacute;</strong>, nomm&eacute;, avec sa valeur par d&eacute;faut et sa plage.</li>
+          <li><strong>Le chemin de menu pour corriger</strong> dans Dynamics&nbsp;365.</li>
+          <li><strong>&laquo;&nbsp;Non contr&ocirc;l&eacute;&nbsp;&raquo;, avec la raison</strong>, quand les donn&eacute;es d&rsquo;un contr&ocirc;le manquent &ndash; jamais un succ&egrave;s silencieux.</li>
+        </ul>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Constats class&eacute;s par valeur en jeu</span><span class="shot__env">Donn&eacute;es de d&eacute;monstration Contoso</span></div>
+          <a class="shot__img" href="../assets/planning/diagnosis-findings.webp" hreflang="en"><img src="../assets/planning/diagnosis-findings.webp" width="1800" height="1011" loading="lazy" alt="Le tableau class&eacute; des constats (application en anglais)&nbsp;: pour chaque article ou param&egrave;tre, ce qui a &eacute;t&eacute; trouv&eacute;, le champ Dynamics 365 et la valeur lue, le seuil utilis&eacute;, o&ugrave; corriger dans Dynamics 365 et la valeur en jeu."></a>
+          <figcaption>Trois lignes de la liste class&eacute;e pour la soci&eacute;t&eacute; de d&eacute;monstration Contoso.</figcaption>
+        </figure>
+      </div>
+      <div class="split split--reverse">
+        <div>
+          <h3>Des seuils visibles et modifiables</h3>
+          <p>Aucune constante cach&eacute;e&nbsp;: chaque seuil d&rsquo;un contr&ocirc;le est un param&egrave;tre nomm&eacute; avec sa valeur par d&eacute;faut et sa plage autoris&eacute;e. Modifiez une valeur pour une ex&eacute;cution, et le rapport indique les valeurs que cette ex&eacute;cution a utilis&eacute;es.</p>
+        </div>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Seuils pour cette ex&eacute;cution</span><span class="shot__env">Donn&eacute;es de d&eacute;monstration Contoso</span></div>
+          <a class="shot__img" href="../assets/planning/diagnosis-setrun.webp" hreflang="en"><img src="../assets/planning/diagnosis-setrun.webp" width="1800" height="956" loading="lazy" alt="Le formulaire des seuils pour une ex&eacute;cution (application en anglais)&nbsp;: chaque seuil nomm&eacute; avec sa valeur, sa signification, la valeur du serveur et la plage autoris&eacute;e."></a>
+          <figcaption>Chaque seuil avec sa signification, sa valeur par d&eacute;faut et sa plage.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="how">
+    <div class="wrap">
+      <h2>Comment cela fonctionne avec l&rsquo;acc&egrave;s anticip&eacute;</h2>
+      <p class="lede">Avec l&rsquo;acc&egrave;s anticip&eacute;, un consultant proc&egrave;de ainsi&nbsp;:</p>
+      <div class="split">
+        <ol class="stages">
+          <li><h3>Connectez-vous avec votre propre compte Microsoft</h3><p>La premi&egrave;re personne de votre soci&eacute;t&eacute; cr&eacute;e l&rsquo;espace de travail&nbsp;; les coll&egrave;gues demandent &agrave; le rejoindre.</p></li>
+          <li><h3>Ajoutez l&rsquo;environnement d&rsquo;un client</h3><p>Ajoutez l&rsquo;environnement Finance and Operations du client et connectez-vous chez le client comme aujourd&rsquo;hui. Vos propres r&ocirc;les Dynamics&nbsp;365 s&rsquo;appliquent &agrave; chaque lecture.</p></li>
+          <li><h3>Lancez le diagnostic</h3><p>Choisissez l&rsquo;entit&eacute; juridique et lancez. Les donn&eacute;es lues servent &agrave; l&rsquo;ex&eacute;cution&nbsp;; seul le r&eacute;sultat est conserv&eacute;.</p></li>
+          <li><h3>Partagez le r&eacute;sultat</h3><p>Imprimez le rapport ou partagez-le avec le client derri&egrave;re sa propre connexion.</p></li>
+        </ol>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Espace de travail du consultant</span><span class="shot__env">Noms fictifs</span></div>
+          <a class="shot__img" href="../assets/planning/consultant-workspace.webp" hreflang="en"><img src="../assets/planning/consultant-workspace.webp" width="1800" height="1102" loading="lazy" alt="La page d&rsquo;un environnement client dans l&rsquo;espace de travail (application en anglais)&nbsp;: la connexion avec son &eacute;tat et les entit&eacute;s juridiques lisibles, le formulaire d&rsquo;ex&eacute;cution avec un commentaire et des seuils facultatifs, et le t&eacute;l&eacute;versement facultatif des param&egrave;tres que Dynamics 365 ne publie pas."></a>
+          <figcaption>Un environnement client dans l&rsquo;espace de travail. La soci&eacute;t&eacute;, la personne et l&rsquo;adresse sont fictives.</figcaption>
+        </figure>
+      </div>
+      <p class="small muted">Le client n&rsquo;a, au plus, qu&rsquo;un clic d&rsquo;administrateur &agrave; faire sur la page de consentement de Microsoft.</p>
+    </div>
+  </section>
+
+  <section class="section" id="report">
+    <div class="wrap narrow">
+      <h2>L&rsquo;exemple de rapport</h2>
+      <p>Le diagnostic complet de la soci&eacute;t&eacute; de d&eacute;monstration Contoso de Microsoft (USMF)&nbsp;: la phrase cl&eacute;, le r&eacute;sultat par domaine, chaque constat et chaque question class&eacute;s selon la valeur en jeu, avec champ, seuil et chemin de menu, et les contr&ocirc;les qui n&rsquo;ont pas pu s&rsquo;ex&eacute;cuter, avec la raison. Le rapport est en anglais.</p>
+      <p><a class="btn btn--secondary" href="../planning-sample-report.html" hreflang="en">Ouvrir l&rsquo;exemple de rapport (en anglais)</a></p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="not">
+    <div class="wrap narrow">
+      <h2>Ce que ce n&rsquo;est pas</h2>
+      <ul class="bullets bullets--never">
+        <li>Il n&rsquo;&eacute;crit rien dans Dynamics&nbsp;365 et n&rsquo;envoie rien aux fournisseurs ni aux clients.</li>
+        <li>Il ne remplace pas l&rsquo;optimisation de la planification (Planning Optimization)&nbsp;: il lit le param&eacute;trage de planification et les ordres planifi&eacute;s, et explique ce qui semble faux.</li>
+        <li>Il ne d&eacute;cide pas &agrave; la place du planificateur&nbsp;: une question peut &ecirc;tre voulue.</li>
+        <li>Il ne couvre pas l&rsquo;ordonnancement d&eacute;taill&eacute;, le kanban, le travail d&rsquo;entrep&ocirc;t ni la planification des coproduits.</li>
+      </ul>
+      <p class="small muted">Le risque de livraison, la vue des contraintes et l&rsquo;allocation par marge sont en d&eacute;veloppement et seront pr&eacute;sent&eacute;s sur des donn&eacute;es de d&eacute;monstration dans un aper&ccedil;u ult&eacute;rieur.</p>
+    </div>
+  </section>
+
+  <section class="section cta-band" id="access">
+    <div class="wrap center">
+      <h2>Consultants&nbsp;: demander un acc&egrave;s anticip&eacute;</h2>
+      <p>&Eacute;crivez-nous en indiquant votre soci&eacute;t&eacute; et le type de clients Dynamics&nbsp;365 que vous accompagnez. L&rsquo;acc&egrave;s anticip&eacute; s&rsquo;ouvre par &eacute;tapes.</p>
+      <div class="cta-row cta-row--center">
+        <a class="btn btn--primary" href="mailto:contact@neopiq.ai?subject=Neopiq%20Planning%20early%20access%20(consultant)">Demander un acc&egrave;s anticip&eacute;</a>
+        <a class="btn btn--ghost" href="../planning-sample-report.html" hreflang="en">Voir l&rsquo;exemple de rapport (en anglais)</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- @include:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <p class="site-footer__brand"><strong>Neopiq</strong> &ndash; ChatAdmin, l&rsquo;administration Microsoft par la conversation</p>
+        <p class="muted">G&eacute;rez votre informatique Microsoft par la conversation. ChatAdmin travaille avec vos propres droits Microsoft, pr&eacute;pare chaque modification et ne l&rsquo;effectue qu&rsquo;apr&egrave;s l&rsquo;approbation d&rsquo;une personne.</p>
+        <p class="small">
+          Neopiq GmbH &middot; c/o Ludwig Limbeck AG, Sinserstrasse 67, 6330 Cham, Suisse<br>
+          IDE CHE-345.914.300 &middot; non immatricul&eacute;e &agrave; la TVA<br>
+          <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> &middot;
+          <a href="tel:0041782236716">0041 78 223 6716</a> &middot;
+          <a href="https://www.linkedin.com/company/neopiq-ai/" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h2>ChatAdmin</h2>
+        <ul>
+          <li><a href="../fr/try.html">Commencer</a></li>
+          <li><a href="../fr/try.html#plans">Formules et tarifs</a></li>
+          <li><a href="../demo/" hreflang="en">Démo</a></li>
+          <li><a href="../fr/security.html">Sécurité</a></li>
+          <li><a href="../app.html?signin=1" hreflang="en">Se connecter</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Neopiq Planning</h2>
+        <ul>
+          <li><a href="../fr/planning.html">Planning (aperçu)</a></li>
+          <li><a href="../planning-sample-report.html" hreflang="en">Exemple de rapport</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Entreprise</h2>
+        <ul>
+          <li><a href="../fr/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Juridique</h2>
+        <ul>
+          <li><a href="../imprint.html" hreflang="en">Mentions légales</a></li>
+          <li><a href="../privacy.html" hreflang="en">Protection des données</a></li>
+          <li><a href="../terms.html" hreflang="en">Conditions d’abonnement</a></li>
+          <li><a href="../refund.html" hreflang="en">Remboursement</a></li>
+          <li><a href="../dpa.html" hreflang="en">Accord de traitement des données (DPA)</a></li>
+          <li><a href="../subprocessors.html" hreflang="en">Sous-traitants ultérieurs</a></li>
+          <li><a href="../service.html" hreflang="en">Description du service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <p class="small">
+        Les textes juridiques sont disponibles en anglais. La version anglaise fait foi.
+      </p>
+      <p class="small">
+        Microsoft, Microsoft Azure, Microsoft Entra, Microsoft 365, Microsoft Intune, Microsoft Defender,
+        Microsoft Copilot Studio, Microsoft Power Platform et Microsoft Dynamics 365 sont des marques du groupe Microsoft. La société Neopiq GmbH est
+        un éditeur de logiciels indépendant. Elle n’est ni affiliée à Microsoft, ni approuvée, ni sponsorisée par Microsoft.
+      </p>
+      <p class="small">&copy; 2026 Neopiq GmbH</p>
+    </div>
+  </div>
+</footer>
+<!-- @end -->
+</body>
+</html>

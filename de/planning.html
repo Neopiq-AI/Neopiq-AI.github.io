@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neopiq Planning (Vorschau) &ndash; Diagnose der Planungsstammdaten f&uuml;r Microsoft Dynamics 365</title>
+<meta name="description" content="Vorschau: eine nur lesende Diagnose der Planungsstammdaten und -parameter in Microsoft Dynamics 365 Supply Chain Management, für Beraterinnen und Berater. 79 Prüfungen in neun Bereichen; jeder Befund mit Feld, verwendetem Schwellenwert und dem Ort der Korrektur. Gezeigt auf den Contoso-Demodaten von Microsoft.">
+<link rel="canonical" href="https://neopiq.ai/de/planning.html">
+<!-- @include:alternates -->
+<link rel="alternate" hreflang="en" href="https://neopiq.ai/planning.html">
+<link rel="alternate" hreflang="de" href="https://neopiq.ai/de/planning.html">
+<link rel="alternate" hreflang="fr" href="https://neopiq.ai/fr/planning.html">
+<link rel="alternate" hreflang="x-default" href="https://neopiq.ai/planning.html">
+<!-- @end -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neopiq">
+<meta property="og:title" content="Neopiq Planning (Vorschau) &ndash; Diagnose der Planungsstammdaten f&uuml;r Microsoft Dynamics 365">
+<meta property="og:description" content="Vorschau: eine nur lesende Diagnose der Planungsstammdaten und -parameter in Microsoft Dynamics 365 Supply Chain Management, für Beraterinnen und Berater. 79 Prüfungen in neun Bereichen; jeder Befund mit Feld, verwendetem Schwellenwert und dem Ort der Korrektur. Gezeigt auf den Contoso-Demodaten von Microsoft.">
+<meta property="og:url" content="https://neopiq.ai/de/planning.html">
+<meta property="og:locale" content="de_CH">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<!-- @include:header -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../de/index.html">
+      <span class="brand__mark" aria-hidden="true">N</span>
+      <span class="brand__text">Neopiq<span class="brand__sub">Neopiq Planning &ndash; Vorschau</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Hauptnavigation">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle__box">
+      <label for="nav-toggle" class="nav-toggle"><span class="nav-toggle__icon" aria-hidden="true"></span><span class="nav-toggle__text">Men&uuml;</span></label>
+      <ul class="nav-list">
+        <li><a href="../demo/" hreflang="en">Demo</a></li>
+        <li><a href="../de/security.html">Sicherheit</a></li>
+        <li><a href="../de/try.html#plans">Preise</a></li>
+        <li><a href="../app.html?signin=1" hreflang="en">Anmelden</a></li>
+        <li><a href="../de/planning.html" aria-current="page">Planning (Vorschau)</a></li>
+      </ul>
+      <a class="btn btn--primary btn--small site-nav__open" href="../de/try.html" title="Plan wählen und kostenlos starten">Kostenlos starten</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Sprache"><a href="../planning.html" hreflang="en" lang="en" aria-label="English">EN</a><span aria-hidden="true">|</span><a href="../de/planning.html" hreflang="de" lang="de" aria-label="Deutsch" aria-current="true">DE</a><span aria-hidden="true">|</span><a href="../fr/planning.html" hreflang="fr" lang="fr" aria-label="Français">FR</a></nav>
+  </div>
+  <script src="../assets/js/wake.js" defer></script>
+</header>
+<!-- @end -->
+
+<main id="main">
+  <section class="hero planning-hero">
+    <div class="wrap">
+      <p class="eyebrow">Vorschau &middot; Neopiq Planning f&uuml;r Microsoft Dynamics&nbsp;365</p>
+      <h1>Diagnose der Planungsstammdaten f&uuml;r Microsoft Dynamics&nbsp;365</h1>
+      <p class="lead">Finden Sie, was in den Planungseinstellungen falsch ist, bevor der Plan scheitert. Eine nur lesende Diagnose der Planungsstammdaten und -parameter in Microsoft Dynamics&nbsp;365 Supply Chain Management, gemacht f&uuml;r Beraterinnen und Berater: 79 Pr&uuml;fungen in neun Bereichen; jeder Befund nach dem betroffenen Wert geordnet und erkl&auml;rt mit dem Feld, dem verwendeten Schwellenwert und dem Men&uuml;pfad zur Korrektur.</p>
+      <ul class="bullets bullets--large" aria-label="Kurz gesagt">
+        <li><strong>Nur lesend</strong> &ndash; in Dynamics&nbsp;365 wird nichts geschrieben.</li>
+        <li><strong>Ihre eigenen Dynamics-365-Rollen gelten</strong> &ndash; Sie melden sich beim Kunden an wie heute.</li>
+        <li><strong>H&ouml;chstens ein Klick f&uuml;r den Kunden</strong> &ndash; die Zustimmung einer Administratorin oder eines Administrators auf der Zustimmungsseite von Microsoft, wenn die Organisation des Kunden sie verlangt.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="mailto:contact@neopiq.ai?subject=Neopiq%20Planning%20early%20access%20(consultant)">Berater: fr&uuml;hen Zugang anfragen</a>
+        <a class="btn btn--ghost" href="../planning-sample-report.html" hreflang="en">Beispielbericht ansehen (Englisch)</a>
+      </div>
+      <p class="small muted planning-hero__status"><span class="status status--dev">Vorschau</span> &ndash; l&auml;uft heute auf den Contoso-Demodaten von Microsoft. Noch keine Registrierung: fr&uuml;her Zugang f&uuml;r Beraterinnen und Berater auf Anfrage.</p>
+    </div>
+  </section>
+
+  <section class="section" id="result">
+    <div class="wrap">
+      <h2>Eine Seite, die sagt, was zuerst zu korrigieren ist</h2>
+      <p class="lede">Die Diagnose liest die Planungseinstellungen einer juristischen Person und ordnet das Gefundene nach dem betroffenen Wert. Ein <strong>Befund</strong> ist falsch oder fehlt; eine <strong>Frage</strong> kann gewollt sein &ndash; die Planerin oder der Planer entscheidet.</p>
+      <figure class="shot">
+        <div class="shot__bar"><span class="shot__title">Diagnose der Planungsstammdaten</span><span class="shot__env">Contoso-Demofirma (USMF) &middot; Demodaten von Microsoft</span></div>
+        <a class="shot__img" href="../assets/planning/diagnosis-overview.webp" hreflang="en"><img src="../assets/planning/diagnosis-overview.webp" width="1800" height="1597" loading="lazy" alt="Die Diagnose der Contoso-Demofirma (Anwendung auf Englisch): 2 Befunde und 26 Fragen aus den 75 Pr&uuml;fungen, die auf diesen Daten liefen (79 insgesamt; die &uuml;brigen konnten nicht laufen oder gelten nicht f&uuml;r die Planungsoptimierung), eine Karte pro Bereich (Planungskonfiguration, Stammdaten, Lieferzeiten, Deckungseinstellungen, St&uuml;cklisten und Arbeitspl&auml;ne, Zustand des Plans) mit Anzahl und h&ouml;chstem betroffenem Wert."></a>
+        <figcaption>Das Ergebnis f&uuml;r die Contoso-Demofirma von Microsoft (USMF): die Kernaussage, dann eine Karte pro Bereich mit den ersten Eintr&auml;gen. Von den 79 Pr&uuml;fungen liefen auf diesen Daten 75; die &uuml;brigen konnten nicht laufen oder gelten nicht f&uuml;r die Planungsoptimierung. Die Anwendung ist heute auf Englisch.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="checks">
+    <div class="wrap">
+      <h2>Was gepr&uuml;ft wird: 79 Pr&uuml;fungen in neun Bereichen</h2>
+      <p class="lede">Jede Pr&uuml;fung ist eine einfache Regel. Einige Beispiele pro Bereich; die genannten Schwellenwerte sind die Vorgaben, und Sie k&ouml;nnen sie f&uuml;r einen Lauf &auml;ndern.</p>
+      <div class="grid grid--3 check-areas">
+        <div class="card">
+          <h3>Planungskonfiguration</h3>
+          <ul class="bullets bullets--read">
+            <li>Der Deckungszeitzaun ist k&uuml;rzer als die Lieferzeit des Artikels.</li>
+            <li>Der Aufl&ouml;sungs-, Kapazit&auml;ts- oder Aktionszeitzaun ist k&uuml;rzer als der Deckungszeitzaun.</li>
+            <li>Eine Deckungsgruppe mit Lieferzeiten in Arbeitstagen hat keinen Arbeitszeitkalender, oder der Kalender endet im Planungshorizont (26 Wochen).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Prognosereduzierung</h3>
+          <ul class="bullets bullets--read">
+            <li>Der Masterplan enth&auml;lt die Prognose, aber die Prognose wird nicht durch Kundenauftr&auml;ge reduziert.</li>
+            <li>Die Deckungsgruppe hat keinen Reduzierungsschl&uuml;ssel.</li>
+            <li>Es gibt eine Prognose f&uuml;r einen Artikel, der f&uuml;r den Verkauf gesperrt ist.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Deckungscodes</h3>
+          <ul class="bullets bullets--read">
+            <li>Ein Artikel mit Min./Max.-Deckung hat kein Maximum.</li>
+            <li>Manuelle Deckung bei einem Artikel mit Bedarf.</li>
+            <li>Ein Artikel mit Deckung pro Bedarf erh&auml;lt mehr als 3 geplante Auftr&auml;ge in einer Woche.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Bestellmengenregeln</h3>
+          <ul class="bullets bullets--read">
+            <li>Die Standard-Bestellmengen widersprechen sich, zum Beispiel ein Minimum &uuml;ber dem Maximum.</li>
+            <li>Die kleinste Bestellung ist gr&ouml;sser als der Bedarf des Artikels f&uuml;r 90 Tage.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Lieferzeiten</h3>
+          <ul class="bullets bullets--read">
+            <li>Ein Einkaufsartikel hat keine Einkaufslieferzeit.</li>
+            <li>Die Einkaufslieferzeit ist k&uuml;rzer oder l&auml;nger, als die Wareneing&auml;nge der letzten 180 Tage zeigen.</li>
+            <li>Die best&auml;tigten Termine eines Lieferanten halten nicht: 30&nbsp;% oder mehr der best&auml;tigten Positionen kommen mehr als 2 Tage zu sp&auml;t.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>St&uuml;cklisten- und Arbeitsplanversionen</h3>
+          <ul class="bullets bullets--read">
+            <li>Eine St&uuml;cklisten- oder Arbeitsplanversion endet im Planungshorizont.</li>
+            <li>Eine Komponente f&auml;llt im Horizont aus der St&uuml;ckliste.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Arbeitsgangpositionen</h3>
+          <ul class="bullets bullets--read">
+            <li>Ein Arbeitsgang hat keine Bearbeitungs- oder R&uuml;stzeit.</li>
+            <li>Ein Arbeitsgang hat keine Ressourcenanforderung.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Zustand des Plans</h3>
+          <ul class="bullets bullets--read">
+            <li>Geplante Auftr&auml;ge liegen in der Vergangenheit: Der Plan wurde nicht neu gerechnet.</li>
+            <li>Geplante Auftr&auml;ge liegen im Fixierungs- oder im Sperrzeitzaun.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Parameter, die sich widersprechen</h3>
+          <ul class="bullets bullets--read">
+            <li>Die positiven Tage reichen &uuml;ber den Deckungszeitzaun hinaus.</li>
+            <li>Eine Komponente plant weniger weit voraus, als ihr &uuml;bergeordneter Artikel braucht.</li>
+            <li>Eine Deckungsgruppe enth&auml;lt Artikel mit sehr unterschiedlichen Lieferzeiten.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="small muted">Die Pr&uuml;fungen verwenden den Wert, den Dynamics&nbsp;365 selbst anwendet: Masterplan, dann Artikeldeckung, dann Deckungsgruppe, dann die allgemeine Deckungsgruppe. Einstellungen, die Dynamics&nbsp;365 nicht f&uuml;r andere Anwendungen ver&ouml;ffentlicht, k&ouml;nnen aus vier Standardexporten der Datenverwaltung erg&auml;nzt werden, die die Beraterin oder der Berater hochl&auml;dt; die Diagnose startet nie einen Export in der Umgebung des Kunden. Ein eigener Pr&uuml;fsatz deckt Microsoft Dynamics&nbsp;365 Business Central ab.</p>
+    </div>
+  </section>
+
+  <section class="section" id="finding">
+    <div class="wrap">
+      <h2>Jeder Befund erkl&auml;rt sich selbst</h2>
+      <div class="split">
+        <ul class="bullets">
+          <li><strong>Der betroffene Wert</strong>, damit die Liste dort beginnt, wo es z&auml;hlt.</li>
+          <li><strong>Das Dynamics-365-Feld und der gelesene Wert</strong>, damit jede Person es nachpr&uuml;fen kann.</li>
+          <li><strong>Der verwendete Schwellenwert</strong>, mit Namen, Vorgabe und Bereich.</li>
+          <li><strong>Der Men&uuml;pfad zur Korrektur</strong> in Dynamics&nbsp;365.</li>
+          <li><strong>&laquo;Nicht gepr&uuml;ft&raquo; mit dem Grund</strong>, wenn Daten f&uuml;r eine Pr&uuml;fung fehlen &ndash; nie ein stilles Bestehen.</li>
+        </ul>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Befunde nach betroffenem Wert</span><span class="shot__env">Contoso-Demodaten</span></div>
+          <a class="shot__img" href="../assets/planning/diagnosis-findings.webp" hreflang="en"><img src="../assets/planning/diagnosis-findings.webp" width="1800" height="1011" loading="lazy" alt="Die geordnete Befundtabelle (Anwendung auf Englisch): pro Artikel oder Einstellung das Gefundene, das Dynamics-365-Feld und der gelesene Wert, der verwendete Schwellenwert, der Ort der Korrektur in Dynamics 365 und der betroffene Wert."></a>
+          <figcaption>Drei Zeilen der geordneten Liste f&uuml;r die Contoso-Demofirma.</figcaption>
+        </figure>
+      </div>
+      <div class="split split--reverse">
+        <div>
+          <h3>Schwellenwerte, die Sie sehen und &auml;ndern k&ouml;nnen</h3>
+          <p>Keine versteckten Konstanten: Jeder Schwellenwert einer Pr&uuml;fung ist eine benannte Einstellung mit Vorgabe und zul&auml;ssigem Bereich. &Auml;ndern Sie einen Wert f&uuml;r einen Lauf, und der Bericht nennt die Werte, die dieser Lauf verwendet hat.</p>
+        </div>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Schwellenwerte f&uuml;r diesen Lauf</span><span class="shot__env">Contoso-Demodaten</span></div>
+          <a class="shot__img" href="../assets/planning/diagnosis-setrun.webp" hreflang="en"><img src="../assets/planning/diagnosis-setrun.webp" width="1800" height="956" loading="lazy" alt="Das Formular f&uuml;r die Schwellenwerte eines Laufs (Anwendung auf Englisch): jeder benannte Schwellenwert mit Wert, Bedeutung, Wert des Servers und zul&auml;ssigem Bereich."></a>
+          <figcaption>Jeder Schwellenwert mit Bedeutung, Vorgabe und Bereich.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="how">
+    <div class="wrap">
+      <h2>So funktioniert es mit fr&uuml;hem Zugang</h2>
+      <p class="lede">Mit fr&uuml;hem Zugang arbeiten Beraterinnen und Berater so:</p>
+      <div class="split">
+        <ol class="stages">
+          <li><h3>Mit dem eigenen Microsoft-Konto anmelden</h3><p>Die erste Person Ihrer Firma erstellt den Arbeitsbereich; Kolleginnen und Kollegen fragen den Beitritt an.</p></li>
+          <li><h3>Die Umgebung eines Kunden hinzuf&uuml;gen</h3><p>F&uuml;gen Sie die Finance-and-Operations-Umgebung des Kunden hinzu und melden Sie sich beim Kunden an wie heute. Ihre eigenen Dynamics-365-Rollen gelten f&uuml;r jedes Lesen.</p></li>
+          <li><h3>Die Diagnose starten</h3><p>W&auml;hlen Sie die juristische Person und starten Sie. Die gelesenen Daten dienen dem Lauf; aufbewahrt wird nur das Ergebnis.</p></li>
+          <li><h3>Das Ergebnis teilen</h3><p>Drucken Sie den Bericht, oder teilen Sie ihn mit dem Kunden hinter dessen eigener Anmeldung.</p></li>
+        </ol>
+        <figure class="shot">
+          <div class="shot__bar"><span class="shot__title">Arbeitsbereich f&uuml;r Berater</span><span class="shot__env">Namen zur Illustration</span></div>
+          <a class="shot__img" href="../assets/planning/consultant-workspace.webp" hreflang="en"><img src="../assets/planning/consultant-workspace.webp" width="1800" height="1102" loading="lazy" alt="Die Seite einer Kundenumgebung im Arbeitsbereich (Anwendung auf Englisch): die Verbindung mit Status und den lesbaren juristischen Personen, das Formular f&uuml;r den Lauf mit optionalem Kommentar und Schwellenwerten und der optionale Upload der Einstellungen, die Dynamics 365 nicht ver&ouml;ffentlicht."></a>
+          <figcaption>Eine Kundenumgebung im Arbeitsbereich. Firma, Person und Adresse sind Illustrationen.</figcaption>
+        </figure>
+      </div>
+      <p class="small muted">Der Kunde tut nichts weiter als h&ouml;chstens einen Klick einer Administratorin oder eines Administrators auf der Zustimmungsseite von Microsoft.</p>
+    </div>
+  </section>
+
+  <section class="section" id="report">
+    <div class="wrap narrow">
+      <h2>Der Beispielbericht</h2>
+      <p>Die vollst&auml;ndige Diagnose der Contoso-Demofirma von Microsoft (USMF): die Kernaussage, das Ergebnis pro Bereich, jeder Befund und jede Frage nach dem betroffenen Wert geordnet, mit Feld, Schwellenwert und Men&uuml;pfad, und die Pr&uuml;fungen, die nicht laufen konnten, mit dem Grund. Der Bericht ist auf Englisch.</p>
+      <p><a class="btn btn--secondary" href="../planning-sample-report.html" hreflang="en">Beispielbericht &ouml;ffnen (Englisch)</a></p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="not">
+    <div class="wrap narrow">
+      <h2>Was es nicht ist</h2>
+      <ul class="bullets bullets--never">
+        <li>Es schreibt nichts in Dynamics&nbsp;365 und sendet nichts an Lieferanten oder Kunden.</li>
+        <li>Es ersetzt die Planungsoptimierung (Planning Optimization) nicht: Es liest die Planungseinstellungen und die geplanten Auftr&auml;ge und erkl&auml;rt, was falsch aussieht.</li>
+        <li>Es entscheidet nicht f&uuml;r die Planung: Eine Frage kann gewollt sein.</li>
+        <li>Es deckt keine Feinplanung, kein Kanban, keine Lagerarbeit und keine Kuppelproduktplanung ab.</li>
+      </ul>
+      <p class="small muted">Lieferrisiko, Engpassansicht und Margenzuteilung sind in Entwicklung und werden in einer sp&auml;teren Vorschau auf Demodaten gezeigt.</p>
+    </div>
+  </section>
+
+  <section class="section cta-band" id="access">
+    <div class="wrap center">
+      <h2>Beraterinnen und Berater: fr&uuml;hen Zugang anfragen</h2>
+      <p>Schreiben Sie uns mit Ihrer Firma und der Art von Dynamics-365-Kunden, die Sie betreuen. Der fr&uuml;he Zugang &ouml;ffnet schrittweise.</p>
+      <div class="cta-row cta-row--center">
+        <a class="btn btn--primary" href="mailto:contact@neopiq.ai?subject=Neopiq%20Planning%20early%20access%20(consultant)">Fr&uuml;hen Zugang anfragen</a>
+        <a class="btn btn--ghost" href="../planning-sample-report.html" hreflang="en">Beispielbericht ansehen (Englisch)</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- @include:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <p class="site-footer__brand"><strong>Neopiq</strong> &ndash; ChatAdmin, Microsoft-Administration im Dialog</p>
+        <p class="muted">Erledigen Sie Ihre Microsoft-IT im Gespr&auml;ch. ChatAdmin arbeitet mit Ihren eigenen Microsoft-Rechten, bereitet jede &Auml;nderung vor und f&uuml;hrt sie erst aus, wenn ein Mensch sie freigibt.</p>
+        <p class="small">
+          Neopiq GmbH &middot; c/o Ludwig Limbeck AG, Sinserstrasse 67, 6330 Cham, Schweiz<br>
+          UID CHE-345.914.300 &middot; nicht f&uuml;r die Mehrwertsteuer registriert<br>
+          <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> &middot;
+          <a href="tel:0041782236716">0041 78 223 6716</a> &middot;
+          <a href="https://www.linkedin.com/company/neopiq-ai/" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h2>ChatAdmin</h2>
+        <ul>
+          <li><a href="../de/try.html">Jetzt starten</a></li>
+          <li><a href="../de/try.html#plans">Pläne und Preise</a></li>
+          <li><a href="../demo/" hreflang="en">Demo</a></li>
+          <li><a href="../de/security.html">Sicherheit</a></li>
+          <li><a href="../app.html?signin=1" hreflang="en">Anmelden</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Neopiq Planning</h2>
+        <ul>
+          <li><a href="../de/planning.html">Planning (Vorschau)</a></li>
+          <li><a href="../planning-sample-report.html" hreflang="en">Beispielbericht</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Unternehmen</h2>
+        <ul>
+          <li><a href="../de/contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="../imprint.html" hreflang="en">Impressum</a></li>
+          <li><a href="../privacy.html" hreflang="en">Datenschutz</a></li>
+          <li><a href="../terms.html" hreflang="en">Abonnementbedingungen</a></li>
+          <li><a href="../refund.html" hreflang="en">Rückerstattung</a></li>
+          <li><a href="../dpa.html" hreflang="en">Auftragsverarbeitung (DPA)</a></li>
+          <li><a href="../subprocessors.html" hreflang="en">Unterauftragsverarbeiter</a></li>
+          <li><a href="../service.html" hreflang="en">Leistungsbeschreibung</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <p class="small">
+        Die Rechtstexte gibt es auf Englisch. Rechtlich verbindlich ist die englische Fassung.
+      </p>
+      <p class="small">
+        Microsoft, Microsoft Azure, Microsoft Entra, Microsoft 365, Microsoft Intune, Microsoft Defender,
+        Microsoft Copilot Studio, Microsoft Power Platform und Microsoft Dynamics 365 sind Marken der Microsoft-Unternehmensgruppe. Die Neopiq GmbH ist
+        ein unabh&auml;ngiger Softwareanbieter und ist mit Microsoft weder verbunden noch von Microsoft unterst&uuml;tzt, empfohlen oder gesponsert.
+      </p>
+      <p class="small">&copy; 2026 Neopiq GmbH</p>
+    </div>
+  </div>
+</footer>
+<!-- @end -->
+</body>
+</html>
