@@ -62,6 +62,40 @@
     });
   }
 
+  /* The scroll keys on the request list (added 2026-12-23, the review of PR 96). When the list beside the conversation
+     is at its end in the key's direction, the browser normally passes PageDown, End or an arrow key on to the page. At
+     some window widths, zoom levels and display scalings the list stops less than one screen pixel short of its end;
+     the browser then keeps trying to move the list and the page never moves. So: when the list is within 1.5 pixels
+     of its end (1.5 screen pixels when zoomed out) and the page has not moved 120 ms after the key, the page moves as
+     the browser would have moved it (seven eighths of the window per page key, 40 pixels per arrow, End and Home to the
+     end and the top; smooth unless the visitor asks for reduced motion, site.css). Wherever the browser passes the key
+     on itself, nothing here acts. A list with room, a key with Shift, Ctrl, Alt or Meta, a key in the text box and the
+     one-column layout (the list is part of the page) are left to the browser. */
+  var side = document.querySelector('.demo-side');
+  var KEY_DIR = { PageDown: 1, End: 1, ArrowDown: 1, PageUp: -1, Home: -1, ArrowUp: -1 };
+  if (side) {
+    side.addEventListener('keydown', function (ev) {
+      var dir = KEY_DIR[ev.key];
+      if (!dir || ev.defaultPrevented || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+      var t = ev.target;
+      if (t && t.closest && t.closest('input, textarea, select, [contenteditable]')) return;
+      var oy = window.getComputedStyle(side).overflowY;
+      if (oy !== 'auto' && oy !== 'scroll') return;
+      var slack = 1.5 * Math.max(1, 1 / (window.devicePixelRatio || 1));
+      var room = dir > 0 ? side.scrollHeight - side.clientHeight - side.scrollTop : side.scrollTop;
+      if (room > slack) return;
+      var root = document.scrollingElement || document.documentElement;
+      var y0 = window.scrollY;
+      var step = ev.key.indexOf('Arrow') === 0 ? 40 : Math.round(root.clientHeight * 0.875);
+      var target = ev.key === 'End' ? root.scrollHeight : (ev.key === 'Home' ? 0 : y0 + dir * step);
+      window.setTimeout(function () {
+        if (Math.abs(window.scrollY - y0) > 0.5) return;
+        side.scrollTop = dir > 0 ? side.scrollHeight : 0;
+        window.scrollTo(0, target);
+      }, 120);
+    });
+  }
+
   /* deep links: demo/#joiner, #leaver, #licences, #roles, #folder, #azure, #powerplatform, #copilot; #mailbox (the
      shared-mailbox request until 2026-12-03 - mailboxes are read only in ChatAdmin) plays the folder request instead */
   var ALIAS = { mailbox: 'folder' };
