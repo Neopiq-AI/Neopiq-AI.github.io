@@ -124,7 +124,7 @@ Microsoft Marketplace is the preferred way to buy Standard and MSP; buying direc
 Source: https://neopiq.ai/planning.html. A preview: it runs today on Microsoft's Contoso demo data; it is not open for sign-up yet, and consultants can ask for early access at contact@neopiq.ai.
 
 - What it is: a read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, made for consultants. Nothing is written to Microsoft Dynamics 365.
-- 79 checks in nine areas: planning configuration (time fences, calendars), forecast reduction, coverage codes, order quantity rules, lead times, BOM and route versions, route operations, plan health, and parameters that contradict each other. A separate check set covers Microsoft Dynamics 365 Business Central.
+- 79 checks in six areas: planning configuration, master data, lead times, coverage settings, bills of materials and routes, and plan health. Examples by topic: time fences and calendars, forecast reduction, coverage codes, order quantity rules, lead times, BOM and route versions, route operations, plan health, and parameters that contradict each other. A separate check set covers Microsoft Dynamics 365 Business Central.
 - Each finding is ranked by the value at stake and names the field, the value read, the threshold used and the menu path to fix it; a check that cannot run says "not checked" with the reason. Every threshold is a named setting with a default and a range, and can be changed for one run.
 - Sample report on Microsoft's Contoso demo company (USMF): https://neopiq.ai/planning-sample-report.html
 - Delivery risk, the constraint view and margin allocation are in development, shown on demo data in a later preview.

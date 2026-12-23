@@ -737,10 +737,13 @@ button.btn { font: inherit; font-weight: 600; }
 .trust-steps li { margin: 0; display: inline-flex; align-items: center; gap: .35rem; }
 .trust-steps li + li::before { content: "\2192"; color: var(--text-muted); margin-right: .15rem; }
 .trust-steps__name { font-weight: 600; }
-/* the compact frame on the homepage: the product in a window; natural height on a phone, a scrolling window above */
+/* the compact frame on the homepage: the product in a window; natural height on a phone, a scrolling window above.
+   No overscroll-behavior: contain here (removed 2026-12-23): the window is up to 44rem high and fills a laptop screen,
+   so with "contain" a mouse wheel or a finger over it stopped dead at the end of the conversation and the rest of the
+   page could not be reached from there. At either end of the conversation the page scrolls on, as in any browser. */
 @media (min-width: 40rem) {
   .demo-frame--compact .demo-frame__body {
-    max-height: 44rem; overflow-y: auto; overscroll-behavior: contain; padding-bottom: 3.5rem;
+    max-height: 44rem; overflow-y: auto; padding-bottom: 3.5rem;
     scrollbar-gutter: stable; scrollbar-width: thin;
     -webkit-mask-image: linear-gradient(#000 calc(100% - 3rem), transparent); mask-image: linear-gradient(#000 calc(100% - 3rem), transparent);
   }
@@ -949,7 +952,7 @@ button.btn { font: inherit; font-weight: 600; }
 
 /* ==== PLANWEB1 (2026-12-22): planning.html, the Neopiq Planning preview, and planning-sample-report.html - framed app
    screenshots (light-theme images on a framed surface, so they read in both schemes), a two-column text + image split
-   that stacks on a phone, the nine-area card grid and the sample report's tables. Existing tokens only; nothing above
+   that stacks on a phone, the nine-card grid of example checks and the sample report's tables. Existing tokens only; nothing above
    this block is edited. ==== */
 .planning-hero__status { margin-top: var(--s-4); display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .shot { margin: var(--s-5) 0 0; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); box-shadow: var(--shadow); overflow: hidden; }
