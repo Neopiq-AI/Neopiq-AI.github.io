@@ -70,14 +70,22 @@
      the browser would have moved it (seven eighths of the window per page key, 40 pixels per arrow, End and Home to the
      end and the top; smooth unless the visitor asks for reduced motion, site.css). Wherever the browser passes the key
      on itself, nothing here acts. A list with room, a key with Shift, Ctrl, Alt or Meta, a key in the text box and the
-     one-column layout (the list is part of the page) are left to the browser. */
+     one-column layout (the list is part of the page) are left to the browser.
+     The same after a mouse press or a tap on a part of the list that cannot take the focus, such as its heading (the
+     second review of PR 96): the focus stays on the page body, but the browser scrolls the list that was pressed. So a
+     key on the body counts as a key in the list while the last press was inside the list. There the space bar scrolls
+     one page down as well (on a request it presses the button, and nothing here acts). */
   var side = document.querySelector('.demo-side');
   var KEY_DIR = { PageDown: 1, End: 1, ArrowDown: 1, PageUp: -1, Home: -1, ArrowUp: -1 };
+  var pressedInSide = false;
   if (side) {
-    side.addEventListener('keydown', function (ev) {
-      var dir = KEY_DIR[ev.key];
-      if (!dir || ev.defaultPrevented || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    document.addEventListener('mousedown', function (ev) { pressedInSide = side.contains(ev.target); }, true);
+    document.addEventListener('keydown', function (ev) {
       var t = ev.target;
+      var onBody = t === document.body || t === document.documentElement;
+      if (onBody ? !pressedInSide : !side.contains(t)) return;
+      var dir = KEY_DIR[ev.key] || (onBody && ev.key === ' ' ? 1 : 0);
+      if (!dir || ev.defaultPrevented || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
       if (t && t.closest && t.closest('input, textarea, select, [contenteditable]')) return;
       var oy = window.getComputedStyle(side).overflowY;
       if (oy !== 'auto' && oy !== 'scroll') return;
