@@ -627,7 +627,11 @@ td .status { white-space: nowrap; }
 .band-sample p { margin: 0; }
 .band-sample strong { color: var(--text); }
 .demo-layout { display: grid; gap: var(--s-5); grid-template-columns: 1fr; align-items: start; }
-@media (min-width: 62rem) { .demo-layout { grid-template-columns: 19rem 1fr; } .demo-side { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; overscroll-behavior: contain; } }
+/* the request list beside the conversation: sticky and as high as the window, with its own scrollbar when the list is longer.
+   No overscroll-behavior: contain here (removed 2026-12-23): the pointer rests on this column after a request is chosen,
+   and with "contain" a mouse wheel or a finger there did not move the page at all once the list was at its end.
+   At either end of the list the page scrolls on, as in any browser. */
+@media (min-width: 62rem) { .demo-layout { grid-template-columns: 19rem 1fr; } .demo-side { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; } }
 @media (min-width: 64rem) { .demo-side { top: 5.25rem; max-height: calc(100vh - 6.25rem); } }
 .demo-side .card { padding: 1.1rem 1.2rem; }
 .demo-scenarios { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .5rem; }
