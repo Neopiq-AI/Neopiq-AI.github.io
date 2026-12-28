@@ -53,7 +53,7 @@
         </ol>
       </nav>
       <h1>Sub-processors</h1>
-      <p class="lead">Microsoft Azure and Microsoft Exchange Online for hosting and e-mail, Anthropic for the language model.</p>
+      <p class="lead">Microsoft Azure and Microsoft Exchange Online for hosting and e-mail, Anthropic for the language model. A run of the free Neopiq Planning diagnosis uses no language model.</p>
     </div>
   </section>
 
@@ -71,6 +71,20 @@
 </table>
 </div>
 <p>Not sub-processors: Paddle.com (United Kingdom) sells online subscriptions as our reseller and merchant of record and is an independent controller. bexio AG (Switzerland) is our accounting software for the invoices of plans agreed by contract; it receives our own billing records, no customer data. The systems an organisation connects in the Enterprise plan (its ServiceNow instance, its Jira Cloud site, its Okta org, its HR system) are its own, not our sub-processors. An AI assistant that an organisation connects to ChatAdmin is the organisation's own choice, not our sub-processor. GitHub hosts this website, our source code and our internal records and runs a daily health check of public addresses; it receives no customer data.</p>
+<h2 id="planning">Neopiq Planning: the free diagnosis for Microsoft Dynamics 365</h2>
+<p>These companies process personal data for the Planning Master Data Diagnosis of Neopiq Planning, under the Neopiq Planning Data Processing Agreement (<a href="planning-dpa.html">neopiq.ai/planning-dpa.html</a>). The diagnosis itself uses no language model: a run never sends the data it reads from Microsoft Dynamics 365 or its result to a language model. AI model providers are used for two purposes only: sorting messages to contact@neopiq.ai, and our software agents that operate the diagnosis and handle a support request or an incident, limited to what that case needs. The table names the AI model provider in use today; we change it by updating this list. We announce an addition or replacement at least 15 days in advance in the diagnosis and on this page; the organisation that owns the Dynamics 365 environment, or its consultant for it, may object as clause 5 of that agreement says. Last changed: 28 December 2026.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th scope="col">Sub-processor</th><th scope="col">What it does</th><th scope="col">Data</th><th scope="col">Location</th><th scope="col">Safeguard</th></tr></thead>
+<tbody>
+<tr><td>Microsoft (Azure)</td><td>hosting, storage, security scanning of the storage (Microsoft Defender for Storage) and logs of the diagnosis</td><td>everything the diagnosis keeps: the results of its runs and the records of the environments and workspaces (the data read from Dynamics 365 is processed in memory during a run and not stored)</td><td>Switzerland (Switzerland North); support access from other countries possible</td><td>storage in Switzerland; Microsoft's data protection addendum with the EU standard contractual clauses; Microsoft is certified under the Swiss-U.S. Data Privacy Framework</td></tr>
+<tr><td>Microsoft (Microsoft Entra ID)</td><td>the sign-in through Neopiq's application "Neopiq Planning"</td><td>the sign-in of the people who use the diagnosis</td><td>a global Microsoft service; directory data kept in Europe (Microsoft's EU Data Boundary)</td><td>Microsoft's data protection addendum with the EU standard contractual clauses; Microsoft is certified under the Swiss-U.S. Data Privacy Framework</td></tr>
+<tr><td>Microsoft (Exchange Online)</td><td>our contact e-mail</td><td>what you write to us</td><td>Switzerland (Exchange Online storage); mail filtering (Exchange Online Protection) in the European Union / EFTA</td><td>Microsoft's data protection addendum</td></tr>
+<tr><td>AI model provider in use today: Anthropic (contracting party Anthropic Ireland, Limited; processing by Anthropic, PBC and its sub-processors)</td><td>the AI model (Claude), for two purposes: our mail assistant sorts messages to contact@neopiq.ai that simple rules cannot sort; our software agents operate the diagnosis and handle a support request or an incident, under our own account with the provider</td><td>such a message, without its attachments (only their file names); for a support request or an incident, only the records and logs of the diagnosis that the case needs; never as part of a run</td><td>United States</td><td>EU standard contractual clauses with the Swiss addendum and the UK Addendum; no training on this content. Deleted within 30 days; content flagged under Anthropic's Usage Policy kept up to 2 years and its safety classification scores up to 7 years. Our short summary of a message and any reply drafted for our staff are deleted within 48 hours. Anthropic's sub-processors: trust.anthropic.com/subprocessors</td></tr>
+</tbody>
+</table>
+</div>
+<p>Dynamics 365 and the Microsoft Entra tenant of the organisation that owns the environment are that organisation's own systems, not our sub-processors.</p>
 <!-- EU-REP 2026-11-30: the art. 27 representatives' current addresses for customers (Neopiq as processor, art. 27
      GDPR / UK GDPR). Information, not a clause of the DPA (no DPA version change); the DPA links this page in clauses
      5.2 and Annex 3. Keep in step with privacy.html#representatives. Since 2026-12-09 the postal
@@ -78,7 +92,7 @@
      us to use when giving our details to controllers for whom Neopiq acts. Not a sub-processor: the "Last changed" date above
      is the date of the sub-processor list and stays. -->
 <h2 id="representatives">Our representatives in the UK and the EU</h2>
-<p>Neopiq GmbH is established in Switzerland. Its representatives under Article 27 of the GDPR and of the UK GDPR can be contacted, by customers as controllers and by the people whose data ChatAdmin processes, about any matter relating to our processing of personal data. They pass every message to Neopiq GmbH; we answer it ourselves.</p>
+<p>Neopiq GmbH is established in Switzerland. Its representatives under Article 27 of the GDPR and of the UK GDPR can be contacted, by customers as controllers and by the people whose data ChatAdmin or the Neopiq Planning diagnosis processes, about any matter relating to our processing of personal data. They pass every message to Neopiq GmbH; we answer it ourselves.</p>
 <div class="table-scroll">
 <table>
 <thead><tr><th scope="col">For</th><th scope="col">Representative</th><th scope="col">Postal address</th><th scope="col">E-mail</th><th scope="col">Since</th></tr></thead>
@@ -102,6 +116,7 @@
         <li><a href="service.html">Service Description</a> &mdash; what ChatAdmin does and reads, and what it does not do</li>
         <li><a href="regions.html">Where ChatAdmin is offered</a> &mdash; the countries ChatAdmin is offered in</li>
         <li><a href="data-formats.html">Export formats</a> &mdash; the formats of ChatAdmin&rsquo;s data exports</li>
+        <li><a href="planning-dpa.html">Neopiq Planning Data Processing Agreement</a> &mdash; the free Dynamics 365 diagnosis, with its <a href="planning-terms.html">terms of use</a></li>
         <li><a href="privacy.html">Privacy policy</a> &mdash; this website, correspondence and ChatAdmin</li>
         <li><a href="imprint.html">Imprint</a> &mdash; who operates this site</li>
       </ul>
@@ -157,6 +172,8 @@
           <li><a href="dpa.html">DPA</a></li>
           <li><a href="subprocessors.html">Sub-processors</a></li>
           <li><a href="service.html">Service Description</a></li>
+          <li><a href="planning-terms.html">Planning Terms</a></li>
+          <li><a href="planning-dpa.html">Planning DPA</a></li>
         </ul>
       </div>
     </div>

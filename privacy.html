@@ -61,14 +61,18 @@
         you open it, with a request that carries no cookie and no identifier. Unless you send the
         feedback form, the only personal data processed when you visit is the server-log record that any web
         server keeps when it serves a page. This notice covers the website, the free check and correspondence
-        with us, and, in a section of its own, <a href="#admin-agent">ChatAdmin</a>: the product
-        that &ldquo;Open ChatAdmin&rdquo; leads to, which you sign in to with Microsoft.
+        with us, and, in sections of their own, <a href="#admin-agent">ChatAdmin</a>: the product
+        that &ldquo;Open ChatAdmin&rdquo; leads to, which you sign in to with Microsoft, and the free
+        <a href="#planning">Neopiq Planning diagnosis</a> of Microsoft Dynamics 365.
       </p>
       <div class="callout" id="interim">
         <p>
-          This notice covers this website, correspondence with us and ChatAdmin. For the data ChatAdmin
-          processes on behalf of its customers, our customers are responsible; that processing is
-          governed by our ChatAdmin Data Processing Agreement (<a href="dpa.html">neopiq.ai/dpa.html</a>).
+          This notice covers this website, correspondence with us, ChatAdmin and the Neopiq Planning
+          diagnosis. For the data ChatAdmin processes on behalf of its customers, our customers are
+          responsible; that processing is governed by our ChatAdmin Data Processing Agreement
+          (<a href="dpa.html">neopiq.ai/dpa.html</a>). For the Dynamics 365 data the Neopiq Planning
+          diagnosis processes, the organisation that owns the environment is responsible, under the Neopiq
+          Planning Data Processing Agreement (<a href="planning-dpa.html">neopiq.ai/planning-dpa.html</a>).
           About the website itself: apart from the free check, which runs entirely in your browser and
           uploads nothing, every page with a sign-in action sends one request without cookie or
           identifier to start the ChatAdmin service, the page that opens ChatAdmin asks the service
@@ -84,7 +88,7 @@
 
       <h2 id="summary">The short version</h2>
       <ul class="yesno yesno--out">
-        <li>No cookies on this website, and no consent banner because there is nothing to consent to. (ChatAdmin sets one session cookie when you sign in; see <a href="#admin-agent">ChatAdmin</a>.)</li>
+        <li>No cookies on this website, and no consent banner because there is nothing to consent to. (ChatAdmin sets one session cookie when you sign in; see <a href="#admin-agent">ChatAdmin</a>. The Neopiq Planning diagnosis sets a session cookie when you sign in and a short-lived cookie during the sign-in; see <a href="#planning">Neopiq Planning</a>.)</li>
         <li>No analytics, no tag manager, no tracking pixel, no advertising, no A/B testing.</li>
         <li>No fonts, scripts, images, maps or embeds loaded from other servers. Pages with a sign-in action send one request, without cookie or identifier, to the ChatAdmin service so that it is ready when you open it.</li>
         <li>No newsletter, no account, no login, no payment on this website; the one form is the feedback form, which sends only what you type into it, when you press Send (see <a href="#feedback-form">the feedback form</a>); where the site offers the ask page, it sends a question or a questionnaire only when you press Ask (see <a href="#ask-page">the ask page</a>).</li>
@@ -357,7 +361,11 @@
         <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> that Neopiq&rsquo;s mail assistant sends to
         Anthropic (see <a href="#writing-to-us">if you write to us</a>), and to the questions and files sent from the ask page where the site offers it (see <a href="#ask-page">the ask page</a>). <strong>Paddle</strong> (United Kingdom) receives
         what is listed under <a href="#chatadmin-payment">Payments</a>; Switzerland recognises the
-        United Kingdom as providing adequate protection. A copy of these safeguards can be requested at
+        United Kingdom as providing adequate protection. The <a href="#planning">Neopiq Planning
+        diagnosis</a> runs and keeps its records in Microsoft Azure in Switzerland North, with the same
+        Microsoft safeguards for support access from other countries; its sign-in uses Microsoft Entra ID,
+        a global Microsoft service that keeps directory data in Europe (Microsoft&rsquo;s EU Data
+        Boundary), under the same addendum. A run of the diagnosis sends nothing to an AI model; an AI model provider listed on our <a href="subprocessors.html#planning">sub-processors page</a> processes data of the diagnosis only for two purposes: sorting a message to contact@neopiq.ai, and Neopiq&rsquo;s software agents handling a support request or an incident (see <a href="#planning">Neopiq Planning</a>), under the EU standard contractual clauses with the Swiss addendum and the UK Addendum. A copy of these safeguards can be requested at
         <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a>.
       </p>
 
@@ -1112,6 +1120,87 @@
         lit. b).
       </p>
 
+      <h2 id="planning">Neopiq Planning: the free Dynamics 365 diagnosis</h2>
+      <p>
+        Where Neopiq offers it, the Planning Master Data Diagnosis of Neopiq Planning lets
+        consultants, and companies for themselves, run a read-only diagnosis of the planning master
+        data of a Dynamics 365 Finance &amp; Operations environment. It is a separate service from this
+        website and from ChatAdmin, runs in Neopiq&rsquo;s Microsoft Azure in the Switzerland North
+        region, and the diagnosis itself uses <strong>no language model</strong>: a run never sends the
+        data it reads from Dynamics 365 or its result to a language model. The AI model providers listed
+        on our <a href="subprocessors.html#planning">sub-processors page</a> are used for two purposes
+        only: sorting a message you write to contact@neopiq.ai (see <a href="#mail-assistant">automatic
+        sorting and replies</a>), and Neopiq&rsquo;s software agents that operate the diagnosis and handle a
+        support request or an incident. They may not train models on the data, receive only what the
+        case needs, process it under an adequacy decision or standard contractual clauses with the Swiss
+        and UK addenda where they are outside Switzerland and the EEA, and delete it as their terms allow;
+        we announce a new or replaced provider at least 15 days in advance in the diagnosis and on that
+        page. Its
+        <a href="planning-terms.html">terms of use</a> and its
+        <a href="planning-dpa.html">data processing agreement</a> say the rest.
+      </p>
+      <ul>
+        <li>
+          <strong>Signing in.</strong> You sign in with a Microsoft work account of your own
+          organisation. The diagnosis learns your name, your sign-in name, your tenant id and
+          Microsoft&rsquo;s internal identifier for your account, and keeps the last two in your
+          workspace records only as SHA-256 hashes. Your session is held in the service&rsquo;s memory only, behind a cookie
+          (<code>__Host-np-consult</code>) with a random identifier, for at most twelve hours. During a
+          sign-in, before the session exists, a second cookie (<code>__Host-np-consult-pre</code>) carries the
+          pending sign-in&rsquo;s state, signed by the service, for at most 30 minutes.
+        </li>
+        <li>
+          <strong>Your workspace records (Neopiq is controller).</strong> Your name and sign-in name,
+          the kind of workspace, the role and firm name you declare, optional links to a Microsoft Learn
+          transcript or a partner listing (stored, not fetched or checked), your role and status in the
+          workspace, the terms version you accepted and when, and the workspace&rsquo;s own activity
+          records. Purpose: running the workspace, showing who prepared a report and preventing abuse.
+          Legal basis: performance of the contract with your organisation and our legitimate interest in
+          a secure service (GDPR art. 6(1)(b) and (f); FADP art. 31 para. 1 and para. 2 lit. a). Kept
+          until an admin removes you or deletes the workspace, or the diagnosis ends; the
+          workspace&rsquo;s own activity records at most one year. Usage counters for the usage limits
+          hold counts per hashed tenant and hashed environment address only and are deleted at the storage
+          platform&rsquo;s first clean-up run more than 366 days after their last change. Deleted data, and the earlier content of a changed record, stays in
+          the storage platform&rsquo;s recovery point for at most 29 days (15 days for data written more
+          than 14 days before the deletion or change), plus the wait for the platform&rsquo;s next clean-up
+          run, and is then gone for good (<a href="planning-dpa.html">data processing agreement</a>,
+          clause 10.2); there are no backups.
+        </li>
+        <li>
+          <strong>Dynamics 365 data and results (Neopiq is processor).</strong> The diagnosis reads with
+          your own Dynamics 365 rights and writes nothing there. The data read is processed in memory
+          during a run and not stored; only the result of a run is kept, until the date shown on it
+          (30 days unless the diagnosis shows another date), and any member can delete it earlier; after
+          that it stays only in the recovery point described above. For
+          this data Neopiq acts for the organisation that owns the environment, under the data
+          processing agreement; requests about it are best sent to that organisation, and we forward
+          those we receive.
+        </li>
+        <li>
+          <strong>Access and operations logs (Neopiq is controller).</strong> For every request the web
+          server records the address and port of the hosting platform&rsquo;s internal proxy that passed
+          your request on (not your own IP address), the method, the address requested (as the route of the
+          service that serves it, without the value of any parameter) and the status code; the service also logs event names with random
+          record ids, and the storage access log records each read, write or delete of a stored record
+          (its name made of fixed words, random ids, hashes and times, the calling identity and the result). Your tokens, your
+          tenant id, object id and name, and Dynamics 365 data are not logged. Purpose: operating and
+          securing the service; legal basis: our legitimate interest (GDPR art. 6(1)(f); FADP art. 31
+          para. 1). Kept <strong>30 days</strong> in Microsoft Azure Log Analytics, Switzerland North.
+        </li>
+        <li>
+          <strong>Who receives it.</strong> Microsoft hosts the diagnosis and its sign-in, and its security
+          service Microsoft Defender for Storage can read the stored records to scan them for malware and to
+          detect kinds of sensitive data (according to Microsoft&rsquo;s documentation, both scans run in the region
+          of the storage); an AI model
+          provider listed on our sub-processors page (possibly outside Switzerland and the EEA, for example
+          in the United States) processes, for a support request or an incident, only the records and logs
+          that case needs, under the safeguards described under <a href="#transfers">transfers</a> (see
+          <a href="subprocessors.html#planning">sub-processors</a>). Your name and sign-in name are
+          shown to the other members of your workspace and on the reports you prepare or run, which
+          the workspace may share with the organisation that owns the environment.
+        </li>
+      </ul>
+
       <h2 id="recipients">Who receives your data</h2>
       <p>
         For your visit to this site: nobody, apart from the hosting provider described above. Your
@@ -1281,6 +1370,29 @@
           Paddle&rsquo;s terms.
         </li>
       </ul>
+      <p>
+        The Neopiq Planning diagnosis, in full under <a href="#planning">Neopiq Planning</a>:
+      </p>
+      <ul>
+        <li>
+          <strong>Data read from Dynamics 365</strong> &mdash; not stored; in memory during a run only.
+        </li>
+        <li>
+          <strong>Results</strong> &mdash; until the date shown on each (30 days after the run unless
+          the diagnosis shows another date), or earlier when a member deletes it.
+        </li>
+        <li>
+          <strong>Workspace records</strong> &mdash; until an admin removes the member or deletes the
+          workspace, or the diagnosis ends; the workspace&rsquo;s own activity records at most one year.
+        </li>
+        <li>
+          <strong>Sessions</strong> &mdash; in memory only, at most 12 hours.
+        </li>
+        <li>
+          <strong>Access and operations logs</strong> &mdash; 30 days, in Microsoft Azure Log Analytics
+          (Switzerland North).
+        </li>
+      </ul>
 
       <h2 id="prospecting">Business contacts and prospecting</h2>
       <p>
@@ -1375,7 +1487,7 @@
         The current version is always the one published on this page.
       </p>
       <p class="small muted">
-        This version is effective from 9 December 2026.
+        This version is effective from 28 December 2026.
       </p>
 
     </div>
@@ -1389,6 +1501,7 @@
         <li><a href="terms.html">Terms</a> &mdash; the ChatAdmin Subscription Terms and the terms of this website and the free check</li>
         <li><a href="dpa.html">Data Processing Agreement</a> &mdash; how Neopiq processes personal data for ChatAdmin customers</li>
         <li><a href="subprocessors.html">Sub-processors</a> &mdash; the companies that process personal data for ChatAdmin</li>
+        <li><a href="planning-terms.html">Neopiq Planning Terms of Use</a> and <a href="planning-dpa.html">Data Processing Agreement</a> &mdash; the free Dynamics 365 diagnosis</li>
         <li><a href="security.html">Security and trust, in full</a></li>
       </ul>
     </div>
@@ -1444,6 +1557,8 @@
           <li><a href="dpa.html">DPA</a></li>
           <li><a href="subprocessors.html">Sub-processors</a></li>
           <li><a href="service.html">Service Description</a></li>
+          <li><a href="planning-terms.html">Planning Terms</a></li>
+          <li><a href="planning-dpa.html">Planning DPA</a></li>
         </ul>
       </div>
     </div>
