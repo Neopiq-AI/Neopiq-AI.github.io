@@ -62,7 +62,7 @@
         feedback form, the only personal data processed when you visit is the server-log record that any web
         server keeps when it serves a page. This notice covers the website, the free check and correspondence
         with us, and, in sections of their own, <a href="#admin-agent">ChatAdmin</a>: the product
-        that &ldquo;Open ChatAdmin&rdquo; leads to, which you sign in to with Microsoft, and the free
+        that &ldquo;Open ChatAdmin&rdquo; leads to, which you sign in to with Microsoft, and the
         <a href="#planning">Neopiq Planning diagnosis</a> of Microsoft Dynamics 365.
       </p>
       <div class="callout" id="interim">
@@ -1120,11 +1120,14 @@
         lit. b).
       </p>
 
-      <h2 id="planning">Neopiq Planning: the free Dynamics 365 diagnosis</h2>
+      <h2 id="planning">Neopiq Planning: the Dynamics 365 planning diagnosis</h2>
       <p>
         Where Neopiq offers it, the Planning Master Data Diagnosis of Neopiq Planning lets
         consultants, and companies for themselves, run a read-only diagnosis of the planning master
-        data of a Dynamics 365 Finance &amp; Operations environment. It is a separate service from this
+        data of a Dynamics 365 Finance &amp; Operations environment. Each legal entity has one free
+        trial; after it, the diagnosis is used with a licence per legal entity. Microsoft&rsquo;s
+        demonstration companies and a consultancy&rsquo;s own sandbox environments stay free
+        (<a href="planning-terms.html#annex-a">terms of use, Annex A</a>). It is a separate service from this
         website and from ChatAdmin, runs in Neopiq&rsquo;s Microsoft Azure in the Switzerland North
         region, and the diagnosis itself uses <strong>no language model</strong>: a run never sends the
         data it reads from Dynamics 365 or its result to a language model. The AI model providers listed
@@ -1153,18 +1156,56 @@
           <strong>Your workspace records (Neopiq is controller).</strong> Your name and sign-in name,
           the kind of workspace, the role and firm name you declare, optional links to a Microsoft Learn
           transcript or a partner listing (stored, not fetched or checked), your role and status in the
-          workspace, the terms version you accepted and when, and the workspace&rsquo;s own activity
-          records. Purpose: running the workspace, showing who prepared a report and preventing abuse.
+          workspace, the terms version you accepted and when, the workspace&rsquo;s own activity
+          records and, for a company workspace that a consultancy introduced, which consultancy workspace
+          introduced it. Purpose: running the workspace, showing who prepared a report and preventing abuse.
           Legal basis: performance of the contract with your organisation and our legitimate interest in
           a secure service (GDPR art. 6(1)(b) and (f); FADP art. 31 para. 1 and para. 2 lit. a). Kept
           until an admin removes you or deletes the workspace, or the diagnosis ends; the
-          workspace&rsquo;s own activity records at most one year. Usage counters for the usage limits
-          hold counts per hashed tenant and hashed environment address only and are deleted at the storage
+          workspace&rsquo;s own activity records at most one year. An invitation link that a consultancy
+          creates for a client is kept as a hash of the link, with the id of the member who created it and
+          its times and, for a link that hands over an environment, that environment&rsquo;s address, the
+          name the consultancy gave it and a SHA-256 hash of its Microsoft tenant id; it is deleted when it
+          is used, after it expires (it is valid for at most 30 days; the nightly clean-up deletes it at
+          the latest the night after) or with the workspace or the environment, and its page
+          shows the consultancy&rsquo;s firm name and, for a hand-over link, the environment&rsquo;s name to
+          whoever opens it, before any sign-in. Usage counters for the usage limits hold counts per legal
+          entity and period, under a hash that stands for the legal entity, with the last answer of the
+          record of trials and licences (below) on whether the legal entity may be used; they stay when a
+          workspace is deleted and are deleted at the storage
           platform&rsquo;s first clean-up run more than 366 days after their last change. Deleted data, and the earlier content of a changed record, stays in
           the storage platform&rsquo;s recovery point for at most 29 days (15 days for data written more
           than 14 days before the deletion or change), plus the wait for the platform&rsquo;s next clean-up
           run, and is then gone for good (<a href="planning-dpa.html">data processing agreement</a>,
           clause 10.2); there are no backups.
+        </li>
+        <li>
+          <strong>Trials and licences (Neopiq is controller).</strong> For each legal entity Neopiq keeps
+          one record of its trial and licence, in Microsoft Azure in Switzerland North: SHA-256 hashes that
+          stand for the legal entity (of the Microsoft tenant id with the legal entity&rsquo;s id, and of
+          its registration number with its country or, where there is none, of its name with its country
+          and the tenant id) and for the addresses of its environments, with the kind of each environment
+          and when it was first seen; whether it is a demonstration company; the kind, start and end of its
+          trial; its licence; the consultancy workspace that introduced it; and the history of these
+          changes, which names no person outside Neopiq. Its only personal data of people outside Neopiq
+          are the ids that the
+          diagnosis gave to the workspace and to the member who started the trial (no name, no sign-in
+          name, no Microsoft id) and the e-mail addresses for the reminders before the trial ends: the
+          address the person who starts the trial gives and, where that is another person, the sign-in
+          address of an admin of that workspace. Purpose: one free trial per legal entity, its reminders
+          and its licence. Legal basis: performance of the contract with your organisation and our
+          legitimate interest in a trial that cannot be started twice (GDPR art. 6(1)(b) and (f); FADP
+          art. 31 para. 1 and para. 2 lit. a). The addresses are used for the reminders only and are erased
+          30 days after the trial ends or, where a licence follows, 30 days after the licence ends; the
+          earlier content of the record then stays only in the recovery point described above. The
+          record that a reminder was sent keeps only a SHA-256 hash of the address, which goes with the
+          address, at the latest at the next daily clean-up. The rest of the record stays, also when a
+          workspace is deleted, so that a trial cannot be started again. The diagnosis&rsquo;s calls to
+          this record never carry the tenant id, the legal entity&rsquo;s id, name or registration number,
+          or data read from Dynamics 365, and are signed with a key that the diagnosis keeps in Azure Key
+          Vault. The reminders are
+          sent from a Neopiq mailbox in Microsoft Exchange Online; copies of them in that mailbox are kept
+          at most 30 days.
         </li>
         <li>
           <strong>Dynamics 365 data and results (Neopiq is processor).</strong> The diagnosis reads with
@@ -1188,7 +1229,8 @@
           para. 1). Kept <strong>30 days</strong> in Microsoft Azure Log Analytics, Switzerland North.
         </li>
         <li>
-          <strong>Who receives it.</strong> Microsoft hosts the diagnosis and its sign-in, and its security
+          <strong>Who receives it.</strong> Microsoft hosts the diagnosis and its sign-in and carries the
+          trial reminders (Microsoft Exchange Online), and its security
           service Microsoft Defender for Storage can read the stored records to scan them for malware and to
           detect kinds of sensitive data (according to Microsoft&rsquo;s documentation, both scans run in the region
           of the storage); an AI model
@@ -1386,6 +1428,15 @@
           workspace, or the diagnosis ends; the workspace&rsquo;s own activity records at most one year.
         </li>
         <li>
+          <strong>Invitation links</strong> &mdash; until used, or until the nightly clean-up after they
+          expire (valid for at most 30 days).
+        </li>
+        <li>
+          <strong>Trial and licence record</strong> &mdash; the reminder addresses until 30 days after the
+          trial ends or, where a licence follows, 30 days after the licence ends; the rest stays, so that a
+          trial cannot be started again.
+        </li>
+        <li>
           <strong>Sessions</strong> &mdash; in memory only, at most 12 hours.
         </li>
         <li>
@@ -1487,7 +1538,7 @@
         The current version is always the one published on this page.
       </p>
       <p class="small muted">
-        This version is effective from 28 December 2026.
+        This version is effective from 31 December 2026.
       </p>
 
     </div>
@@ -1501,7 +1552,7 @@
         <li><a href="terms.html">Terms</a> &mdash; the ChatAdmin Subscription Terms and the terms of this website and the free check</li>
         <li><a href="dpa.html">Data Processing Agreement</a> &mdash; how Neopiq processes personal data for ChatAdmin customers</li>
         <li><a href="subprocessors.html">Sub-processors</a> &mdash; the companies that process personal data for ChatAdmin</li>
-        <li><a href="planning-terms.html">Neopiq Planning Terms of Use</a> and <a href="planning-dpa.html">Data Processing Agreement</a> &mdash; the free Dynamics 365 diagnosis</li>
+        <li><a href="planning-terms.html">Neopiq Planning Terms of Use</a> and <a href="planning-dpa.html">Data Processing Agreement</a> &mdash; the Dynamics 365 planning diagnosis</li>
         <li><a href="security.html">Security and trust, in full</a></li>
       </ul>
     </div>
