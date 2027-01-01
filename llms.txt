@@ -45,9 +45,9 @@ Prices per month in Swiss francs; direct prices include VAT, Microsoft Marketpla
 - [Microsoft Marketplace listing](https://marketplace.microsoft.com/en-us/product/saas/neopiqgmbh1791661391688.chatadmin): buy ChatAdmin on Microsoft Marketplace (preferred), or direct with a card
 - [Open ChatAdmin](https://app.neopiq.ai/start): sign in and start
 
-## Neopiq Planning for Microsoft Dynamics 365 (Preview)
+## Neopiq Planning for Microsoft Dynamics 365
 
-- [Neopiq Planning (Preview)](https://neopiq.ai/planning.html): a planning master data diagnosis for Microsoft Dynamics 365 Supply Chain Management, made for consultants; shown on Microsoft's Contoso demo data; not open for sign-up yet, early access for consultants on request (contact@neopiq.ai)
+- [Neopiq Planning](https://neopiq.ai/planning.html): a planning master data diagnosis for Microsoft Dynamics 365 Supply Chain Management, made for consultants; open: sign in with a Microsoft work or school account from that page and start. Free on Microsoft's demo companies and on a consultancy's own sandbox environments; each customer legal entity has one free trial, then a licence per legal entity ([trial and licence](https://neopiq.ai/planning.html#prices); [binding terms, Annex A](https://neopiq.ai/planning-terms.html#annex-a))
 - [Sample report](https://neopiq.ai/planning-sample-report.html): the diagnosis of Microsoft's Contoso demo company (USMF)
 
 ## Legal and trust

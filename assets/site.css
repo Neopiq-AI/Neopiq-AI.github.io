@@ -991,3 +991,11 @@ button.btn { font: inherit; font-weight: 600; }
 .report-table .kind { display: inline-block; font-size: var(--fs-xs); font-weight: 700; border: 1px solid var(--border-strong); border-radius: var(--radius-pill); padding: .05rem .5rem; margin-right: .35rem; }
 .home-planning h2 { margin-bottom: .4rem; }
 .home-planning .lede { margin-bottom: var(--s-4); }
+
+/* ==== PLANLIVE (2027-01-01): Neopiq Planning is open - the trial and licence table of planning.html (two columns, no
+   minimum width, so it fits a phone without scrolling) and the hero status line's text next to its badge. Existing tokens
+   only; nothing above this block is edited. ==== */
+.planning-prices { min-width: 0; }
+.planning-prices th[scope="row"] { width: 36%; }
+.planning-hero__status { align-items: baseline; }
+.planning-hero__status > span:not(.status) { flex: 1 1 18rem; }

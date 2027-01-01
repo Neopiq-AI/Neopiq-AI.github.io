@@ -119,15 +119,16 @@ Microsoft Marketplace is the preferred way to buy Standard and MSP; buying direc
 4. Ask in your own words.
 5. Buy online when ready.
 
-## Neopiq Planning for Microsoft Dynamics 365 (Preview)
+## Neopiq Planning for Microsoft Dynamics 365
 
-Source: https://neopiq.ai/planning.html. A preview: it runs today on Microsoft's Contoso demo data; it is not open for sign-up yet, and consultants can ask for early access at contact@neopiq.ai.
+Source: https://neopiq.ai/planning.html. Open: sign in with a Microsoft work or school account from that page and start. Made for consultants; a company that runs Microsoft Dynamics 365 signs in the same way and works in its own company workspace.
 
 - What it is: a read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, made for consultants. Nothing is written to Microsoft Dynamics 365.
 - 79 checks in six areas: planning configuration, master data, lead times, coverage settings, bills of materials and routes, and plan health. Examples by topic: time fences and calendars, forecast reduction, coverage codes, order quantity rules, lead times, BOM and route versions, route operations, plan health, and parameters that contradict each other. A separate check set covers Microsoft Dynamics 365 Business Central.
 - Each finding is ranked by the value at stake and names the field, the value read, the threshold used and the menu path to fix it; a check that cannot run says "not checked" with the reason. Every threshold is a named setting with a default and a range, and can be changed for one run.
 - Sample report on Microsoft's Contoso demo company (USMF): https://neopiq.ai/planning-sample-report.html
-- Delivery risk, the constraint view and margin allocation are in development, shown on demo data in a later preview.
+- Trial and licence: Microsoft's demo companies and a consultancy's own sandbox environments are always free; every customer legal entity has one free trial, and after it a licence per legal entity. Trial lengths, prices and the founding offer: https://neopiq.ai/planning.html#prices; the binding terms: https://neopiq.ai/planning-terms.html#annex-a. To order a licence, write to contact@neopiq.ai - for now with yearly payment against invoice (terms A.10).
+- Delivery risk, the constraint view and margin allocation are in development; they are shown when they are ready.
 
 ## Where ChatAdmin is offered
 
