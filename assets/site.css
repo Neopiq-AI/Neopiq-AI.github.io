@@ -999,3 +999,10 @@ button.btn { font: inherit; font-weight: 600; }
 .planning-prices th[scope="row"] { width: 36%; }
 .planning-hero__status { align-items: baseline; }
 .planning-hero__status > span:not(.status) { flex: 1 1 18rem; }
+
+/* ==== UXF-W-0101 (2027-01-01): the two-column tables of planning-sample-report.html (the priority bands and each
+   finding in detail: label, text) fit a phone without scrolling, like .planning-prices. Existing tokens only; nothing above
+   this block is edited. ==== */
+.report-table--kv { min-width: 0; }
+.report-table--kv th[scope="row"] { width: 9rem; }
+.report-table--kv ul { margin: 0; padding-left: 1.1rem; }

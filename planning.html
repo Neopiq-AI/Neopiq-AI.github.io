@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Neopiq Planning &mdash; planning master data diagnosis for Microsoft Dynamics 365</title>
-<meta name="description" content="A read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, made for consultants. 79 checks in six areas, each finding with the field, the threshold used and where to fix it. Sign in with Microsoft and start: free on Microsoft's demo companies, one free trial per legal entity.">
+<meta name="description" content="A read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, made for consultants. Checks in six areas; every issue in priority order, with its effect in MRP, the finished goods it reaches and where to fix it. Sign in with Microsoft and start: free on Microsoft's demo companies, one free trial per legal entity.">
 <link rel="canonical" href="https://neopiq.ai/planning.html">
 <!-- @include:alternates -->
 <link rel="alternate" hreflang="en" href="https://neopiq.ai/planning.html">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Neopiq">
 <meta property="og:title" content="Neopiq Planning &mdash; planning master data diagnosis for Microsoft Dynamics 365">
-<meta property="og:description" content="A read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, made for consultants. 79 checks in six areas, each finding with the field, the threshold used and where to fix it. Sign in with Microsoft and start: free on Microsoft's demo companies, one free trial per legal entity.">
+<meta property="og:description" content="A read-only diagnosis of the planning master data and parameters in Microsoft Dynamics 365 Supply Chain Management, made for consultants. Checks in six areas; every issue in priority order, with its effect in MRP, the finished goods it reaches and where to fix it. Sign in with Microsoft and start: free on Microsoft's demo companies, one free trial per legal entity.">
 <meta property="og:url" content="https://neopiq.ai/planning.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/site.css">
@@ -37,8 +37,8 @@
       <ul class="nav-list">
         <li><a href="demo/">Demo</a></li>
         <li><a href="security.html">Security</a></li>
-        <li><a href="try.html#plans">Pricing</a></li>
-        <li><a href="app.html?signin=1">Sign in</a></li>
+        <li><a href="planning.html#prices">Pricing</a></li>
+        <li><a href="https://planning.neopiq.ai/planning/consult" rel="noopener">Sign in</a></li>
         <li><a href="planning.html" aria-current="page">Planning</a></li>
       </ul>
       <a class="btn btn--primary btn--small site-nav__open" href="https://planning.neopiq.ai/planning/consult" rel="noopener" title="Sign in to Neopiq Planning and start free">Start free</a>
@@ -54,7 +54,7 @@
     <div class="wrap">
       <p class="eyebrow">Neopiq Planning for Microsoft Dynamics&nbsp;365</p>
       <h1>Planning master data diagnosis for Microsoft Dynamics&nbsp;365</h1>
-      <p class="lead">Find what is wrong in the planning setup before the plan goes wrong. A read-only diagnosis of the planning master data and parameters in Microsoft Dynamics&nbsp;365 Supply Chain Management, made for consultants: 79 checks in six areas, every finding ranked by the value at stake and explained with the field, the threshold used and the menu path to fix it.</p>
+      <p class="lead">Find what is wrong in the planning setup before the plan goes wrong. A read-only diagnosis of the planning master data and parameters in Microsoft Dynamics&nbsp;365 Supply Chain Management, made for consultants: checks in six areas, and every issue in priority order, explained with its effect in MRP, the finished goods it reaches and the menu path to fix it.</p>
       <ul class="bullets bullets--large" aria-label="In short">
         <li><strong>Read-only</strong> &mdash; nothing is written to Dynamics&nbsp;365.</li>
         <li><strong>Your own Dynamics&nbsp;365 roles apply</strong> &mdash; you sign in to the customer as you do today.</li>
@@ -65,7 +65,7 @@
   <a class="btn btn--primary" href="https://planning.neopiq.ai/planning/consult" rel="noopener">Sign in and run a diagnosis</a>
   <a class="btn btn--ghost" href="planning-sample-report.html">See the sample report</a>
 </div>
-<p class="small muted planning-hero__status"><span class="status status--now">Available now</span> <span>Free on Microsoft&rsquo;s demo companies and on a consultancy&rsquo;s own sandbox environments. Each customer legal entity has one free trial of 90 days (180 days when a consultant introduces the customer), then a licence: CHF 790 a month for the first legal entity and CHF 390 for each further one, excl. VAT (<a href="planning-terms.html#annex-a">terms of use, Annex A</a>).</span></p>
+<p class="small muted planning-hero__status"><span class="status status--now">Available now</span> <span>Free on Microsoft&rsquo;s demo companies and on a consultancy&rsquo;s own sandbox environments. Each customer legal entity has one free trial of 90 days (180 days when a consultant introduces the customer), then a licence: CHF 7,900 a year for the first legal entity and CHF 3,900 for each further one, excl. VAT (<a href="#order">how to order</a> &middot; <a href="planning-terms.html#annex-a">terms of use, Annex A</a>).</span></p>
 <!-- @end -->
     </div>
   </section>
@@ -73,18 +73,18 @@
   <section class="section" id="result">
     <div class="wrap">
       <h2>One page that says what to fix first</h2>
-      <p class="lede">The diagnosis reads the planning setup of one legal entity and sorts what it finds by the value at stake. A <strong>finding</strong> is wrong or missing; a <strong>question</strong> may be intended &mdash; the planner decides.</p>
+      <p class="lede">The diagnosis reads the planning setup of one legal entity and puts what it finds in priority order &mdash; A, B or C, by how soon the first affected order comes and by the share of open orders that depend on it. A <strong>confirmed defect</strong> is wrong or missing; a <strong>planning risk</strong> can hurt the plan; a <strong>setting to confirm</strong> may be intended &mdash; the planner decides.</p>
       <figure class="shot">
         <div class="shot__bar"><span class="shot__title">Planning master data diagnosis</span><span class="shot__env">Contoso demo company (USMF) &middot; Microsoft demo data</span></div>
-        <a class="shot__img" href="assets/planning/diagnosis-overview.webp"><img src="assets/planning/diagnosis-overview.webp" width="1800" height="1597" loading="lazy" alt="The diagnosis on the Contoso demo company: 2 findings and 26 questions from the 75 checks that ran on this data (79 in total; the others could not run or do not apply to Planning Optimization), a summary card per area (planning configuration, master data, lead times, coverage settings, bills of materials and routes, plan health), each with its count and highest value at stake."></a>
-        <figcaption>The result on Microsoft&rsquo;s Contoso demo company (USMF): the headline, then one card per area with its first items. Of the 79 checks, 75 ran on this data; the others could not run or do not apply to Planning Optimization.</figcaption>
+        <a class="shot__img" href="assets/planning/diagnosis-overview.webp"><img src="assets/planning/diagnosis-overview.webp" width="1800" height="535" loading="lazy" alt="The diagnosis on the Contoso demo company: the headline with the counts of confirmed defects, planning risks and settings to confirm and the checks that ran, the first issue to start with (lead time missing on item M0009, 5 open order lines depend on it), the company, the date of the data and the values in USD, the company&rsquo;s own currency."></a>
+        <figcaption>The result on Microsoft&rsquo;s Contoso demo company (USMF): the headline names the first issue to fix. The report says how many checks ran on this data and lists each check that could not run, with the reason.</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="section section--alt" id="checks">
     <div class="wrap">
-      <h2>What it checks: 79 checks in six areas</h2>
+      <h2>What it checks: six areas</h2>
       <p class="lede">Each check is one plain rule. The six areas are planning configuration, master data, lead times, coverage settings, bills of materials and routes, and plan health. A few examples by topic; the thresholds shown are the defaults, and you can change them for a run.</p>
       <div class="grid grid--3 check-areas">
         <div class="card">
@@ -156,25 +156,27 @@
           </ul>
         </div>
       </div>
-      <p class="small muted">The checks use the value that Dynamics&nbsp;365 itself applies: master plan, then item coverage, then coverage group, then the general coverage group. Settings that Dynamics&nbsp;365 does not publish to other applications can be added from four standard Data management exports that the consultant uploads; the diagnosis never starts an export in the customer&rsquo;s environment. A separate check set covers Microsoft Dynamics&nbsp;365 Business Central.</p>
+      <p class="small muted">The checks use the value that Dynamics&nbsp;365 itself applies: master plan, then item coverage, then coverage group, then the general coverage group. Settings that Dynamics&nbsp;365 does not publish to other applications can be added from four standard Data management exports that the consultant uploads; the diagnosis never starts an export in the customer&rsquo;s environment. Microsoft Dynamics&nbsp;365 Business Central is not covered yet; it comes later.</p>
     </div>
   </section>
 
   <section class="section" id="finding">
     <div class="wrap">
-      <h2>Every finding explains itself</h2>
+      <h2>Every issue explains itself</h2>
       <div class="split">
         <ul class="bullets">
-          <li><strong>The value at stake</strong>, so the list starts where it matters.</li>
+          <li><strong>Its priority and why</strong> &mdash; how soon the first affected order comes and the share of open orders that depend on it, so the list starts where it matters.</li>
+          <li><strong>The issue and its effect in MRP</strong> &mdash; what is wrong, and what master planning does because of it.</li>
+          <li><strong>Its reach</strong> &mdash; the finished goods it reaches and their open order lines and customers.</li>
           <li><strong>The Dynamics&nbsp;365 field and the value read</strong>, so anyone can check it.</li>
           <li><strong>The threshold used</strong>, named, with its default and its range.</li>
           <li><strong>The menu path to fix it</strong> in Dynamics&nbsp;365.</li>
           <li><strong>&ldquo;Not checked&rdquo;, with the reason</strong>, when the data for a check is missing &mdash; never a silent pass.</li>
         </ul>
         <figure class="shot">
-          <div class="shot__bar"><span class="shot__title">Findings, ranked by value at stake</span><span class="shot__env">Contoso demo data</span></div>
-          <a class="shot__img" href="assets/planning/diagnosis-findings.webp"><img src="assets/planning/diagnosis-findings.webp" width="1800" height="1011" loading="lazy" alt="The ranked findings table: for each item or setting, what was found, the Dynamics 365 field and the value read, the threshold used, where to fix it in Dynamics 365 and the value at stake."></a>
-          <figcaption>Three rows of the ranked list on the Contoso demo company.</figcaption>
+          <div class="shot__bar"><span class="shot__title">One issue in detail</span><span class="shot__env">Contoso demo data</span></div>
+          <a class="shot__img" href="assets/planning/diagnosis-findings.webp"><img src="assets/planning/diagnosis-findings.webp" width="1800" height="603" loading="lazy" alt="Issue A1 on the Contoso demo company, priority A: the issue (purchase lead time 0 days on item M0009, with the value read and the threshold), its effect in MRP (planned purchases dated on the day the goods are needed), its reach (1 finished good, 5 open order lines for 5 customers) and where to fix it in Dynamics 365."></a>
+          <figcaption>The first issue on the Contoso demo company, as the report explains it.</figcaption>
         </figure>
       </div>
       <div class="split split--reverse">
@@ -214,7 +216,7 @@
   <section class="section" id="report">
     <div class="wrap narrow">
       <h2>The sample report</h2>
-      <p>The full diagnosis of Microsoft&rsquo;s Contoso demo company (USMF): the headline, the result per area, every finding and question ranked by the value at stake with its field, threshold and menu path, and the checks that could not run with the reason.</p>
+      <p>The diagnosis of Microsoft&rsquo;s Contoso demo company (USMF): the headline, the issues in priority order, each defect and risk with its effect in MRP, its reach, the field, the threshold and the menu path to fix it, and the checks that could not run with the reason.</p>
       <p><a class="btn btn--secondary" href="planning-sample-report.html">Open the sample report</a></p>
     </div>
   </section>
@@ -225,7 +227,7 @@
       <ul class="bullets bullets--never">
         <li>It does not write to Dynamics&nbsp;365 and sends nothing to suppliers or customers.</li>
         <li>It does not replace Planning Optimization: it reads the planning setup and the planned orders, and explains what looks wrong.</li>
-        <li>It does not decide for the planner: a question may be intended.</li>
+        <li>It does not decide for the planner: a setting to confirm may be intended.</li>
         <li>It does not cover detailed scheduling, kanban, warehouse work or co-product planning.</li>
       </ul>
       <p class="small muted">Delivery risk, the constraint view and margin allocation are in development; they are shown when they are ready.</p>
@@ -241,12 +243,17 @@
   <caption>Trial and licence, per legal entity</caption>
   <tbody>
     <tr><th scope="row">Trial</th><td>Free, once per legal entity: 90 days, or 180 days when a consultant introduces the customer. Full functionality, scheduled reads excepted.</td></tr>
-    <tr><th scope="row">Licence, first legal entity</th><td>CHF 790 a month, or CHF 7,900 a year (pay 10 months, use 12)</td></tr>
-    <tr><th scope="row">Each further legal entity</th><td>CHF 390 a month, or CHF 3,900 a year</td></tr>
+    <tr><th scope="row">Licence, first legal entity</th><td>CHF 790 a month (with online ordering), or CHF 7,900 a year (pay 10 months, use 12)</td></tr>
+    <tr><th scope="row">Each further legal entity</th><td>CHF 390 a month (with online ordering), or CHF 3,900 a year</td></tr>
     <tr><th scope="row">Founding offer</th><td>50&nbsp;% off for the first 12 months, for the first 10 organisations that order a licence and agree to be named as a reference (or a case study) and to one feedback call of 30 minutes a month</td></tr>
   </tbody>
 </table></div>
-<p class="small muted">Example: 3 legal entities under one licence = CHF 790 + 2 &times; CHF 390 = CHF 1,570 a month. Prices in Swiss francs, excl. VAT; Neopiq GmbH is not registered for VAT. To order a licence, write to <a href="mailto:contact@neopiq.ai">contact@neopiq.ai</a> &mdash; for now with yearly payment against invoice (terms of use, A.10). The binding conditions: <a href="planning-terms.html#annex-a">Neopiq Planning terms of use, Annex A</a>.</p>
+<p class="small muted">Example: 3 legal entities under one licence = CHF 790 + 2 &times; CHF 390 = CHF 1,570 a month, or CHF 15,700 a year with yearly payment. Prices in Swiss francs, excluding VAT. Neopiq GmbH is not registered for VAT and charges no VAT itself; for an online order, Paddle, as the seller, adds VAT or a similar tax where the law requires it. The binding conditions: <a href="planning-terms.html#annex-a">Neopiq Planning terms of use, Annex A</a>.</p>
+<!-- How to order TODAY: this one block changes when online ordering opens (UXF-W-0101) -->
+<div class="planning-order" id="order">
+  <h3>How to order a licence today</h3>
+  <p>Today a licence is ordered by e-mail, with yearly payment against Neopiq&rsquo;s invoice: an admin of the company&rsquo;s own workspace in Neopiq Planning writes to <a href="mailto:contact@neopiq.ai?subject=Neopiq%20Planning%20licence">contact@neopiq.ai</a> with the environment, the legal entities and whether the company takes the founding offer. Neopiq invoices the year in advance; the licence renews for a further year unless an admin cancels it by e-mail to contact@neopiq.ai at least 30 days before the end of the paid year (terms of use, A.10). The licence belongs to the company that owns the environment, and that company orders it; a consultancy cannot order one for a client (A.12). Monthly payment comes with online ordering.</p>
+</div>
 <!-- @end -->
     </div>
   </section>
